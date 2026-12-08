@@ -32,6 +32,7 @@ const description = place ? place.tagline : labels.indexIntro;
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || '';
 const map = guide && guideMap(guide);
 const rating = guide?.rating;
+const ratingSource = rating?.directGoogleMaps ? 'Google Maps' : labels.ratingSource;
 const pathFor = (locale: Lang) => guidePath(locale, guide?.slug);
 const related = guideGroups
   .find((group) => group.some((item) => item.slug === guide?.slug))
@@ -82,7 +83,7 @@ const number = new Intl.NumberFormat(languages[lang].htmlLang);
             <h1>{name}</h1>
             <p class="lede">{place.tagline}</p>
             <p>{place.hours}</p>
-            {rating && <p><strong>{number.format(rating.value)} / 5 · {labels.reviewCount(number.format(rating.count))}</strong> · <a href={rating.url}>{labels.ratingSource}</a> · <time datetime={rating.date}>{rating.date}</time></p>}
+            {rating && <p><strong>{number.format(rating.value)} / 5 · {labels.reviewCount(number.format(rating.count))}</strong> · <a href={rating.url}>{ratingSource}</a> · {labels.ratingChecked} <time datetime={rating.date}>{rating.date}</time></p>}
             {!rating && <p><a class="text-link" href={map}>{labels.seeRating} ↗</a></p>}
             <div class="hero-actions"><a class="button dark" href={map}>{labels.map} ↗</a></div>
           </div>
@@ -163,7 +164,7 @@ const number = new Intl.NumberFormat(languages[lang].htmlLang);
           <div class="guide-columns">
             <div>
               <h2>{labels.reviews}</h2>
-              {rating && <p>{number.format(rating.value)} / 5 · {labels.reviewCount(number.format(rating.count))} · <a href={rating.url}>{labels.ratingSource}</a> · <time datetime={rating.date}>{rating.date}</time></p>}
+              {rating && <p>{number.format(rating.value)} / 5 · {labels.reviewCount(number.format(rating.count))} · <a href={rating.url}>{ratingSource}</a> · {labels.ratingChecked} <time datetime={rating.date}>{rating.date}</time></p>}
               <a class="text-link" href={map}>{labels.readReviews} ↗</a>
             </div>
             <div>

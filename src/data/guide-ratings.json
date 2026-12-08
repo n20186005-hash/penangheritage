@@ -76,5 +76,139 @@
     "count": 351,
     "date": "2026-12-08",
     "url": "https://wanderlog.com/place/details/75187"
+  },
+  "khoo-kongsi": {
+    "value": 4.4,
+    "count": 2135,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=Leong+San+Tong+Khoo+Kongsi%2C+George+Town%2C+Penang&query_place_id=ChIJny-BJpLDSjARtmEDgFcyASw",
+    "placeId": "ChIJny-BJpLDSjARtmEDgFcyASw",
+    "directGoogleMaps": true
+  },
+  "cheah-kongsi": {
+    "value": 4.2,
+    "count": 361,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%96%E5%BE%B7%E5%A0%82%E8%AC%9D%E5%85%AC%E5%8F%B8+Cheah+Kongsi+Temple%2C+George+Town%2C+Penang&query_place_id=ChIJ81DUBZLDSjAR7At5WcU-o3E",
+    "placeId": "ChIJ81DUBZLDSjAR7At5WcU-o3E",
+    "directGoogleMaps": true
+  },
+  "lim-kongsi": {
+    "value": 4.5,
+    "count": 2,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=Kew+Leong+Tong+Lim+Kongsi%2C+George+Town%2C+Penang&query_place_id=ChIJl7lyEwDDSjARcOQFp2NmfXs",
+    "placeId": "ChIJl7lyEwDDSjARcOQFp2NmfXs",
+    "directGoogleMaps": true
+  },
+  "hock-teik-cheng-sin": {
+    "value": 4.6,
+    "count": 18,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=Hock+Teik+Cheng+Sin+Temple%2C+George+Town%2C+Penang&query_place_id=ChIJYS9msSbDSjARpNtdTXsVpO4",
+    "placeId": "ChIJYS9msSbDSjARpNtdTXsVpO4",
+    "directGoogleMaps": true
+  },
+  "sri-mahamariamman-temple": {
+    "value": 4.4,
+    "count": 518,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=Sri+Mahamariamman+Temple%2C+George+Town%2C+Penang&query_place_id=ChIJI3uh15HDSjARdnR9K1KmeN0",
+    "placeId": "ChIJI3uh15HDSjARdnR9K1KmeN0",
+    "directGoogleMaps": true
+  },
+  "goddess-of-mercy-temple": {
+    "value": 4.5,
+    "count": 2698,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=Guan+Yin+Temple%2C+George+Town%2C+Penang&query_place_id=ChIJTQlMJ5DDSjARGf6dJYfrYEA",
+    "placeId": "ChIJTQlMJ5DDSjARGf6dJYfrYEA",
+    "directGoogleMaps": true
+  },
+  "st-georges-church": {
+    "value": 4.4,
+    "count": 852,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=St.+George%27s+Anglican+Church%2C+Penang%2C+Malaysia%2C+George+Town%2C+Penang&query_place_id=ChIJQTfD-o_DSjARPLUTC1hxGuI",
+    "placeId": "ChIJQTfD-o_DSjARPLUTC1hxGuI",
+    "directGoogleMaps": true
+  },
+  "acheen-street-mosque": {
+    "value": 4.6,
+    "count": 339,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/search/?api=1&query=Malay+Central+Mosque+Lebuh+Acheh%2C+George+Town%2C+Penang&query_place_id=ChIJ64LDMZLDSjAR72L-xqT-Vgo",
+    "placeId": "ChIJ64LDMZLDSjAR72L-xqT-Vgo",
+    "directGoogleMaps": true
+  },
+  "pinang-peranakan-mansion": {
+    "value": 4.5,
+    "count": 6701,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/place/%E6%A7%9F%E5%9F%8E%E4%BE%A8%E7%94%9F%E5%8D%9A%E7%89%A9%E9%A6%86/@5.4178275,100.3412046,17z/data=!3m1!4b1!4m6!3m5!1s0x304ac38fdcf36b09:0x8b7cdd7809de1be6!8m2!3d5.4178275!4d100.3412046!16s%2Fg%2F11c2k_yj4c?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+    "directGoogleMaps": true
+  },
+  "wonderfood-museum": {
+    "value": 4.6,
+    "count": 5289,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps/place/%E9%A3%9F%E7%89%A9%E7%8B%82%E6%83%B3%E9%A6%86/@5.4163117,100.3411846,17z/data=!3m1!4b1!4m6!3m5!1s0x304ac38e68c789bf:0x892a5ac9289e97f2!8m2!3d5.4163117!4d100.3411846!16s%2Fg%2F11ckvl8z1r?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+    "directGoogleMaps": true
+  },
+  "queen-victoria-memorial-clock-tower": {
+    "value": 4.2,
+    "count": 1555,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps?cid=1134899026224418975",
+    "placeId": "ChIJ_Y9zS4_DSjARnxALwqb4vw8",
+    "directGoogleMaps": true
+  },
+  "penang-town-hall": {
+    "value": 4.5,
+    "count": 273,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps?cid=12939666025900813619",
+    "placeId": "ChIJ-R73d4XDSjARMy0CerHtkrM",
+    "directGoogleMaps": true
+  },
+  "penang-city-hall": {
+    "value": 4.3,
+    "count": 274,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps?cid=10124964439785426420",
+    "placeId": "ChIJKSC3p4XDSjAR9E3ffIMZg4w",
+    "directGoogleMaps": true
+  },
+  "little-india": {
+    "value": 4.3,
+    "count": 17195,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps?cid=14249762389598674727",
+    "placeId": "ChIJvSXoM47DSjARJx_AFWVTwcU",
+    "directGoogleMaps": true
+  },
+  "hin-bus-depot": {
+    "value": 4.6,
+    "count": 2577,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps?cid=14648979271081413172",
+    "placeId": "ChIJC9Wrb5XDSjARNErejgihS8s",
+    "directGoogleMaps": true
+  },
+  "penang-botanic-gardens": {
+    "value": 4.5,
+    "count": 8518,
+    "date": "2026-12-08",
+    "url": "https://www.google.com/maps?cid=2257376808176270395",
+    "placeId": "ChIJWeDiIPHCSjAROzyNNz_QUx8",
+    "directGoogleMaps": true
+  },
+  "chowrasta-market": {
+    "value": 4.2,
+    "count": 10249,
+    "url": "https://www.google.com/maps?cid=11064105196306459038",
+    "placeId": "ChIJH2nWHZfDSjARnmlmTw6Zi5k",
+    "date": "2026-12-08",
+    "directGoogleMaps": true
   }
 }
