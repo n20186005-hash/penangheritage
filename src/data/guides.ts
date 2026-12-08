@@ -54,6 +54,8 @@ export type Guide = Record<Lang, LocalGuide> & {
   source: string;
   rating?: GuideRating;
   operatorSource?: string;
+  visitLinks?: { kind: string; url: string }[];
+  routeStops?: (string | null)[];
   heritageSource?: string;
   image?: GuidePhoto;
   extraPhotos?: GuidePhoto[];

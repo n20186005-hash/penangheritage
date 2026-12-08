@@ -1,5 +1,6 @@
 export const guideLabels = {
   ms: {
+    visitLinks: { officialHours: 'Waktu rasmi', tourBooking: 'Tempah lawatan di laman rasmi' },
     ratingSource: 'Ulasan Google melalui Wanderlog', ratingChecked: 'Disemak pada', discover: 'Kenali tempat ini', category: 'Jenis tarikan', visitDuration: 'Tempoh lawatan cadangan', culture: 'Budaya setempat', experience: 'Pengalaman utama', seeRating: 'Lihat penilaian di Google Maps', reviewCount: (count: string) => `${count} ulasan`,
     home: 'Warisan George Town', index: 'Tempat menarik berdekatan', all: 'Lihat semua tempat berdekatan', region: 'Pulau Pinang, Malaysia',
     indexIntro: 'Pilih rumah kongsi, muzium, pasar atau ruang awam untuk disinggahi. Setiap panduan menyediakan laluan lawatan dan pautan peta tersendiri.',
@@ -11,6 +12,7 @@ export const guideLabels = {
     faq: 'Soalan lazim', source: 'Rujukan pelawat', photoSource: 'Sumber foto', related: 'Panduan tempat berdekatan', cookies: 'Tetapan kuki'
   },
   en: {
+    visitLinks: { officialHours: 'Official visiting hours', tourBooking: 'Book on the official tour page' },
     ratingSource: 'Google reviews via Wanderlog', ratingChecked: 'Checked on', discover: 'Discover the attraction', category: 'Attraction type', visitDuration: 'Suggested visit duration', culture: 'Local culture', experience: 'What to experience', seeRating: 'See ratings on Google Maps', reviewCount: (count: string) => `${count} reviews`,
     home: 'George Town Heritage', index: 'Nearby attractions', all: 'Explore all nearby attractions', region: 'Penang, Malaysia',
     indexIntro: 'Choose a clan house, museum, market or public space to visit. Each guide includes a suggested route and a dedicated map link.',
@@ -22,6 +24,7 @@ export const guideLabels = {
     faq: 'Frequently asked questions', source: 'Visitor information source', photoSource: 'Photo source', related: 'More nearby attraction guides', cookies: 'Cookie settings'
   },
   zh: {
+    visitLinks: { officialHours: '查看官方开放时间', tourBooking: '前往官网预约导览' },
     ratingSource: 'Google 评价数据，经 Wanderlog 查阅', ratingChecked: '查阅于', discover: '探索景点', category: '景点类型', visitDuration: '建议停留时间', culture: '地方文化', experience: '核心体验', seeRating: '在 Google 地图查看评分', reviewCount: (count: string) => `${count} 条评价`,
     home: '乔治市遗产指南', index: '周边景点', all: '查看全部周边景点', region: '马来西亚槟城',
     indexIntro: '从宗祠、博物馆、市场或公共空间选一站。每篇指南都提供建议游览路线和景点专属地图。',
