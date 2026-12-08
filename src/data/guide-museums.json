@@ -44,12 +44,25 @@
         [
           "Is an afternoon waterfront walk a good fit?",
           "Yes. See the galleries before the fort’s published closing time, then continue along the public waterfront as the sun gets lower."
+        ],
+        [
+          "Where should I start if I only have 20 minutes?",
+          "Follow one stretch of the outer moat, then move toward Padang Kota Lama for a wider view."
+        ],
+        [
+          "Can we set out for the promenade before the galleries open?",
+          "Yes. Walk the public waterfront first and return to the fort entrance during its announced hours."
         ]
       ],
       "history": "The fort stands where the British East India Company established its settlement in 1786. During the early 1920s, the moat was filled in amid an outbreak of malaria. Archaeological and archival research informed the recent restoration, which put water back along the south and west sides.",
       "architecture": "Look at a projecting corner from the public path before going inside. The angled walls give a clearer sense of the star-shaped plan than a view straight across the moat. Inside, the vaulted storerooms show how brick construction creates a protected space behind the walls.",
       "observation": "Follow the waterline at one of the restored corners, then step back to see the newly connected public spaces at Padang Kota Lama. In the galleries, compare the building history with the wall and courtyard you can see outside.",
-      "operator": "Conservation and redevelopment led by George Town Conservation and Development Corporation (GTCDC), in collaboration with Penang Island City Council (MBPP)."
+      "operator": "Conservation and redevelopment led by George Town Conservation and Development Corporation (GTCDC), in collaboration with Penang Island City Council (MBPP).",
+      "category": "Coastal fort and heritage galleries",
+      "visitDuration": "Allow 60–75 minutes for the fort and its moat.",
+      "visitPlan": "Go to the fort entrance first if you want the indoor galleries. Keep the exterior shots and the Esplanade for afterward, since the public side is independent of fort admission.",
+      "culture": "Begin with the shoreline on the old layout. The fort once guarded a trading port, and the restored connection to Padang Kota Lama helps explain how the same waterfront now works as civic space.",
+      "cautions": "Bring water and shoes with grip. Stay on the public path alongside the moat and regroup before crossing at the clock tower."
     },
     "ms": {
       "name": "Kota Cornwallis",
@@ -92,12 +105,25 @@
         [
           "Sesuai berjalan di pesisir pada sebelah petang?",
           "Ya. Lihat galeri sebelum waktu tutup kota, kemudian sambung ke pesisir awam apabila matahari semakin rendah."
+        ],
+        [
+          "Di mana patut bermula jika hanya ada 20 minit?",
+          "Susuri satu bahagian parit luar, kemudian ke Padang Kota Lama untuk mendapatkan pandangan lebih luas."
+        ],
+        [
+          "Bolehkah berjalan di pesisir sebelum galeri dibuka?",
+          "Boleh. Susuri pesisir awam dahulu dan kembali ke pintu masuk kota mengikut waktu yang diumumkan."
         ]
       ],
       "history": "Kota ini berada di tapak penempatan yang dibuka Syarikat Hindia Timur Inggeris pada 1786. Parit ditambak ketika wabak malaria pada awal 1920-an. Kajian arkeologi dan arkib memandu pemulihan terkini yang mengembalikan air ke bahagian selatan dan barat.",
       "architecture": "Sebelum masuk, lihat satu bucu yang menonjol dari laluan awam. Tembok bersudut menerangkan bentuk bintang dengan lebih jelas berbanding pandangan terus merentasi parit. Di dalam, binaan bata bilik simpanan berbumbung lengkung mewujudkan ruang terlindung di belakang tembok.",
       "observation": "Ikuti garis air di salah satu bucu yang dipulihkan, kemudian undur untuk melihat ruang awam yang disambung semula ke Padang Kota Lama. Di galeri, bandingkan sejarah bangunan dengan tembok dan laman yang dapat dilihat di luar.",
-      "operator": "Pemuliharaan dan pembangunan semula diterajui George Town Conservation and Development Corporation (GTCDC) dengan kerjasama Majlis Bandaraya Pulau Pinang (MBPP)."
+      "operator": "Pemuliharaan dan pembangunan semula diterajui George Town Conservation and Development Corporation (GTCDC) dengan kerjasama Majlis Bandaraya Pulau Pinang (MBPP).",
+      "category": "Kota pesisir dan galeri warisan",
+      "visitDuration": "Peruntukkan 60–75 minit untuk kota dan paritnya.",
+      "visitPlan": "Jika ingin melihat galeri, dahulukan pintu masuk kota. Simpan gambar luaran dan Padang Kota Lama untuk kemudian kerana laluan awam berasingan daripada pintu masuk kota.",
+      "culture": "Mulakan dengan kedudukan garis pantai pada pelan lama. Kota pernah menjaga pelabuhan dagang, manakala hubungannya yang dipulihkan dengan Padang Kota Lama menunjukkan peranan pesisir ini sebagai ruang sivik hari ini.",
+      "cautions": "Bawa air dan kasut bertapak cengkaman. Kekal di laluan awam tepi parit dan berkumpul semula sebelum menyeberang di menara jam."
     },
     "zh": {
       "name": "康华利斯堡",
@@ -140,12 +166,25 @@
         [
           "下午再走海滨合适吗？",
           "可以。先在古堡闭馆前看展厅，等太阳低一些再沿公共海滨步道散步。"
+        ],
+        [
+          "只有 20 分钟，先到哪里？",
+          "先沿一段护城河外侧走，再到旧关仔角看城墙与海滨的全景。"
+        ],
+        [
+          "展厅开门前可以先散步吗？",
+          "可以，先走公共海滨步道，再按古堡公告时段回到入口。"
         ]
       ],
       "history": "这座古堡所在之处是英国东印度公司于 1786 年建立据点的地点。20 世纪 20 年代初，护城河在疟疾暴发期间被填平。近年的修复以考古和档案研究为基础，重新引水进入南侧和西侧护城河。",
       "architecture": "进门前从公共步道观察一处向外突出的城墙转角。与隔着护城河正对墙面看相比，带角度的墙体更容易让人读出星形平面。进堡后看砖砌拱顶库房，便能明白墙后如何形成受保护的储藏空间。",
       "observation": "沿恢复后的护城河水线找一个转角，再退后看城墙、旧关仔角广场和公共步道怎样连成一片。进展厅后，把展板上的变迁与刚才看到的墙体和庭院对照起来。",
-      "operator": "古堡保护和更新由乔治市保护与发展机构（GTCDC）牵头，与槟岛市政厅（MBPP）合作。"
+      "operator": "古堡保护和更新由乔治市保护与发展机构（GTCDC）牵头，与槟岛市政厅（MBPP）合作。",
+      "category": "海防古堡与遗产展厅",
+      "visitDuration": "古堡和护城河建议留 60–75 分钟。",
+      "visitPlan": "想看室内展厅，先去古堡入口。外墙机位和旧关仔角可放到后面，公共步道与古堡分别开放。",
+      "culture": "先从旧平面图上找海岸线。古堡曾守护贸易港，如今修复后重新连通旧关仔角，能看到这段海岸怎样从防御空间成为人们日常使用的市政海滨。",
+      "cautions": "带水并穿防滑鞋。沿护城河留在公共步道上，过钟楼一带的道路前先集合。"
     },
     "operatorSource": "https://thinkcity.com.my/about/media-centre/press-releases/pembukaan-semula-fort-cornwallis-sinar-baharu-buat-pusat-sivik-bersejarah-george-town"
   },
@@ -195,11 +234,24 @@
         [
           "Can I do the audio tour on my own phone?",
           "Choose the audio-tour option in the booking link and bring a charged phone and earphones."
+        ],
+        [
+          "Which visit works with a fixed lunch booking?",
+          "Choose the guided slot with enough time afterward to walk to lunch. Use the audio option if you want greater control over your pace."
+        ],
+        [
+          "What can I see without joining a tour?",
+          "View the street-facing facade from the pavement. Use the official booking routes to see the interior or reserve dining."
         ]
       ],
       "history": "The mansion belonged to Cheong Fatt Tze, a merchant whose business linked several port cities in the region. Restoration in the 1990s revived the historic courtyard house and adapted it for new uses, including hotel stays and public tours.",
       "architecture": "The World Heritage nomination records 38 rooms and five granite-paved courtyards. The same building also incorporates Art Nouveau stained glass and Scottish cast-iron staircases, making the house a compact example of the imported materials available to a prosperous port household.",
-      "observation": "In the main courtyard, look up to see the roof edges framing the sky, then lower your gaze to follow the galleries surrounding the airwell. That change of viewpoint helps explain how light reaches different levels of the house."
+      "observation": "In the main courtyard, look up to see the roof edges framing the sky, then lower your gaze to follow the galleries surrounding the airwell. That change of viewpoint helps explain how light reaches different levels of the house.",
+      "category": "Merchant’s courtyard house and heritage hotel",
+      "visitDuration": "Allow 45 minutes for the guided tour and about 15 minutes for arrival.",
+      "visitPlan": "Pick the tour first, then fit your walking route around the slot. Ask at reception where to meet if you come from the restaurant or are staying at the hotel.",
+      "culture": "Treat the house as a portrait of a merchant household. A Chinese courtyard arrangement shares the building with imported glass and ironwork, evidence of the trading links that supplied households in the port.",
+      "cautions": "Leave hotel corridors and guest areas clear. Ask which stairs a tour uses and where you can pause before the group moves onward."
     },
     "ms": {
       "name": "Cheong Fatt Tze – Rumah Agam Biru",
@@ -243,11 +295,24 @@
         [
           "Bolehkah saya menggunakan telefon sendiri untuk lawatan audio?",
           "Pilih lawatan audio dalam pautan tempahan dan bawa telefon yang dicas serta fon telinga."
+        ],
+        [
+          "Lawatan mana sesuai jika sudah menempah makan tengah hari?",
+          "Pilih waktu berpandu yang memberi masa untuk berjalan ke restoran selepas itu. Pilih audio jika mahu lebih kawalan terhadap rentak sendiri."
+        ],
+        [
+          "Apa yang boleh dilihat tanpa menyertai lawatan?",
+          "Lihat fasad dari laluan pejalan kaki. Gunakan tempahan rasmi untuk melihat ruang dalam atau menempah hidangan."
         ]
       ],
       "history": "Rumah agam ini milik Cheong Fatt Tze, saudagar yang perniagaannya menghubungkan beberapa bandar pelabuhan di rantau ini. Pemulihan pada 1990-an menghidupkan semula kediaman berlaman tengah ini dan menyesuaikannya untuk penginapan hotel dan lawatan awam.",
       "architecture": "Dokumen pencalonan Warisan Dunia mencatatkan 38 bilik dan lima laman berturap granit. Bangunan yang sama turut menggunakan kaca berwarna Art Nouveau dan tangga besi tuang dari Scotland, antara bahan import yang dapat diperoleh oleh keluarga berada di bandar pelabuhan.",
-      "observation": "Di laman tengah, pandang ke atas untuk melihat bingkai langit yang terbentuk daripada bumbung. Kemudian ikuti serambi yang mengelilingi ruang terbuka itu. Perubahan sudut ini membantu menjelaskan bagaimana cahaya sampai ke tingkat berlainan."
+      "observation": "Di laman tengah, pandang ke atas untuk melihat bingkai langit yang terbentuk daripada bumbung. Kemudian ikuti serambi yang mengelilingi ruang terbuka itu. Perubahan sudut ini membantu menjelaskan bagaimana cahaya sampai ke tingkat berlainan.",
+      "category": "Rumah saudagar berlaman tengah dan hotel warisan",
+      "visitDuration": "Peruntukkan 45 minit untuk lawatan berpandu dan sekitar 15 minit untuk ketibaan.",
+      "visitPlan": "Pilih masa lawatan terlebih dahulu dan susun perjalanan kaki mengikut masa itu. Jika datang dari restoran atau menginap di hotel, tanya tempat berkumpul di kaunter.",
+      "culture": "Lihat rumah ini sebagai gambaran keluarga saudagar. Susun atur rumah berlaman tengah Cina berkongsi ruang dengan kaca dan kerja besi import, kesan hubungan perdagangan yang membekalkan pelabuhan.",
+      "cautions": "Biarkan koridor dan ruang peribadi tetamu lapang. Tanya tangga yang digunakan dan tempat untuk berhenti sebelum kumpulan bergerak."
     },
     "zh": {
       "name": "张弼士故居（蓝屋）",
@@ -291,11 +356,24 @@
         [
           "语音导览可以用自己的手机吗？",
           "预订时选择语音导览，出门带上充好电的手机和耳机。"
+        ],
+        [
+          "午饭已经订好了，该怎么安排导览？",
+          "选择结束后还留有步行时间的人工场次。想更灵活地掌握节奏，可选语音导览。"
+        ],
+        [
+          "不参加导览可以看哪里？",
+          "可以从人行道看临街立面。参观内部或到餐厅用餐可通过馆方的预约入口办理。"
         ]
       ],
       "history": "蓝屋原为张弼士的宅邸，他的商业活动横跨区域内多个港口城市。20 世纪 90 年代的修复让传统庭院宅邸恢复使用，也让旧宅得以接待住客和参加公开导览的游客。",
       "architecture": "世界遗产申报资料记载，宅邸有 38 间房和 5 个铺花岗岩的庭院，同一座建筑里还能看到新艺术风格的彩色玻璃和苏格兰铸铁楼梯。把这些材料放在一起看，就能体会富裕港口商家当时如何从外地选购建材。",
-      "observation": "在主庭院抬头看屋檐如何框出一片天空，再把视线转向绕天井而建的走廊。上下换个角度，便能看懂日光如何照到不同楼层。"
+      "observation": "在主庭院抬头看屋檐如何框出一片天空，再把视线转向绕天井而建的走廊。上下换个角度，便能看懂日光如何照到不同楼层。",
+      "category": "商人庭院宅邸与古迹酒店",
+      "visitDuration": "人工导览约 45 分钟，另留约 15 分钟抵达和签到。",
+      "visitPlan": "先挑导览场次，再安排周边步行。如果从餐厅过来或住在蓝屋，先向接待人员问清集合点。",
+      "culture": "可以把蓝屋看成一户港口商家的生活档案。中式庭院布局与进口玻璃、铁艺共存，反映了当时海上贸易怎样为人们的家宅带来远方材料。",
+      "cautions": "给酒店走廊和住客区域留出空间。需要避开楼梯时，先问导览使用哪些楼梯以及在哪儿等候。"
     },
     "operatorSource": "https://www.cheongfatttzemansion.com/"
   },
@@ -345,11 +423,24 @@
         [
           "Can I focus on the ground floor?",
           "Ask the desk for a ground-floor route and an overview of upstairs displays before buying your ticket."
+        ],
+        [
+          "What’s a simple focus for a visit with children?",
+          "Ask them to pick one tile, one garment and one piece of tableware, then match each item to a different part of a household day."
+        ],
+        [
+          "Can we take a quick look close to closing time?",
+          "Ask the entrance desk about last admission. If you have a short slot, prioritise the reception rooms and one collection."
         ]
       ],
       "history": "Kapitan Cina Chung Keng Kwee had the house built at the end of the nineteenth century. The museum now uses its rooms to present domestic customs of the Straits Chinese, whose practices are also visible in Penang’s language, food and family celebrations.",
       "architecture": "The courtyard house brings together carved Chinese woodwork, English floor tiles and Scottish ironwork. In the same view, compare the patterned floor and carved partitions to see how trades from different regions contributed to a single interior.",
-      "observation": "Choose one setting, such as a table laid for guests, and compare its objects with those in a room used by the household. That contrast helps explain how owners presented themselves to visitors and how the home functioned day to day."
+      "observation": "Choose one setting, such as a table laid for guests, and compare its objects with those in a room used by the household. That contrast helps explain how owners presented themselves to visitors and how the home functioned day to day.",
+      "category": "Peranakan domestic heritage museum",
+      "visitDuration": "Allow 60–75 minutes to see several rooms at a comfortable pace.",
+      "visitPlan": "Begin with the formal reception spaces when the rooms are quiet. If you join a group, note any cases you want to return to and ask staff about the permitted route.",
+      "culture": "The recreated Baba and Nyonya rooms show how customs took shape in the Straits Settlements. Try comparing table settings with clothing and furniture to see traditions expressed in ordinary objects.",
+      "cautions": "Look out for thresholds and keep doorways clear. Follow the signs for photographs and refrain from moving furniture to compose a shot."
     },
     "ms": {
       "name": "Rumah Agam Peranakan Pinang",
@@ -393,11 +484,24 @@
         [
           "Bolehkah saya fokus pada aras bawah?",
           "Tanya di kaunter tentang laluan aras bawah dan pameran di tingkat atas sebelum membeli tiket."
+        ],
+        [
+          "Apakah tumpuan mudah untuk lawatan bersama kanak-kanak?",
+          "Minta mereka memilih satu jubin, satu pakaian dan satu pinggan mangkuk, kemudian padankan setiap barang dengan kegiatan harian di rumah."
+        ],
+        [
+          "Bolehkah singgah sekejap sebelum waktu tutup?",
+          "Tanya di kaunter waktu kemasukan terakhir. Jika masa terhad, dahulukan ruang tetamu dan satu koleksi."
         ]
       ],
       "history": "Kapitan Cina Chung Keng Kwee membina rumah ini pada akhir abad ke-19. Kini bilik-biliknya memperlihatkan adat rumah tangga masyarakat Cina Selat, yang pengaruhnya juga kelihatan dalam bahasa, makanan dan perayaan keluarga di Pulau Pinang.",
       "architecture": "Rumah berlaman tengah ini menghimpunkan ukiran kayu Cina, jubin lantai Inggeris dan kerja besi Scotland. Lihat lantai bercorak bersama sekatan berukir untuk memahami sumbangan pertukangan dari pelbagai tempat kepada satu ruang dalaman.",
-      "observation": "Pilih satu susunan, misalnya meja yang disediakan untuk tetamu, dan bandingkan barangannya dengan bilik yang digunakan ahli keluarga. Perbezaan ini menerangkan cara keluarga menerima tetamu dan menjalankan kehidupan harian."
+      "observation": "Pilih satu susunan, misalnya meja yang disediakan untuk tetamu, dan bandingkan barangannya dengan bilik yang digunakan ahli keluarga. Perbezaan ini menerangkan cara keluarga menerima tetamu dan menjalankan kehidupan harian.",
+      "category": "Muzium warisan rumah tangga Peranakan",
+      "visitDuration": "Luangkan 60–75 minit untuk melihat beberapa bilik dengan tenang.",
+      "visitPlan": "Mulakan di ruang tetamu ketika bilik belum penuh. Jika menyertai rombongan, catat pameran yang ingin dilihat semula dan tanya petugas tentang laluan yang dibenarkan.",
+      "culture": "Bilik Baba dan Nyonya yang dilengkapi semula menunjukkan bagaimana adat berkembang di Negeri-Negeri Selat. Bandingkan susun atur meja, pakaian dan perabot untuk melihat adat melalui barangan seharian.",
+      "cautions": "Berhati-hati pada ambang pintu dan beri laluan kepada orang lain. Ikut papan tanda foto dan biarkan perabot pada tempatnya."
     },
     "zh": {
       "name": "槟城侨生博物馆（娘惹博物馆）",
@@ -441,11 +545,24 @@
         [
           "行动不便时可以只看一楼吗？",
           "购票前先在柜台问一楼的动线，以及有哪些展品需要上楼看。"
+        ],
+        [
+          "带孩子参观可以定个什么主题？",
+          "请孩子找一块花砖、一件衣服和一件餐具，想想它们分别与一天中的哪项家庭活动有关。"
+        ],
+        [
+          "快闭馆时还能简单逛一下吗？",
+          "先在入口确认最晚入场时间。时间短可先看会客空间，再挑一组馆藏细看。"
         ]
       ],
       "history": "19 世纪末，华人甲必丹郑景贵建造了这座宅邸。博物馆如今利用原有房间呈现海峡华人的家庭习俗。这些传统在槟城的语言、美食和家庭庆典里仍可体会。",
       "architecture": "这幢庭院式老宅把中式木雕、英国地砖和苏格兰铁艺用在同一个室内。把花砖地面与雕花隔扇放进同一视野，能看出来自不同地区的工艺如何共同装点一处住宅。",
-      "observation": "可选一组陈设细看，比如为客人布置的桌面，再与家人使用的房间比一比。从物件和摆放位置，能看出当时人如何接待来客，以及日常生活怎样展开。"
+      "observation": "可选一组陈设细看，比如为客人布置的桌面，再与家人使用的房间比一比。从物件和摆放位置，能看出当时人如何接待来客，以及日常生活怎样展开。",
+      "category": "土生华人家庭生活博物馆",
+      "visitDuration": "建议留 60–75 分钟，从容细看几个房间。",
+      "visitPlan": "趁展厅人少先看正式会客空间。跟团时可以记下想再看的展柜，结束后问馆员是否能沿原路线返回。",
+      "culture": "重新布置的峇峇娘惹家居，呈现这些习俗怎样在海峡殖民地形成。把餐桌陈设、服饰和家具放在一起比较，就能从日常用品里看出礼节和风尚。",
+      "cautions": "经过门槛时留意脚下，避免停在门洞里。拍照时遵守标示，让家具和展品留在原位。"
     },
     "operatorSource": "https://www.pinangperanakanmansion.com.my/"
   },
@@ -495,11 +612,24 @@
         [
           "Can I pair a tour with other Sun Yat Sen sites?",
           "Ask about the wider Sun Yat Sen heritage trail and choose a few stops after seeing the exhibition’s timeline."
+        ],
+        [
+          "Where should I begin if I do not know the history?",
+          "Read the exhibition timeline and find the entry for 1910 before moving on to the photographs or the house layout."
+        ],
+        [
+          "How do I combine this with the puppet museum?",
+          "Use the two neighbouring door numbers to plan separate entries, and check any booked tour or performance times before setting off."
         ]
       ],
       "history": "The 1910 meeting at this address linked Sun Yat Sen’s plans for an uprising in Guangzhou with overseas support in Penang. The permanent gallery traces that political network in the city before Sun became the provisional president of the new Chinese republic.",
       "architecture": "The street elevation gives little hint of how far the house extends behind it. In the middle, the small courtyard interrupts that depth and creates a source of daylight for rooms set back from Lebuh Armenian.",
-      "observation": "Read the exhibition’s chronology first, then walk back toward the entrance and look at the pocket park directly opposite. The contrast between the quiet street and the international story in the rooms is part of this visit’s appeal."
+      "observation": "Read the exhibition’s chronology first, then walk back toward the entrance and look at the pocket park directly opposite. The contrast between the quiet street and the international story in the rooms is part of this visit’s appeal.",
+      "category": "Historic townhouse and political history museum",
+      "visitDuration": "Allow 35–50 minutes for the exhibition and courtyard.",
+      "visitPlan": "Start at No. 120 before heading next door. Ask about the next English or Mandarin tour at entry, especially if you need to leave by a particular time.",
+      "culture": "The exhibition links early twentieth-century revolutionary organising to the people and meeting places of an overseas Chinese community. The modest townhouse helps make that network tangible.",
+      "cautions": "Keep the passage open while reading labels. Ask about thresholds and the tightest section of the route when bringing a stroller or using a mobility aid."
     },
     "ms": {
       "name": "Muzium Sun Yat Sen Pulau Pinang",
@@ -543,11 +673,24 @@
         [
           "Bolehkah lawatan digabungkan dengan tapak Sun Yat Sen yang lain?",
           "Tanya tentang Jejak Warisan Sun Yat Sen dan pilih beberapa hentian selepas membaca garis masa di muzium."
+        ],
+        [
+          "Di mana patut mula jika belum tahu sejarahnya?",
+          "Baca garis masa pameran dan cari catatan 1910 dahulu, kemudian lihat foto atau susun atur rumah."
+        ],
+        [
+          "Bagaimana hendak melawat muzium boneka juga?",
+          "Gunakan dua nombor pintu bersebelahan dan semak waktu lawatan berpandu atau persembahan sebelum berangkat."
         ]
       ],
       "history": "Pertemuan pada 1910 di alamat ini menghubungkan rancangan Sun Yat Sen untuk kebangkitan di Guangzhou dengan sokongan di Pulau Pinang. Pameran tetap menjejaki jaringan politik itu sebelum Sun menjadi presiden sementara republik China yang baharu.",
       "architecture": "Fasad di jalan tidak memperlihatkan panjang sebenar rumah. Di tengahnya, laman kecil memecahkan susun atur memanjang dan membenarkan cahaya sampai ke bilik yang jauh dari Lebuh Armenian.",
-      "observation": "Baca garis masa pameran, kemudian kembali ke pintu masuk untuk melihat taman kecil di seberang. Jalan yang tenang dan kisah merentasi negara di dalam rumah memberi dua perspektif ketika melawat."
+      "observation": "Baca garis masa pameran, kemudian kembali ke pintu masuk untuk melihat taman kecil di seberang. Jalan yang tenang dan kisah merentasi negara di dalam rumah memberi dua perspektif ketika melawat.",
+      "category": "Rumah bandar bersejarah dan muzium sejarah politik",
+      "visitDuration": "Peruntukkan 35–50 minit untuk pameran dan laman tengah.",
+      "visitPlan": "Mulakan di nombor 120 sebelum menuju ke premis sebelah. Tanya waktu lawatan Inggeris atau Mandarin di pintu masuk, terutama jika perlu beredar pada waktu tertentu.",
+      "culture": "Pameran menghubungkan gerakan revolusi awal abad ke-20 dengan orang dan tempat pertemuan komuniti Cina di luar negara. Rumah yang sederhana ini memberi gambaran tentang jaringan tersebut.",
+      "cautions": "Pastikan lorong kekal lapang ketika membaca label. Jika membawa kereta sorong atau alat bantuan bergerak, tanya tentang ambang dan bahagian laluan paling sempit."
     },
     "zh": {
       "name": "槟城孙中山博物馆",
@@ -591,11 +734,24 @@
         [
           "可以顺路看其他孙中山史迹吗？",
           "先读完馆内时间线，再向馆方了解孙中山史迹步行路线，从中挑几处续走。"
+        ],
+        [
+          "不熟悉这段历史，应该从哪里开始？",
+          "先看展览时间线，找到 1910 年的段落，再转去看相关照片和屋内布局。"
+        ],
+        [
+          "如何和隔壁潮艺馆一起安排？",
+          "按两个相邻门牌分别进馆。两处若分别有导览或演出预约，出门前把场次排开。"
         ]
       ],
       "history": "1910 年在这个门牌发生的聚会，将孙中山筹划广州起义的活动与槟城的海外支持者联系起来。常设展沿着这条线索，讲述他出任中华民国临时大总统之前，在乔治市联络支持者的历史。",
       "architecture": "单看临街立面，很难看出房子向后延伸了多远。中间的小天井打断了狭长的房屋布局，让离打铜仔街较远的房间也能得到日光。",
-      "observation": "先沿展览时间线读一遍，再走回门口看看对面的小公园。街道的一面安静平常，老屋内讲的却是一段跨越国界的历史。"
+      "observation": "先沿展览时间线读一遍，再走回门口看看对面的小公园。街道的一面安静平常，老屋内讲的却是一段跨越国界的历史。",
+      "category": "历史店屋与政治史博物馆",
+      "visitDuration": "展览和庭院建议留 35–50 分钟。",
+      "visitPlan": "从 120 号进门。如果还要去隔壁，先在入口问清下一场英语或普通话导览的时间，再安排两处先后。",
+      "culture": "展览把 20 世纪初的革命组织活动，与海外华人社区里实际出力的人和聚会地点连起来。普通而紧凑的店屋，让这段跨国网络有了可以走进去看的具体空间。",
+      "cautions": "读展签时给过道留出空间。推婴儿车或使用助行器时，先问馆员哪里有门槛、哪段最窄。"
     },
     "operatorSource": "https://mypenang.gov.my/view_directory.php?id=ODZaKytQZlFDK2lzaVdkaWE5KzFIUT09"
   },
@@ -645,11 +801,24 @@
         [
           "How can I avoid going to the wrong site?",
           "Check for Lebuh Farquhar and number 1 on your route. The museum board’s Jalan Macalister address serves other galleries."
+        ],
+        [
+          "What day suits a museum-heavy itinerary?",
+          "Avoid Friday for the state museum. Use the board’s notice to check holiday closures when pairing it with another museum."
+        ],
+        [
+          "Is there a route for a shorter first visit?",
+          "Choose two subjects on arrival, such as school life and a second gallery about Penang, and give each time instead of moving through every case."
         ]
       ],
       "history": "Penang Free School occupied the building before moving to its newer premises in 1928. Hutchings School followed, and the state museum took over the building in the 1960s. The board formally reopened the restored museum on 23 July 2026.",
       "architecture": "Start with the window bays of the former school when looking at the facade. The layout of separate rooms helps set the rhythm inside, where the building’s school history is interpreted alongside displays on the state.",
-      "observation": "When visiting with children, pick out one familiar feature in the old school displays and then look for an unfamiliar object in another gallery. Put the two side by side in your conversation to compare school life and wider changes in Penang."
+      "observation": "When visiting with children, pick out one familiar feature in the old school displays and then look for an unfamiliar object in another gallery. Put the two side by side in your conversation to compare school life and wider changes in Penang.",
+      "category": "State history museum in a former school",
+      "visitDuration": "Allow 60–90 minutes, depending on how many galleries you read.",
+      "visitPlan": "Check which rooms are open when you arrive. Start with the former-school section if the building is your main interest, then choose another gallery before the cases start to blur together.",
+      "culture": "The old school building anchors a story about education and public life. Looking at the school exhibits and the state history material in the same visit gives you both a room-scale view and a broader view of Penang.",
+      "cautions": "Use the Farquhar Street opening notice for holidays. If you need a reduced route with fewer stairs, ask about gallery access before paying."
     },
     "ms": {
       "name": "Muzium Negeri Pulau Pinang",
@@ -693,11 +862,24 @@
         [
           "Bagaimana hendak mengelakkan tersalah tempat?",
           "Semak bahawa laluan menunjukkan Lebuh Farquhar dan nombor 1. Alamat lembaga di Jalan Macalister digunakan untuk galeri lain."
+        ],
+        [
+          "Hari apakah sesuai untuk rancangan yang melibatkan beberapa muzium?",
+          "Elakkan Jumaat untuk muzium negeri. Semak pengumuman lembaga tentang cuti umum jika mahu singgah ke muzium lain juga."
+        ],
+        [
+          "Adakah cara untuk memendekkan lawatan pertama?",
+          "Pilih dua tema apabila tiba, seperti kehidupan sekolah dan satu galeri tentang Pulau Pinang, lalu peruntukkan masa untuk kedua-duanya."
         ]
       ],
       "history": "Penang Free School pernah menggunakan bangunan ini sebelum berpindah pada 1928. Sekolah Hutchings menyusul dan muzium negeri mengambil alih bangunan pada 1960-an. Lembaga merasmikan pembukaan semula muzium yang dipulihara pada 23 Julai 2026.",
       "architecture": "Lihat jajaran tingkap sekolah lama pada fasad sebelum masuk. Susun atur bilik berasingan turut membentuk rentak lawatan di dalam, apabila kisah sekolah disampaikan bersama pameran sejarah negeri.",
-      "observation": "Bersama anak kecil, pilih satu benda yang dikenali dalam pameran sekolah dan satu objek yang belum pernah dilihat di galeri lain. Gunakan kedua-dua objek untuk berbual tentang kehidupan di sekolah dan perubahan di Pulau Pinang."
+      "observation": "Bersama anak kecil, pilih satu benda yang dikenali dalam pameran sekolah dan satu objek yang belum pernah dilihat di galeri lain. Gunakan kedua-dua objek untuk berbual tentang kehidupan di sekolah dan perubahan di Pulau Pinang.",
+      "category": "Muzium sejarah negeri dalam bekas sekolah",
+      "visitDuration": "Peruntukkan 60–90 minit mengikut jumlah galeri yang ingin diteliti.",
+      "visitPlan": "Tanya ruang yang dibuka ketika tiba. Mulakan di bahagian sekolah lama jika bangunan menjadi tumpuan, kemudian pilih satu galeri lagi supaya sempat meneliti koleksi.",
+      "culture": "Bangunan sekolah lama membawa kisah pendidikan dan kehidupan awam. Melihat pameran sekolah dan sejarah negeri dalam satu lawatan membantu memahami kehidupan dalam bilik darjah serta perubahan di Pulau Pinang.",
+      "cautions": "Rujuk pengumuman Lebuh Farquhar untuk cuti umum. Jika perlu laluan dengan kurang tangga, tanya tentang akses galeri sebelum membeli tiket."
     },
     "zh": {
       "name": "槟城州立博物馆",
@@ -741,11 +923,24 @@
         [
           "怎么避免导航去错馆？",
           "核对终点为华盖街 1 号。博物馆委员会在中路另有展馆。"
+        ],
+        [
+          "安排一天逛几个博物馆，哪天适合来州博？",
+          "避开星期五。要与其他博物馆一起逛时，也要先看馆方的假日闭馆公告。"
+        ],
+        [
+          "第一次来又赶时间，怎么选展厅？",
+          "入馆先定两个主题，比如学校生活，再加一间州史展厅。把时间留给主动选出来的展品。"
         ]
       ],
       "history": "槟城大英义学曾在这座楼里办学，1928 年迁入新校舍。其后是哈清学校使用这座建筑，州立博物馆于 20 世纪 60 年代进驻。修复后，馆方在 2026 年 7 月 23 日举行重新开放仪式。",
       "architecture": "进门前沿旧校舍立面看一看重复排列的窗户。进入旧校舍后，分隔开的房间决定了看展的节奏，馆方也借这些空间把学校历史串进州史展览。",
-      "observation": "带孩子看展，可先在学校主题展里挑一件孩子熟悉的东西，再去另一间找一件陌生物件。把两件放到一起讨论，既能聊旧日的校园，也能讲到槟城更广泛的变化。"
+      "observation": "带孩子看展，可先在学校主题展里挑一件孩子熟悉的东西，再去另一间找一件陌生物件。把两件放到一起讨论，既能聊旧日的校园，也能讲到槟城更广泛的变化。",
+      "category": "旧校舍内的州史博物馆",
+      "visitDuration": "建议留 60–90 分钟，按打算细看的展厅数量调整。",
+      "visitPlan": "到馆可先问当天开放哪些区域。对建筑感兴趣就从旧学校展区开始，再挑一间州史展厅细读，给每件选中的展品一点时间。",
+      "culture": "老校舍是讲述槟城教育和公共生活的一个切入口。把学校主题展与州史展放在同一次参观，可以看到一间教室里的日常，也能把它放进槟城更长的历史中理解。",
+      "cautions": "逢节日查看华盖街馆址的公告。想避开楼梯时，购票前先问哪些展区可以直达。"
     },
     "operatorSource": "https://penangmuseum.gov.my/contact-us/"
   },
@@ -795,11 +990,24 @@
         [
           "Can I use the visit to plan lunch?",
           "Yes. Pick two unfamiliar dishes in the museum, check what they contain, then look for their names on nearby menus."
+        ],
+        [
+          "How can I remember the names of dishes I want to try?",
+          "Take a picture of the display label or type the spelling into your phone before leaving the museum."
+        ],
+        [
+          "Is it worth coming if I’m short on time?",
+          "Use a shorter visit to compare one type of dish and take one photo with a giant model. Save tasting for the next stop."
         ]
       ],
       "history": "The museum opened in 2015, when specialised museums were emerging around central George Town. Its subject is the food culture people already encounter on Beach Street and nearby, from hawker dishes to sweets and drinks.",
       "architecture": "Look at the street-facing exterior before going inside. The 1940s Art Deco premises on this commercial street now use their indoor exhibition rooms for oversized dishes; some models are set out specifically for a portrait that plays with their scale.",
-      "observation": "Try choosing one family of dishes, such as noodles, and compare toppings and broth from plate to plate. Once outside, use the display names to read hawker menus more confidently."
+      "observation": "Try choosing one family of dishes, such as noodles, and compare toppings and broth from plate to plate. Once outside, use the display names to read hawker menus more confidently.",
+      "category": "Food culture and interactive model museum",
+      "visitDuration": "Allow 45–60 minutes before your next meal stop.",
+      "visitPlan": "Start with the labels beside everyday dishes, then leave time for the oversize displays. If lunch is your next stop, make a short list before exiting.",
+      "culture": "Hawker cooking is a daily part of George Town’s heritage. The models help connect a written dish name with ingredients and serving styles you will see on the street.",
+      "cautions": "Keep camera bags clear of crowded sets. Use the displays to discuss ingredients and ask the food vendor directly about allergies when eating afterward."
     },
     "ms": {
       "name": "Muzium Wonderfood Pulau Pinang",
@@ -843,11 +1051,24 @@
         [
           "Bolehkah lawatan membantu memilih makan tengah hari?",
           "Ya. Pilih dua hidangan yang belum dikenali, semak ramuannya dan cari nama itu dalam menu berhampiran."
+        ],
+        [
+          "Bagaimana untuk mengingati nama makanan yang ingin dicuba?",
+          "Ambil gambar label pameran atau catat ejaannya dalam telefon sebelum keluar."
+        ],
+        [
+          "Berbaloi jika masa terhad?",
+          "Gunakan lawatan pendek untuk membandingkan satu jenis hidangan dan mengambil satu foto dengan model gergasi. Cuba makanan sebenar pada hentian seterusnya."
         ]
       ],
       "history": "Muzium dibuka pada 2015, ketika muzium khusus mula berkembang di pusat George Town. Temanya ialah budaya makanan yang hidup di Lebuh Pantai dan sekitarnya, daripada hidangan penjaja hingga manisan dan minuman.",
       "architecture": "Lihat muka bangunan dari jalan sebelum masuk. Premis Art Deco 1940-an di jalan perdagangan ini kini menempatkan model hidangan besar. Ada model yang disusun untuk bergambar dan membandingkan saiz.",
-      "observation": "Pilih satu kumpulan hidangan seperti mi, kemudian bandingkan lauk tabur dan kuah daripada satu pinggan ke pinggan lain. Selepas keluar, cuba gunakan nama dalam pameran untuk membaca menu penjaja."
+      "observation": "Pilih satu kumpulan hidangan seperti mi, kemudian bandingkan lauk tabur dan kuah daripada satu pinggan ke pinggan lain. Selepas keluar, cuba gunakan nama dalam pameran untuk membaca menu penjaja.",
+      "category": "Muzium budaya makanan dan model interaktif",
+      "visitDuration": "Peruntukkan 45–60 minit sebelum berhenti makan.",
+      "visitPlan": "Mulakan dengan label hidangan harian dan luangkan masa untuk model gergasi. Jika akan makan selepas lawatan, catat hidangan yang ingin dicuba sebelum keluar.",
+      "culture": "Masakan penjaja ialah sebahagian daripada warisan harian George Town. Model menghubungkan nama hidangan dengan bahan dan cara hidangan yang anda temui di gerai.",
+      "cautions": "Jauhkan beg kamera dari laluan di set yang sesak. Rujuk pameran untuk mengenal bahan dan tanya penjaja sendiri tentang alahan apabila makan nanti."
     },
     "zh": {
       "name": "槟城食物狂想馆",
@@ -891,11 +1112,24 @@
         [
           "参观完可以顺便决定吃什么午饭吗？",
           "可以。在馆里挑两道没吃过的，看看配料，再去附近摊档的菜单上找名字。"
+        ],
+        [
+          "怎样记住想尝的菜名？",
+          "离馆前拍下对应展签，或把菜名记进手机。"
+        ],
+        [
+          "时间很紧，还值得进馆吗？",
+          "短游可以只选一类菜认真比较，再和一个巨型模型合影。品尝地道口味留到下一站。"
         ]
       ],
       "history": "这家博物馆于 2015 年开业，当时乔治市中心陆续出现专门介绍某一主题的博物馆。它把土库街及周边原本就有的饮食文化放进展厅，从街边摊贩的菜肴讲到甜点和饮品。",
       "architecture": "进门前先看面向街道的立面。这幢 20 世纪 40 年代的装饰艺术风格建筑坐落于老商业街，室内转作巨型食物模型的展厅，也留出能拍出人与食物尺寸反差的布景。",
-      "observation": "可以挑一类食物细看，比如沿着几种面食对照配菜和汤底。逛完把展签上的菜名记下来，去摊档时更容易读菜单。"
+      "observation": "可以挑一类食物细看，比如沿着几种面食对照配菜和汤底。逛完把展签上的菜名记下来，去摊档时更容易读菜单。",
+      "category": "饮食文化与互动模型博物馆",
+      "visitDuration": "建议留 45–60 分钟，再安排下一站吃饭。",
+      "visitPlan": "先读常见菜肴旁的展签，再留时间去巨型模型区拍照。逛完要吃午饭的话，离馆前记下两三道想尝的菜。",
+      "culture": "摊档料理是乔治市仍在延续的生活文化。模型把菜单上的菜名，与老街摊档实际会见到的配料和装盘方式对应起来。",
+      "cautions": "不要把相机包放在拥挤布景的过道。展品适合认识食材，有食物过敏时，实际点菜仍要直接问摊主。"
     },
     "operatorSource": "https://wonderfoodmuseum.com.my/"
   },
@@ -945,11 +1179,24 @@
         [
           "Which exhibits work for one visitor?",
           "Start with a scene signed for one participant. Ask a staff member to take the shot you want from the marker."
+        ],
+        [
+          "What if there is a queue for a scene?",
+          "Try a less crowded display while you wait, then return to the scene you most want to photograph."
+        ],
+        [
+          "Can we see the exhibits without posing?",
+          "Yes. Watch how a flat image looks different from the marker, then compare it with a side view to see how the perspective works."
         ]
       ],
       "history": "Archival photographs show the museum open on Lebuh Penang by 2015. The museum developed two contrasting strands of imagery, one drawn from local life and one from modern popular subjects. The clan jetties and old trolleybus give visitors two ways into Penang’s street history.",
       "architecture": "Look for the upstairs arched windows and pilasters of the converted building. Inside, some scenes use flat paintings that only appear to project outwards from the camera mark; others use objects and staged rooms to make visitors part of the composition.",
-      "observation": "Try the scene featuring an old Penang trolleybus. Take one photograph from the marked point and a second from a different angle so you can compare the finished illusion with what creates it."
+      "observation": "Try the scene featuring an old Penang trolleybus. Take one photograph from the marked point and a second from a different angle so you can compare the finished illusion with what creates it.",
+      "category": "Interactive optical illusion gallery",
+      "visitDuration": "Allow 45–75 minutes, especially if you want group photos.",
+      "visitPlan": "Start with a scene marked for your group size. Use the first photograph to learn the position markers before tackling the sets that need more setup.",
+      "culture": "Scenes based on the Penang trolleybus, bullock carts and clan jetties give the playful format a local layer. See which subjects you recognise when you step back out onto the historic streets.",
+      "cautions": "Stay on the position marks and wait for the previous group to finish. Keep your bag and phone out of the way as people step backward for photographs."
     },
     "ms": {
       "name": "Muzium Seni Tipu 3D Pulau Pinang",
@@ -993,11 +1240,24 @@
         [
           "Adegan mana sesuai untuk seorang pelawat?",
           "Mulakan dengan adegan bertanda untuk seorang peserta dan minta petugas mengambil gambar dari tempat yang ditanda."
+        ],
+        [
+          "Apa yang boleh dibuat jika satu adegan mempunyai barisan?",
+          "Cuba pameran yang kurang sesak dahulu, kemudian kembali ke adegan yang paling ingin dirakam."
+        ],
+        [
+          "Bolehkah melihat pameran tanpa bergaya untuk gambar?",
+          "Boleh. Lihat bagaimana lukisan rata berubah dari titik bertanda, kemudian lihat dari tepi untuk memahami perspektif."
         ]
       ],
       "history": "Foto arkib menunjukkan muzium sudah dibuka di Lebuh Penang pada 2015. Muzium mengetengahkan dua kumpulan imej, satu daripada kehidupan tempatan dan satu daripada budaya popular moden. Jeti rumah kongsi dan bas troli lama memperkenalkan dua sisi sejarah jalan Pulau Pinang.",
       "architecture": "Cari tingkap melengkung di tingkat atas dan tiang lekap pada bangunan yang disesuaikan ini. Di dalam, ada lukisan rata yang kelihatan timbul hanya dari tanda kedudukan kamera, manakala adegan lain menggunakan objek dan bilik yang disusun seperti pentas.",
-      "observation": "Cuba adegan bas troli lama Pulau Pinang. Ambil satu gambar dari titik yang ditanda dan satu lagi dari sudut berlainan untuk melihat perbezaan antara ilusi dengan cara ia terhasil."
+      "observation": "Cuba adegan bas troli lama Pulau Pinang. Ambil satu gambar dari titik yang ditanda dan satu lagi dari sudut berlainan untuk melihat perbezaan antara ilusi dengan cara ia terhasil.",
+      "category": "Galeri ilusi optik interaktif",
+      "visitDuration": "Peruntukkan 45–75 minit, terutama jika mahu mengambil gambar berkumpulan.",
+      "visitPlan": "Mulakan dengan adegan bertanda untuk saiz kumpulan anda. Gunakan gambar pertama untuk memahami tanda kedudukan sebelum mencuba set yang mengambil masa lebih lama.",
+      "culture": "Latar bas troli Pulau Pinang, kereta lembu dan jeti rumah kongsi membawa unsur tempatan ke dalam lawatan yang santai. Lihat tema mana yang dapat dikenali semula apabila keluar ke jalan warisan.",
+      "cautions": "Ikut tanda kedudukan dan tunggu kumpulan sebelumnya selesai. Jaga beg serta telefon supaya laluan kekal lapang ketika orang berundur untuk bergambar."
     },
     "zh": {
       "name": "槟城 3D 幻觉立体美术馆",
@@ -1041,11 +1301,24 @@
         [
           "独自来时先选哪个布景？",
           "从注明适合一人的场景开始，可请馆员站在标记机位帮忙拍。"
+        ],
+        [
+          "喜欢的场景有人排队怎么办？",
+          "先拍人少的场景，过一会儿再回来排想拍的那一处。"
+        ],
+        [
+          "不摆姿势也能参观吗？",
+          "可以。先从指定点看平面画，再移到侧面比较，体会透视怎样改变眼前的画面。"
         ]
       ],
       "history": "旧照片显示，这家馆在 2015 年已经于槟榔街营业。馆内并列两类布景，一类取材于槟城生活，另一类走现代流行题材。姓氏桥和老式无轨电车两个场景，可以用来认识槟城的旧街巷。",
       "architecture": "从街上看改作展馆的老楼，留意楼上拱窗和立面壁柱。进门后，有些平面画从标记好的机位拍才显得向外凸出，有些则依靠实物和布置好的房间把游客纳入画面。",
-      "observation": "试试老式无轨电车场景。先在指定点拍一张，再换个角度拍一张，对照两张照片就能看出立体错觉怎样形成。"
+      "observation": "试试老式无轨电车场景。先在指定点拍一张，再换个角度拍一张，对照两张照片就能看出立体错觉怎样形成。",
+      "category": "互动光学错觉展馆",
+      "visitDuration": "建议留 45–75 分钟，拍团体照可多留一点。",
+      "visitPlan": "先找标示人数与你们相符的布景。拍第一张时熟悉位置标记，再去需要多人配合或反复调整的场景。",
+      "culture": "老式无轨电车、牛车和姓氏桥把乔治市的旧日生活搬进了互动布景。回到街上可以继续留意，哪些地名和元素还找得到。",
+      "cautions": "照着位置标记站，等上一组拍完再进入。多人倒步找角度时，把包和手机收好，避免占用过道。"
     },
     "operatorSource": "https://1.bp.blogspot.com/-bquqqUzlmPU/VeUnixVzTuI/AAAAAAAATJw/2hAivebu79U/s1600/Photo%2B01.JPG"
   },
@@ -1095,11 +1368,24 @@
         [
           "What makes batik painting different from a stamped pattern?",
           "Look for how artists place wax-resist lines and dyed areas to build an individual picture rather than repeating a motif across the cloth."
+        ],
+        [
+          "What’s a good first comparison for someone new to batik?",
+          "Compare an area with hard edges to a softer field of dye, then look for the same contrast in a second artist’s work."
+        ],
+        [
+          "Can this be my only Armenian Street stop?",
+          "Yes. Reserve time to see the gallery and spend a few minutes afterward identifying the shophouse row from the public street."
         ]
       ],
       "history": "Founder Dr Tan Chong Guan introduced the museum to Penang Heritage Trust visitors in 2013. The collection traces the work of artists such as Chuah Thean Teng, who developed batik as a painting medium in Malaysia from the 1950s.",
       "architecture": "On the gallery floor, look past the paintings to the long shape of the former shophouse. White display walls, floor tiles and exposed timber beams show how an old street building has been reused for art.",
-      "observation": "Compare a figurative scene with a more stylised work. Notice when a strong outline defines the subject and when softer colour or a fine crackle texture carries the composition instead."
+      "observation": "Compare a figurative scene with a more stylised work. Notice when a strong outline defines the subject and when softer colour or a fine crackle texture carries the composition instead.",
+      "category": "Malaysian batik painting gallery",
+      "visitDuration": "Allow 35–50 minutes to see the technique and several artists’ works.",
+      "visitPlan": "Fit this indoor visit between outdoor stops on Lebuh Armenian and use the entrance notice for any holiday changes. Pick a small number of works to read visually before moving on.",
+      "culture": "Exhibits put an old cloth-making technique into the context of Malaysian painting. Follow how different artists use wax-resist boundaries and layers of dye to compose their own subjects.",
+      "cautions": "Avoid touching fabric and frames. Ask about camera rules and check the holiday calendar before committing to a visit."
     },
     "ms": {
       "name": "Muzium Lukisan Batik Pulau Pinang",
@@ -1143,11 +1429,24 @@
         [
           "Apakah beza lukisan batik dengan corak yang dicap?",
           "Lihat cara pelukis menyusun garisan lilin dan kawasan berwarna untuk membina satu gambar yang tersendiri dan bukannya mengulang motif pada kain."
+        ],
+        [
+          "Apakah perbandingan awal yang sesuai untuk pengunjung baharu?",
+          "Bandingkan bahagian bergaris tegas dengan warna yang lebih lembut, kemudian cari perbezaan yang sama dalam karya pelukis lain."
+        ],
+        [
+          "Bolehkah ini menjadi satu-satunya hentian di Lebuh Armenian?",
+          "Boleh. Peruntukkan masa untuk galeri dan beberapa minit selepas itu bagi melihat deretan rumah kedai dari jalan awam."
         ]
       ],
       "history": "Pengasas Dr Tan Chong Guan memperkenalkan muzium kepada pelawat Persatuan Warisan Pulau Pinang pada 2013. Koleksinya menjejaki karya pelukis seperti Chuah Thean Teng yang mengembangkan batik sebagai medium lukisan di Malaysia sejak 1950-an.",
       "architecture": "Di ruang galeri, perhatikan bentuk memanjang bekas rumah kedai di sebalik lukisan. Dinding pameran putih, jubin lantai dan gelegar kayu terbuka menunjukkan bagaimana bangunan lama digunakan semula untuk seni.",
-      "observation": "Bandingkan adegan berfigura dengan karya yang lebih bergaya. Lihat bila garis tegas membentuk subjek dan bila warna lembut atau tekstur retak halus menyusun komposisinya."
+      "observation": "Bandingkan adegan berfigura dengan karya yang lebih bergaya. Lihat bila garis tegas membentuk subjek dan bila warna lembut atau tekstur retak halus menyusun komposisinya.",
+      "category": "Galeri lukisan batik Malaysia",
+      "visitDuration": "Peruntukkan 35–50 minit untuk melihat teknik dan karya beberapa orang pelukis.",
+      "visitPlan": "Selitkan lawatan dalam bangunan ini antara hentian terbuka di Lebuh Armenian dan semak notis masuk pada cuti umum. Pilih beberapa karya untuk diteliti sebelum beralih.",
+      "culture": "Pameran meletakkan teknik kain lama dalam konteks lukisan Malaysia. Lihat cara pelukis menyusun garisan lilin dan lapisan warna untuk membina subjek masing-masing.",
+      "cautions": "Elakkan menyentuh kain dan bingkai. Tanya peraturan kamera dan semak cuti umum sebelum menetapkan lawatan."
     },
     "zh": {
       "name": "槟城蜡染画博物馆",
@@ -1191,11 +1490,24 @@
         [
           "蜡染画和盖印的布纹有什么区别？",
           "找找画家如何用蜡线和染色区域组成一幅独立画面，再和按一定规律重复的布纹比较。"
+        ],
+        [
+          "第一次看蜡染画，可以先比较什么？",
+          "先在同一幅画里找边界清晰和颜色柔和的部分，再去另一位画家的作品里找相同对比。"
+        ],
+        [
+          "可以只在打铜仔街参观这一站吗？",
+          "可以。留够馆内看画的时间，出来后再从公共步道看看整排店屋。"
         ]
       ],
       "history": "创办人Dr Tan Chong Guan于 2013 年接待过槟城古迹信托会的参访团。馆藏追溯蔡天定等艺术家的创作，展示蜡染从 20 世纪 50 年代起在马来西亚如何发展为绘画媒介。",
       "architecture": "看画时也可以环顾展厅，留意旧店屋狭长的平面。白色展墙、地砖和露出的木梁同处一室，能看见老建筑转作艺术空间的痕迹。",
-      "observation": "挑一幅有人物的作品，再找一幅较为写意的作品。看看有的画靠利落轮廓突出主题，有的则由柔和的色面和细小裂纹组织画面。"
+      "observation": "挑一幅有人物的作品，再找一幅较为写意的作品。看看有的画靠利落轮廓突出主题，有的则由柔和的色面和细小裂纹组织画面。",
+      "category": "马来西亚蜡染绘画展馆",
+      "visitDuration": "建议留 35–50 分钟，看工艺以及几位画家的作品。",
+      "visitPlan": "可把这处室内馆放在打铜仔街的户外景点之间，节假日留意入口公告。先挑几幅画多看一会儿，再决定下一组重点。",
+      "culture": "展览把传统布面防染工艺放进马来西亚绘画发展中。沿着不同画家的蜡线边缘、染料叠色和选题看，就能看出同一套技术如何形成不同个人风格。",
+      "cautions": "避免触摸织物和画框。拍照前问清规则，安排日期时看看公共假日。"
     },
     "operatorSource": "https://pht.org.my/batik-painting-museum/"
   },
@@ -1245,11 +1557,24 @@
         [
           "Can I see puppets and opera costumes on the same visit?",
           "Yes. Use one character type as a comparison and look at how its clothing changes between a small puppet and a live performer."
+        ],
+        [
+          "Can I visit if I arrive after a demonstration has started?",
+          "Check with the desk before entering the performance space. If entry is held, ask which display rooms are available in the meantime."
+        ],
+        [
+          "How can I tell an iron-rod puppet from a glove puppet?",
+          "Look for slender rods attached to the figure’s limbs. A glove puppet instead moves when a hand inside it controls its head and arms."
         ]
       ],
       "history": "The Teochew Puppet and Opera House was established in 2014. It is based at Mor Hun Villa, a clubhouse made available to the local Teochew community after businessman Lim Lian Teng acquired the property in 1930.",
       "architecture": "Find the Mor Hun Villa sign and the older shophouse details around its entrance as you arrive. The indoor displays use the clubhouse rooms to bring costumes, instruments, props and puppets into the same visit.",
-      "observation": "Teochew iron-rod puppetry uses slender rods to animate the figure. Look at the puppets’ limbs and their connection points, then compare the puppets’ costumes with garments used by live opera performers."
+      "observation": "Teochew iron-rod puppetry uses slender rods to animate the figure. Look at the puppets’ limbs and their connection points, then compare the puppets’ costumes with garments used by live opera performers.",
+      "category": "Teochew opera and iron-rod puppetry house",
+      "visitDuration": "Allow 40–50 minutes for the exhibition, with extra time for a booked event.",
+      "visitPlan": "If a performance already has a start time, arrange the neighbouring house museums around it. On a gallery-only visit, begin at the costume and puppet cases and ask about later shows at the desk.",
+      "culture": "The exhibition connects Teochew community clubs with a performing art that continues through education, rehearsals and festivals. Comparing costume details at two scales brings the work of performers and makers into view.",
+      "cautions": "Keep old puppets and costumes untouched. Check the venue’s photo and video rules before a live event and stay out of performers’ paths."
     },
     "ms": {
       "name": "Rumah Boneka dan Opera Teochew",
@@ -1293,11 +1618,24 @@
         [
           "Bolehkah melihat boneka dan kostum opera dalam lawatan yang sama?",
           "Boleh. Pilih satu jenis watak dan bandingkan bagaimana pakaiannya berubah antara boneka kecil dengan pelakon di pentas."
+        ],
+        [
+          "Bolehkah saya masuk jika demonstrasi sudah bermula?",
+          "Tanya di kaunter sebelum masuk ke ruang persembahan. Jika belum boleh masuk, tanya ruang pameran yang terbuka sementara menunggu."
+        ],
+        [
+          "Bagaimanakah membezakan boneka rod besi dengan boneka sarung tangan?",
+          "Cari rod halus yang bersambung pada anggota boneka. Boneka sarung tangan digerakkan dengan tangan pemain di dalam badan boneka."
         ]
       ],
       "history": "Rumah Boneka dan Opera Teochew ditubuhkan pada 2014. Ia berpusat di Mor Hun Villa, rumah kelab masyarakat Teochew yang disediakan selepas ahli perniagaan Lim Lian Teng memperoleh bangunan itu pada 1930.",
       "architecture": "Cari papan tanda Mor Hun Villa dan perincian rumah kedai lama di sekitar pintu masuk. Ruang rumah kelab kini menghimpunkan kostum, alat muzik, peralatan pentas dan boneka dalam satu lawatan.",
-      "observation": "Boneka Teochew digerakkan menggunakan rod besi halus. Perhatikan anggota boneka dan sambungan rod, kemudian bandingkan pakaian boneka dengan kostum yang dipakai pelakon opera."
+      "observation": "Boneka Teochew digerakkan menggunakan rod besi halus. Perhatikan anggota boneka dan sambungan rod, kemudian bandingkan pakaian boneka dengan kostum yang dipakai pelakon opera.",
+      "category": "Rumah opera dan boneka rod besi Teochew",
+      "visitDuration": "Peruntukkan 40–50 minit untuk pameran dan masa tambahan bagi acara yang ditempah.",
+      "visitPlan": "Jika persembahan sudah mempunyai waktu mula, atur lawatan ke rumah muzium berdekatan mengikut waktu itu. Untuk lawatan galeri sahaja, lihat kostum dan boneka sebelum bertanya di kaunter tentang persembahan seterusnya.",
+      "culture": "Pameran menghubungkan kelab komuniti Teochew dengan seni pentas yang diteruskan melalui pendidikan, latihan dan perayaan. Membandingkan pakaian dalam dua saiz menunjukkan kerja pelakon dan pembuat kostum.",
+      "cautions": "Jangan sentuh boneka atau pakaian lama. Semak peraturan foto dan video sebelum persembahan dan kosongkan laluan pemain."
     },
     "zh": {
       "name": "潮艺馆（潮州木偶与戏曲馆）",
@@ -1341,11 +1679,24 @@
         [
           "一次参观能看到木偶和真人戏服吗？",
           "可以。挑一种相似的角色，对照小木偶和舞台演员的服饰处理。"
+        ],
+        [
+          "演示开始后才到，还能进去吗？",
+          "先在柜台问能否入场。如需等候，可询问当时仍开放哪些展区。"
+        ],
+        [
+          "铁枝木偶与掌中木偶怎么分？",
+          "看偶身四肢是否连接细杆。掌中木偶则由操偶者伸手入偶身带动头和手臂。"
         ]
       ],
       "history": "潮艺馆成立于 2014 年，设于慕韩别墅。1930 年，潮商林连登购入现址，此后将建筑提供给槟城潮人社群作为慕韩别墅的会所。",
       "architecture": "到门口可以找「慕韩别墅」招牌，顺带看看入口周边的旧店屋细节。展览沿用会所房间，把服装、乐器、舞台道具和木偶放在同一条参观动线上。",
-      "observation": "潮州铁枝木偶由细长铁枝操控。留意木偶四肢与铁枝的连接位置，再把偶身衣饰与真人潮剧演员穿的戏服比较。"
+      "observation": "潮州铁枝木偶由细长铁枝操控。留意木偶四肢与铁枝的连接位置，再把偶身衣饰与真人潮剧演员穿的戏服比较。",
+      "category": "潮剧与铁枝木偶艺术馆",
+      "visitDuration": "只看展览建议留 40–50 分钟，已预约演出的时间另加。",
+      "visitPlan": "若预约了演出，先固定开场时段，再安排附近老宅博物馆。只看展览，可先比较木偶和戏服，再在柜台问近期演出。",
+      "culture": "展览把潮人社团与剧艺的传承连在一起。演出通过教学、排练和节庆延续，真人戏服和木偶衣饰的不同尺寸，也能让人看见演员与工匠的配合。",
+      "cautions": "勿触摸旧木偶与戏服。看演出前先查看拍摄规定，并给演员留出进出舞台的通道。"
     },
     "operatorSource": "https://teochewpuppet.com/moved-to-life-2026/about/?lang=en"
   },
@@ -1395,11 +1746,24 @@
         [
           "Can part of our group skip this stop?",
           "Yes. Agree on a later meeting point on Lebuh Melayu or plan a street and food stop while the rest of the group goes inside."
+        ],
+        [
+          "Do I need to recognise the stories before visiting?",
+          "No. Start with a label for one character and compare the description with its display before moving on."
+        ],
+        [
+          "What if someone is uncomfortable with flash or dark rooms?",
+          "Ask staff about the lighting and route before admission. The group can also arrange to meet afterward if one person prefers to wait outside."
         ]
       ],
       "history": "The privately run Ghost Museum opened in 2015, in the same period as other themed museums that broadened George Town’s visitor mix. It chose local legends as its subject and presents them through staged scenes and explanatory displays.",
       "architecture": "Before entering, look at the narrow shophouse frontage under the sign on Lebuh Melayu. Inside, room-scale sets and low lighting change as visitors move from story to story.",
-      "observation": "Pick one figure and read its label before looking at the set. Then compare it with another figure’s setting to see how lighting, costume and props differentiate one local story from another."
+      "observation": "Pick one figure and read its label before looking at the set. Then compare it with another figure’s setting to see how lighting, costume and props differentiate one local story from another.",
+      "category": "Folklore and theatrical horror museum",
+      "visitDuration": "Allow 35–50 minutes for a compact indoor visit.",
+      "visitPlan": "If the group has mixed preferences, settle who will enter before buying tickets. Start with the story labels and leave staged photos for the displays everyone is comfortable with.",
+      "culture": "Locally told stories about figures such as the Pontianak, Toyol and Orang Minyak travel between families, popular entertainment and museum scenes. The labels and sets together show how one telling is staged for visitors.",
+      "cautions": "Low-light rooms and disturbing imagery can be uncomfortable. Ask staff about the route and how to exit early if someone needs a break."
     },
     "ms": {
       "name": "Muzium Hantu Pulau Pinang",
@@ -1443,11 +1807,24 @@
         [
           "Bolehkah sebahagian rombongan melangkau hentian ini?",
           "Boleh. Aturkan tempat bertemu di Lebuh Melayu atau rancang singgah makan sementara yang lain masuk."
+        ],
+        [
+          "Perlukah saya tahu cerita ini sebelum masuk?",
+          "Tidak. Baca label satu watak dan bandingkan penerangan dengan latarnya sebelum meneruskan lawatan."
+        ],
+        [
+          "Bagaimana jika ada yang kurang selesa dengan denyar atau ruang gelap?",
+          "Tanya petugas tentang cahaya dan laluan sebelum membeli tiket. Ahli kumpulan juga boleh bertemu selepas lawatan jika ada yang mahu menunggu di luar."
         ]
       ],
       "history": "Muzium Hantu ialah muzium swasta yang dibuka pada 2015, ketika muzium bertema mula menambah pilihan lawatan di George Town. Muzium menumpukan legenda tempatan melalui latar pentas dan pameran penerangan.",
       "architecture": "Sebelum masuk, lihat muka rumah kedai yang sempit di bawah papan tanda Lebuh Melayu. Di dalam, latar bersaiz bilik dan pencahayaan rendah berubah apabila pelawat bergerak dari satu kisah ke kisah seterusnya.",
-      "observation": "Pilih satu watak dan baca labelnya sebelum melihat latar. Kemudian bandingkan dengan watak lain untuk melihat bagaimana cahaya, pakaian dan peralatan pentas membezakan dua cerita tempatan."
+      "observation": "Pilih satu watak dan baca labelnya sebelum melihat latar. Kemudian bandingkan dengan watak lain untuk melihat bagaimana cahaya, pakaian dan peralatan pentas membezakan dua cerita tempatan.",
+      "category": "Muzium cerita rakyat dan seram berlatarkan teater",
+      "visitDuration": "Peruntukkan 35–50 minit untuk lawatan singkat dalam bangunan.",
+      "visitPlan": "Jika minat ahli kumpulan berbeza, putuskan siapa yang ingin masuk sebelum membeli tiket. Baca label cerita dulu dan ambil gambar hanya di latar yang selesa untuk semua.",
+      "culture": "Cerita tempatan tentang Pontianak, Toyol dan Orang Minyak dikongsi dalam keluarga, hiburan popular dan pameran muzium. Label dan latar menunjukkan cara satu versi cerita dipersembahkan kepada pelawat.",
+      "cautions": "Ruang kurang cahaya dan imej seram boleh mengganggu. Tanya petugas tentang laluan dan cara keluar awal jika sesiapa memerlukan rehat."
     },
     "zh": {
       "name": "槟城鬼怪博物馆",
@@ -1491,11 +1868,24 @@
         [
           "同行有人不想进馆，可以分开走吗？",
           "可以。约好稍后在马来街集合，等候的人也可以先在附近逛街或找小吃。"
+        ],
+        [
+          "进馆前一定要熟悉这些故事吗？",
+          "不用。进馆先挑一个角色读展签，再对照相应场景，就能跟上叙事。"
+        ],
+        [
+          "有人对闪光或暗室不适怎么办？",
+          "购票前向工作人员确认灯光和参观路线。若决定在外等候，可以先约好会合地点。"
         ]
       ],
       "history": "这家私人博物馆于 2015 年开业，与乔治市一批新兴主题馆同期出现，为老城区增加不同类型的室内游览点。馆方把当地传说编成布景，并配展签讲述人物来历。",
       "architecture": "入场前看一下马来街招牌下较窄的老店屋门面。建筑内的展区以房间布景和低照度灯光划分，走过一道门，讲述的鬼怪和氛围就会改变。",
-      "observation": "挑一个人物先读展签再看布景，然后同另一位人物的场景比较。灯光、服饰和道具各自怎样变化，能帮助分清原本不熟悉的故事。"
+      "observation": "挑一个人物先读展签再看布景，然后同另一位人物的场景比较。灯光、服饰和道具各自怎样变化，能帮助分清原本不熟悉的故事。",
+      "category": "民间传说与恐怖布景博物馆",
+      "visitDuration": "室内短游建议留 35–50 分钟。",
+      "visitPlan": "同行者喜好不同时，先决定谁要进馆，再购票。先读传说展签，合照选大家都觉得自在的布景。",
+      "culture": "Pontianak、Toyol 和 Orang Minyak 等形象在家庭口述、大众娱乐和主题馆布景里不断流传。标签配合场景，可以看到同一传说如何被演绎成游客眼前的这个版本。",
+      "cautions": "展厅灯光较暗，有些布景会让人紧张。需要中途休息，可先向馆员问参观路线和提前离场的办法。"
     },
     "operatorSource": "https://mail.planningmalaysia.org/index.php/pmj/article/download/798/599/1496#page=169"
   }

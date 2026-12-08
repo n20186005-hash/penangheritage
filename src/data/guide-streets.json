@@ -41,11 +41,24 @@
         [
           "Is there a place for a food break?",
           "Look for the hawker food court by the Esplanade."
+        ],
+        [
+          "How can I shorten the walk in hot weather?",
+          "Go from the civic halls to the nearest stretch of seawall, then turn back along the same path."
+        ],
+        [
+          "Where should our group meet if we arrive separately?",
+          "Agree on the lawn-side pavement opposite City Hall. Use the same building name in each person’s map."
         ]
       ],
       "history": "In 1908, the Cricket Club replaced its earlier pavilion with a two-storey clubhouse on the field. The site returned to public use after the club gave up the pavilion in 1946. The improved seawall opened to visitors in 2022.",
       "architecture": "Read the Esplanade from land to water. The square lawn sets back the civic halls from the waterfront, while the long seawall gives you an unobstructed line of sight along the coast. Fort Cornwallis closes the view on the east side.",
-      "observation": "Pause at both edges of the green. From the building side, look back towards the water to get a feel for the exposed headland. From the seawall, turn back to line up the civic facades behind the field."
+      "observation": "Pause at both edges of the green. From the building side, look back towards the water to get a feel for the exposed headland. From the seawall, turn back to line up the civic facades behind the field.",
+      "category": "Seafront promenade and civic field",
+      "visitDuration": "25–35 minutes",
+      "visitPlan": "Arrive before mid-morning or in the later afternoon. Start with the open waterfront, then use the field-side pavement to visit the two civic halls. Take a food break at the Esplanade hawker court before moving into the old town.",
+      "culture": "The field and the nearby hawker court show two sides of public life in George Town. One is the open ground for civic occasions and recreation, the other a place to pause for everyday food. On a walk between them, the harbour stays in view.",
+      "cautions": "After rain, choose the upper promenade and avoid smooth wet edges. During public events, use the sidewalk outside crowd-control barriers."
     },
     "ms": {
       "name": "Esplanade (Padang Kota Lama)",
@@ -85,11 +98,24 @@
         [
           "Di mana boleh berhenti makan?",
           "Cari medan selera penjaja di tepi Esplanade."
+        ],
+        [
+          "Bagaimana memendekkan laluan ketika cuaca panas?",
+          "Berjalan dari kedua-dua dewan ke bahagian tembok laut yang terdekat, kemudian kembali melalui laluan yang sama."
+        ],
+        [
+          "Di mana patut berkumpul jika tiba berasingan?",
+          "Pilih kaki lima tepi padang bertentangan dengan Dewan Bandaraya. Gunakan nama bangunan yang sama dalam peta masing-masing."
         ]
       ],
       "history": "Pada 1908, Kelab Kriket menggantikan astaka lamanya di padang dengan astaka dua tingkat. Kawasan itu kembali kepada kegunaan awam selepas kelab melepaskan astaka tersebut pada 1946. Tembok laut yang dinaik taraf dibuka kepada pelawat pada 2022.",
       "architecture": "Perhatikan susunan Esplanade dari darat ke air. Padang yang bersegi memisahkan bangunan sivik daripada pesisir, manakala tembok laut yang panjang membuka pandangan di sepanjang pantai. Kota Cornwallis menjadi penghujung pandangan di sebelah timur.",
-      "observation": "Berhenti di kedua-dua pinggir padang. Dari sisi bangunan, lihat semula ke arah laut untuk merasai keluasan tanjung. Dari tembok laut, pusing kembali untuk melihat deretan muka bangunan sivik di belakang padang."
+      "observation": "Berhenti di kedua-dua pinggir padang. Dari sisi bangunan, lihat semula ke arah laut untuk merasai keluasan tanjung. Dari tembok laut, pusing kembali untuk melihat deretan muka bangunan sivik di belakang padang.",
+      "category": "Persiaran pesisir dan padang sivik",
+      "visitDuration": "25–35 minit",
+      "visitPlan": "Tiba pada awal pagi atau lewat petang. Mulakan di tepi laut, kemudian gunakan kaki lima tepi padang untuk melihat kedua-dua dewan. Singgah makan di medan selera Esplanade sebelum menuju ke bandar lama.",
+      "culture": "Padang dan medan selera berdekatan menunjukkan dua sisi kehidupan awam di George Town. Padang digunakan untuk acara sivik dan riadah, manakala medan selera ialah tempat menikmati makanan harian. Pelabuhan kekal dalam pandangan semasa berjalan antara kedua-duanya.",
+      "cautions": "Selepas hujan, gunakan laluan atas dan elakkan pinggir yang licin. Ketika ada acara, ikut kaki lima di luar penghadang kawalan orang ramai."
     },
     "zh": {
       "name": "旧关仔角海滨（Padang Kota Lama）",
@@ -129,11 +155,24 @@
         [
           "附近可以吃东西吗？",
           "海滨旁有小贩美食中心。"
+        ],
+        [
+          "天气太热，怎么缩短路线？",
+          "从两座市政建筑走到最近的一段海堤，再原路折返。"
+        ],
+        [
+          "同行者分开到达，在哪里集合？",
+          "约在正对市政厅的草场侧人行道，导航时选同一座建筑。"
         ]
       ],
       "history": "1908年，板球俱乐部在草场上以一座两层会所取代旧亭。俱乐部于1946年交出会所后，这块场地恢复公共用途。整修后的海堤于2022年向游客开放。",
       "architecture": "从陆地向海面看，方整的草场把市政楼和水岸隔开，长长的海堤则让沿岸视野连成一线。康华利斯堡位于这片视野的东端。",
-      "observation": "草场两侧都值得停一下。从建筑一侧望向水面，能看出开阔岬角的地形。走到海堤后再回头，市政建筑的立面就排在草场背后。"
+      "observation": "草场两侧都值得停一下。从建筑一侧望向水面，能看出开阔岬角的地形。走到海堤后再回头，市政建筑的立面就排在草场背后。",
+      "category": "海滨步道与公共草场",
+      "visitDuration": "25至35分钟",
+      "visitPlan": "清早或傍晚到访。先走开阔的海滨，再沿草场边人行道看两座市政建筑。在海滨小贩美食中心吃点东西，再走进老城区。",
+      "culture": "草场和不远处的小贩美食中心呈现乔治市公共生活的两面。草场用于公共活动和休闲，美食中心则提供日常餐饮。从一处走向另一处，沿途都能看到港口。",
+      "cautions": "雨后走上层步道，避开潮湿光滑的边缘。遇公共活动时，沿人群管制围栏外的人行道绕行。"
     },
     "operatorSource": "https://www.mbpp.gov.my/images/sumber/pengiktirafan/LAMPIRAN%20A%20-%20SENARAI%20ANUGERAH%20DAN%20PENCAPAIAN%20STATUS%20CEMERLANG%20PERINGKAT%20KEBANGSAAN%20DAN%20ANTARABANGSA%20BAGI%20TAHUN%202023-2025%20setakat%2026%20Ogos%202025.pdf#page=17"
   },
@@ -178,12 +217,25 @@
         [
           "Where should I get out if I arrive by car?",
           "Choose a legal stopping point on a side street near Lebuh Light or ask to be dropped on the fort side of the junction, then use the sidewalk."
+        ],
+        [
+          "How can I combine this with the two civic halls?",
+          "See the halls from the Esplanade first, then follow Lebuh Light east towards the clock tower."
+        ],
+        [
+          "Which part can I see from farther back?",
+          "The dome and upper clock faces are easy to pick out from the Lebuh Light approach. Take a closer exterior look only from a clear pavement."
         ]
       ],
       "operator": "Penang Island City Council (MBPP), responsible for the clock tower restoration project",
       "history": "Cheah Chen Eok funded the tower for Victoria’s Diamond Jubilee in 1897. It was presented to George Town in 1902. Standing on public ground at the harbour approach, it illustrates how prosperous local merchants left their mark on a colonial port city.",
       "architecture": "The clock is raised above a broad lower stage. From the pavement, trace the narrower upper storeys, arched openings and dome. Look for the commemorative lettering on the base from a spot away from traffic.",
-      "observation": "Give the tower a few minutes on the route from the fort to the jetties. As you walk along the edge of the junction, compare the view against the harbour roads and the view looking back towards Lebuh Light."
+      "observation": "Give the tower a few minutes on the route from the fort to the jetties. As you walk along the edge of the junction, compare the view against the harbour roads and the view looking back towards Lebuh Light.",
+      "category": "Commemorative clock tower",
+      "visitDuration": "10–15 minutes",
+      "visitPlan": "Visit in daylight between the fort and the harbour. Approach along Lebuh Light, stop at a clear spot on the pavement, and continue only when your crossing has a safe gap or a signal.",
+      "culture": "The tower commemorates Queen Victoria, while its funding came from the Penang merchant Cheah Chen Eok. Reading the dedication from the pavement puts both stories together: a colonial-era anniversary and a local merchant’s public gift.",
+      "cautions": "The tower stands in a traffic junction. Avoid the central island and stay behind any temporary restoration barriers."
     },
     "ms": {
       "name": "Menara Jam Peringatan Ratu Victoria",
@@ -222,12 +274,25 @@
         [
           "Di mana patut turun jika datang dengan kereta?",
           "Pilih tempat berhenti yang dibenarkan di jalan sisi dekat Lebuh Light atau turun di bahagian simpang yang menghala ke kota, kemudian gunakan kaki lima."
+        ],
+        [
+          "Bagaimana menggabungkan persinggahan ini dengan kedua-dua dewan?",
+          "Lihat kedua-dua dewan dari Esplanade dahulu, kemudian ikut Lebuh Light ke timur menuju menara jam."
+        ],
+        [
+          "Bahagian mana boleh dilihat dari jauh?",
+          "Kubah dan muka jam di bahagian atas mudah dilihat dari arah Lebuh Light. Untuk melihat lebih dekat, gunakan kaki lima yang lapang."
         ]
       ],
       "operator": "Majlis Bandaraya Pulau Pinang (MBPP), pelaksana projek pemulihan menara jam",
       "history": "Cheah Chen Eok membiayai pembinaan menara sempena Jubli Intan Ratu Victoria pada 1897. Menara itu diserahkan kepada George Town pada 1902. Kedudukannya di ruang awam di laluan masuk pelabuhan menunjukkan sumbangan saudagar tempatan kepada bandar pelabuhan zaman penjajah.",
       "architecture": "Muka jam terletak di atas bahagian bawah yang lebar. Dari kaki lima, perhatikan tingkat atas yang lebih langsing, bukaan melengkung dan kubah. Lihat tulisan peringatan pada bahagian dasar dari tempat yang jauh daripada trafik.",
-      "observation": "Peruntukkan beberapa minit di menara dalam perjalanan dari kota ke jeti. Ketika menyusuri tepi simpang, bandingkan pandangan dari arah jalan pelabuhan dengan pandangan yang menghala semula ke Lebuh Light."
+      "observation": "Peruntukkan beberapa minit di menara dalam perjalanan dari kota ke jeti. Ketika menyusuri tepi simpang, bandingkan pandangan dari arah jalan pelabuhan dengan pandangan yang menghala semula ke Lebuh Light.",
+      "category": "Menara jam peringatan",
+      "visitDuration": "10–15 minit",
+      "visitPlan": "Datang pada waktu siang dalam perjalanan antara kota dengan pelabuhan. Hampiri menara melalui Lebuh Light, berhenti di tempat lapang di kaki lima, dan lintas apabila selamat atau apabila lampu isyarat membenarkannya.",
+      "culture": "Menara ini memperingati Ratu Victoria, manakala pembinaannya dibiayai oleh saudagar Pulau Pinang Cheah Chen Eok. Tulisan peringatan yang dapat dilihat dari kaki lima menghubungkan dua kisah: ulang tahun zaman penjajah dan sumbangan awam seorang saudagar tempatan.",
+      "cautions": "Menara berada di simpang yang dilalui kenderaan. Elakkan pulau di tengah jalan dan kekal di belakang penghadang pemulihan sementara."
     },
     "zh": {
       "name": "维多利亚女王纪念钟楼",
@@ -266,12 +331,25 @@
         [
           "坐车来在哪里下车方便？",
           "在莱特街附近的支路找允许临停的位置，或请司机在路口靠古堡一侧合法下车，再走人行道。"
+        ],
+        [
+          "怎么与两座市政建筑一起看？",
+          "先从旧关仔角草场看两座楼，再沿莱特街向东走向钟楼。"
+        ],
+        [
+          "从远处能看到哪些细节？",
+          "沿莱特街就能认出圆顶和上方钟面。想看清更多外观细节，可选路口外围较宽的人行道。"
         ]
       ],
       "operator": "槟岛市政局（MBPP），负责钟楼修复工程",
       "history": "谢增煜为纪念维多利亚女王1897年的钻禧出资兴建钟楼，钟楼在1902年正式移交乔治市。它立在通往港口的公共路口，记录了当地商人如何参与塑造这座殖民时期的港城。",
       "architecture": "钟面架在宽阔的下段之上。从人行道向上看，上层渐窄，拱形开口和圆顶很好辨认。站在远离车流的位置，还可找找基座上的纪念题字。",
-      "observation": "从古堡前往姓氏桥，可以拨几分钟停在钟楼。沿路口外侧换一个角度，比较港口道路作为背景时与回望莱特街时的画面。"
+      "observation": "从古堡前往姓氏桥，可以拨几分钟停在钟楼。沿路口外侧换一个角度，比较港口道路作为背景时与回望莱特街时的画面。",
+      "category": "纪念钟楼",
+      "visitDuration": "10至15分钟",
+      "visitPlan": "白天从古堡走向港口时顺道看。沿莱特街接近钟楼，在宽一些的人行道处停留，过街时等信号或确认有安全空当。",
+      "culture": "钟楼纪念维多利亚女王，工程由槟城商人谢增煜出资。从人行道读基座题字，可以同时看到殖民时期的纪念活动，以及当地商人对城市公共空间的捐赠。",
+      "cautions": "钟楼位于车流交会处。别进入环岛中央，遇修缮围栏时留在围栏外。"
     },
     "operatorSource": "https://www.penangpropertytalk.com/2026/02/george-towns-clock-tower-set-for-restoration-under-federal-heritage-fund/"
   },
@@ -316,12 +394,25 @@
         [
           "Is there a place to see both facades?",
           "The pavement across the road beside the Esplanade field gives you room to step back."
+        ],
+        [
+          "What should I put into a ride-hailing app?",
+          "Choose Penang Town Hall on Jalan Padang Kota Lama. Confirm the landmark against the separate City Hall listing."
+        ],
+        [
+          "What if rain interrupts the outdoor visit?",
+          "Keep the stop brief from the field-side pavement when visibility improves, or combine it with the halls later without waiting at the entrance."
         ]
       ],
       "operator": "Penang Island City Council (MBPP), responsible for window improvements to the civic hall",
       "history": "The council moved its offices out in 1903. The hall later served as a private college before its restoration in 2005 returned it to civic use. On the same short stretch of road you can still see the two buildings that mark the shift in local government.",
       "architecture": "Look along the repeated arches, upper veranda and projecting entrance. From the field side, check how the balcony adds depth to the hall. Then compare its proportions with the taller civic neighbour.",
-      "observation": "After looking at the front, walk along the field-side pavement towards the waterfront. The angle changes from a close view of arches to a longer view of the hall as part of a civic ensemble."
+      "observation": "After looking at the front, walk along the field-side pavement towards the waterfront. The angle changes from a close view of arches to a longer view of the hall as part of a civic ensemble.",
+      "category": "Historic civic assembly hall",
+      "visitDuration": "10–15 minutes",
+      "visitPlan": "Allow a short outdoor stop between the field and the seawall. Begin opposite the main entrance, look at the veranda from an angle, then stay on the same field-side pavement to reach City Hall.",
+      "culture": "Weddings and social gatherings were among the hall’s original uses. The same building later accommodated different institutions. Its return to civic events makes the hall a useful stop for understanding how a public room can change functions over time.",
+      "cautions": "Leave entrance steps and event queues clear. For step-free entry during a public event, confirm the usable entrance with the organiser."
     },
     "ms": {
       "name": "Dewan Bandaran Pulau Pinang",
@@ -360,12 +451,25 @@
         [
           "Di mana boleh melihat kedua-dua muka bangunan?",
           "Kaki lima di seberang jalan di tepi padang memberi ruang untuk berundur."
+        ],
+        [
+          "Apa yang perlu dicari dalam aplikasi e-panggilan?",
+          "Pilih Penang Town Hall di Jalan Padang Kota Lama. Semak bahawa lokasi itu berasingan daripada Dewan Bandaraya."
+        ],
+        [
+          "Bagaimana jika hujan mengganggu lawatan luar?",
+          "Singgah seketika di kaki lima tepi padang apabila pandangan lebih jelas, atau kembali untuk melihat kedua-dua dewan tanpa menunggu di pintu masuk."
         ]
       ],
       "operator": "Majlis Bandaraya Pulau Pinang (MBPP), pelaksana naik taraf tingkap dewan sivik",
       "history": "Majlis memindahkan pejabatnya pada 1903. Dewan itu kemudian digunakan sebagai kolej swasta sebelum pemulihan pada 2005 mengembalikannya kepada kegunaan sivik. Di jalan pendek yang sama, kedua-dua bangunan masih menunjukkan perubahan dalam pentadbiran tempatan.",
       "architecture": "Perhatikan deretan gerbang, serambi atas dan pintu masuk yang menonjol. Dari tepi padang, lihat bagaimana balkoni memberi kedalaman kepada muka bangunan. Kemudian bandingkan nisbahnya dengan bangunan sivik yang lebih tinggi di sebelah.",
-      "observation": "Selepas melihat muka bangunan, berjalan di kaki lima tepi padang ke arah laut. Pandangan dekat gerbang bertukar menjadi pandangan jauh yang menempatkan dewan dalam keseluruhan kawasan sivik."
+      "observation": "Selepas melihat muka bangunan, berjalan di kaki lima tepi padang ke arah laut. Pandangan dekat gerbang bertukar menjadi pandangan jauh yang menempatkan dewan dalam keseluruhan kawasan sivik.",
+      "category": "Dewan perhimpunan sivik bersejarah",
+      "visitDuration": "10–15 minit",
+      "visitPlan": "Jadikan dewan persinggahan luar antara padang dengan tembok laut. Mulakan bertentangan dengan pintu utama, lihat serambi dari sudut serong, kemudian ikut kaki lima tepi padang yang sama ke Dewan Bandaraya.",
+      "culture": "Perkahwinan dan majlis sosial ialah antara kegunaan asal dewan. Bangunan yang sama kemudian menempatkan institusi lain. Penggunaannya semula untuk majlis sivik menunjukkan bagaimana fungsi sebuah ruang awam boleh berubah mengikut zaman.",
+      "cautions": "Jangan halang tangga masuk atau barisan acara. Jika memerlukan laluan tanpa tangga ketika acara awam, tanya penganjur pintu mana boleh digunakan."
     },
     "zh": {
       "name": "槟城大会堂（Town Hall）",
@@ -404,12 +508,25 @@
         [
           "哪里能同时看到两座楼？",
           "草场边的对街人行道有足够空间退后取景。"
+        ],
+        [
+          "网约车目的地该填什么？",
+          "选 Jalan Padang Kota Lama 的 Penang Town Hall，并核对没有点到旁边的 City Hall。"
+        ],
+        [
+          "下雨打断了外观参观怎么办？",
+          "等视野好一些时，在草场侧的人行道短停。也可以之后回来一起看两座楼，无需在门口等。"
         ]
       ],
       "operator": "槟岛市政局（MBPP），负责大会堂窗户改善工程",
       "history": "市政办公机构在1903年迁出大会堂。这里后来做过私立学院，2005年修复后恢复公共活动用途。两座楼今天仍同在一段短街上，可以对照着看地方行政办公空间的演变。",
       "architecture": "沿着重复的拱券看上层回廊与突出入口。在草场一侧，可以看出阳台给整座礼堂增加了多少纵深，也能比较它和隔壁较高的市政建筑在比例上的差别。",
-      "observation": "看完正面，沿草场侧人行道走向海边。视角从近处的拱券变成远处的建筑群，大会堂与整个市政区的关系也更清楚。"
+      "observation": "看完正面，沿草场侧人行道走向海边。视角从近处的拱券变成远处的建筑群，大会堂与整个市政区的关系也更清楚。",
+      "category": "历史公共礼堂",
+      "visitDuration": "10至15分钟",
+      "visitPlan": "从草场走往海堤时可短暂停留。先到正对正门的人行道，再斜着观察回廊，接着沿草场同侧走到市政厅。",
+      "culture": "大会堂早期常用来举办婚礼和社交聚会。这栋楼后来由不同机构使用，恢复公共活动用途后，也让人看到同一处公共空间怎样随时代改换功能。",
+      "cautions": "不要堵住入口台阶或活动队伍。参加公众活动需要无台阶入口时，请向主办方确认从哪里进。"
     },
     "operatorSource": "https://www.malaymail.com/amp/news/malaysia/2026/02/23/penang-to-restore-historic-clock-tower-town-hall-with-rm43m-federal-heritage-fund/210084"
   },
@@ -455,11 +572,24 @@
         [
           "How much time do I need?",
           "Allow ten minutes for the facade or longer if you are continuing around Padang Kota Lama."
+        ],
+        [
+          "Do I need an appointment to see the facade?",
+          "No. The facade is visible from the public street. Office appointments and services use their own arrangements."
+        ],
+        [
+          "Is there a suitable stop for a visitor who cannot walk far?",
+          "Choose one clear spot opposite the building on the field side. You can see the main facade from there without walking the length of the civic precinct."
         ]
       ],
       "history": "With the authority moving into City Hall in 1904, the waterfront gained a separate home for municipal administration beside the older social hall. The first major renovation came in 1960, and the building continues to serve the Penang Island City Council.",
       "architecture": "From across the street, follow the white facade from its central entrance to the repeated windows and upper balcony. The setback across the lawn makes the full composition easier to see than from immediately below the entrance.",
-      "observation": "View it first front-on, then move along the field without crossing to see its side relative to the Town Hall. On a combined visit, step away from both buildings and look back from the open lawn to compare the rooflines."
+      "observation": "View it first front-on, then move along the field without crossing to see its side relative to the Town Hall. On a combined visit, step away from both buildings and look back from the open lawn to compare the rooflines.",
+      "category": "Municipal landmark and working offices",
+      "visitDuration": "10–15 minutes",
+      "visitPlan": "Start on the field-side pavement in daylight. Look first at the civic frontage facing the lawn, then take an angled view while walking north towards the seawall.",
+      "culture": "The continuing use of City Hall by the council connects the heritage waterfront to present-day local government. Compare it with the older Town Hall next door to see how purpose-built offices and civic gathering spaces occupy different buildings on the same field.",
+      "cautions": "Use the public pavement and keep office access clear. If a gathering or official event limits the preferred viewpoint, use the next clear point along the field."
     },
     "ms": {
       "name": "Dewan Bandaraya Pulau Pinang",
@@ -499,11 +629,24 @@
         [
           "Berapa lama perlu diperuntukkan?",
           "Luangkan sepuluh minit untuk melihat muka bangunan atau lebih lama jika turut mengelilingi Padang Kota Lama."
+        ],
+        [
+          "Perlu janji temu untuk melihat muka bangunan?",
+          "Tidak. Muka bangunan boleh dilihat dari jalan awam. Janji temu dan urusan pejabat mempunyai aturan tersendiri."
+        ],
+        [
+          "Di mana pelawat yang sukar berjalan jauh boleh berhenti?",
+          "Pilih satu tempat lapang di tepi padang bertentangan dengan bangunan. Dari situ sudah boleh melihat muka utama dewan."
         ]
       ],
       "history": "Selepas pihak berkuasa berpindah ke Dewan Bandaraya pada 1904, kawasan pesisir mempunyai pejabat perbandaran yang berasingan di sebelah dewan sosial lama. Pengubahsuaian besar yang pertama berlaku pada 1960 dan bangunan ini masih berkhidmat untuk Majlis Bandaraya Pulau Pinang.",
       "architecture": "Dari seberang jalan, ikuti muka bangunan putih dari pintu tengah ke deretan tingkap dan balkoni atas. Ruang terbuka di tepi padang memudahkan anda melihat keseluruhan susunannya berbanding berdiri betul-betul di bawah pintu.",
-      "observation": "Lihat dahulu dari hadapan, kemudian bergerak di tepi padang tanpa melintas untuk melihat sisi bangunan berbanding Dewan Bandaran. Apabila mengunjungi kedua-duanya, berundur dan pandang kembali dari padang terbuka untuk membandingkan garis bumbung."
+      "observation": "Lihat dahulu dari hadapan, kemudian bergerak di tepi padang tanpa melintas untuk melihat sisi bangunan berbanding Dewan Bandaran. Apabila mengunjungi kedua-duanya, berundur dan pandang kembali dari padang terbuka untuk membandingkan garis bumbung.",
+      "category": "Mercu tanda perbandaran dan pejabat aktif",
+      "visitDuration": "10–15 minit",
+      "visitPlan": "Mulakan di kaki lima tepi padang pada waktu siang. Lihat muka bangunan yang menghadap padang dahulu, kemudian ambil pandangan serong sambil berjalan ke utara menuju tembok laut.",
+      "culture": "Penggunaan Dewan Bandaraya oleh majlis hingga kini menghubungkan warisan pesisir dengan pentadbiran bandar semasa. Bandingkan dengan Dewan Bandaran di sebelah untuk melihat cara pejabat dan ruang perhimpunan menempati bangunan berasingan yang menghadap padang sama.",
+      "cautions": "Gunakan kaki lima awam dan biarkan pintu pejabat lapang. Jika acara mengehadkan sudut pandangan pilihan, cari tempat lapang yang seterusnya di sepanjang padang."
     },
     "zh": {
       "name": "槟岛市政厅（City Hall）",
@@ -543,11 +686,24 @@
         [
           "需要留多少时间？",
           "看立面留10分钟，打算绕草场散步可以再多留一些。"
+        ],
+        [
+          "只看外立面需要预约吗？",
+          "不需要，街上就能看。到市政部门办事另按该部门规定预约或到访。"
+        ],
+        [
+          "同行者走不了太远，在哪里停合适？",
+          "在草场一侧选一处正对大楼的宽敞人行道，站在这里就能看全主立面。"
         ]
       ],
       "history": "1904年市议会迁入新楼后，海滨正式有了与旧社交礼堂相邻但分开的市政办公场地。大楼于1960年首次大修，至今继续服务槟岛市政局。",
       "architecture": "隔街看白色立面，可以从居中的大门顺着重复排列的窗户看到上层阳台。在草场留出的退让空间观察，比贴近入口更容易看清整座建筑的构图。",
-      "observation": "先看正面，再沿草场同侧移动，看市政厅与大会堂长边的关系。两座一起看时，可退到空旷处回望并比较屋顶线。"
+      "observation": "先看正面，再沿草场同侧移动，看市政厅与大会堂长边的关系。两座一起看时，可退到空旷处回望并比较屋顶线。",
+      "category": "市政古迹与办公楼",
+      "visitDuration": "10至15分钟",
+      "visitPlan": "白天从草场侧人行道开始，先看面向草场的正立面，再向北走向海堤，换一个斜角观察。",
+      "culture": "市政局至今仍使用这栋楼，旧海滨的建筑因而与当代市政事务保持着联系。对照相邻的大会堂，可以看到办公与公共聚会如何分别安排在面向同一片草场的两座建筑里。",
+      "cautions": "在公共人行道观看，给办公出入口留足空间。遇到集会或公务活动，可沿草场移到下一处宽敞的观看点。"
     },
     "operatorSource": "https://www.mypenang.gov.my/view_directory.php?id=aDkzcnhIRXVzbWl6eXVNN28wR2R1UT09"
   },
@@ -593,11 +749,24 @@
         [
           "Can I keep a rental bicycle with me on the boardwalk?",
           "Leave it at a permitted parking spot on shore. The narrow wooden walkways serve residents as their everyday access routes."
+        ],
+        [
+          "Can I take a short look without walking to the end?",
+          "Yes. The entrance stretch already shows how the houses and branches connect to the main boardwalk."
+        ],
+        [
+          "What if a jetty has a gate or a restriction at its entrance?",
+          "Follow the posted instructions and return along Pengkalan Weld to an entrance clearly open to visitors."
         ]
       ],
       "history": "Cargo handling and fishing linked the jetties to George Town’s port economy. Surname-based settlement marked jetties such as Chew, Lim and Tan, while the Mixed Surname Jetty is a reminder that the pattern was never identical at every settlement.",
       "architecture": "Think of the plan as a fishbone: the main wooden walkway is the spine, and shorter branches link the houses on either side. A small temple at the entrance or outer end of a jetty reflects community life beyond the boarding of boats.",
-      "observation": "Start on the entrance stretch where you have the clearest sense of the houses’ arrangement. On the return journey look back across the water towards the shore to see how short a distance separates the jetties from the original harbour streets."
+      "observation": "Start on the entrance stretch where you have the clearest sense of the houses’ arrangement. On the return journey look back across the water towards the shore to see how short a distance separates the jetties from the original harbour streets.",
+      "category": "Residential stilt settlements",
+      "visitDuration": "25–40 minutes for one jetty",
+      "visitPlan": "Begin at the signed Chew Jetty entrance on Pengkalan Weld in daylight. Walk only the sections open to visitors and return the same way before considering a second jetty.",
+      "culture": "The names of several jetties reflect the clan groups that settled there. A walk along a communal boardwalk passes homes, small businesses and places of worship in close proximity. It helps to think of the boardwalk as a residential lane above water.",
+      "cautions": "Keep doorways and side branches clear. If the planks are wet or the walkway is crowded, shorten the visit and allow residents to pass first."
     },
     "ms": {
       "name": "Jeti Klan",
@@ -637,11 +806,24 @@
         [
           "Boleh membawa basikal sewa ke atas pelantar?",
           "Tinggalkan basikal di tempat letak yang dibenarkan di darat. Pelantar sempit ialah laluan harian penduduk."
+        ],
+        [
+          "Boleh melihat sebentar tanpa berjalan hingga ke hujung?",
+          "Boleh. Bahagian dekat pintu masuk sudah menunjukkan bagaimana rumah dan cabang bersambung dengan pelantar utama."
+        ],
+        [
+          "Bagaimana jika pintu jeti berpagar atau akses dihadkan?",
+          "Ikut arahan yang dipaparkan dan kembali melalui Pengkalan Weld ke pintu yang jelas dibuka kepada pelawat."
         ]
       ],
       "history": "Pengendalian kargo dan kegiatan menangkap ikan menghubungkan jeti dengan ekonomi pelabuhan George Town. Nama keluarga menjadi asas penempatan di jeti seperti Chew, Lim dan Tan. Jeti Pelbagai Nama Keluarga menunjukkan coraknya berbeza antara penempatan.",
       "architecture": "Susun aturnya menyerupai tulang ikan: pelantar kayu utama menjadi tulang belakang, manakala cabang lebih pendek menghubungkan rumah di kedua-dua sisi. Tokong kecil dekat pintu masuk atau di hujung jeti menunjukkan peranan jeti dalam kehidupan komuniti selain tempat menaiki bot.",
-      "observation": "Mulakan di bahagian dekat pintu masuk untuk memahami kedudukan rumah. Dalam perjalanan pulang, pandang ke arah darat merentasi air untuk melihat betapa dekatnya jeti dengan jalan pelabuhan lama."
+      "observation": "Mulakan di bahagian dekat pintu masuk untuk memahami kedudukan rumah. Dalam perjalanan pulang, pandang ke arah darat merentasi air untuk melihat betapa dekatnya jeti dengan jalan pelabuhan lama.",
+      "category": "Penempatan kediaman atas tiang",
+      "visitDuration": "25–40 minit bagi satu jeti",
+      "visitPlan": "Mula pada waktu siang di pintu Jeti Chew yang bertanda di Pengkalan Weld. Susuri bahagian yang terbuka kepada pelawat dan kembali melalui laluan yang sama sebelum memilih jeti kedua.",
+      "culture": "Nama beberapa jeti menggambarkan klan yang menetap di situ. Di sepanjang pelantar bersama terdapat rumah, perniagaan kecil dan tempat ibadat yang berdekatan. Anggap pelantar itu sebagai lorong kediaman di atas air.",
+      "cautions": "Jangan menghalang pintu rumah dan cabang pelantar. Jika papan basah atau laluan sesak, pendekkan lawatan dan beri laluan kepada penduduk."
     },
     "zh": {
       "name": "姓氏桥",
@@ -681,11 +863,24 @@
         [
           "可以把租来的自行车推上木栈道吗？",
           "把自行车停在岸上允许停放的位置。窄木栈道是居民每天进出的通道。"
+        ],
+        [
+          "不到尽头也能看出姓氏桥的特点吗？",
+          "可以。入口一段已经能看到住家与栈道支路如何连到主通道。"
+        ],
+        [
+          "入口有门或限行告示怎么办？",
+          "按告示通行。该处不开放时，沿海墘路返回，换一座清楚标有游客入口的桥。"
         ]
       ],
       "history": "货物装卸和渔业曾把各桥与乔治市港口经济紧密相连。姓周桥、姓林桥和姓陈桥等以宗族姓氏组织聚居，杂姓桥则显示，各桥的组成并非完全一样。",
       "architecture": "从平面布局看，长木栈道像鱼骨的主脊，两旁较短的支道接入住家。靠近入口或栈道尽头的小庙，也显示这里不只供上下船，还是居民生活空间。",
-      "observation": "入口附近容易看清房屋的排列，适合慢走一段。返回时隔水回看陆地，会发现水上聚落离旧港口街道其实很近。"
+      "observation": "入口附近容易看清房屋的排列，适合慢走一段。返回时隔水回看陆地，会发现水上聚落离旧港口街道其实很近。",
+      "category": "水上高脚屋住宅聚落",
+      "visitDuration": "单座桥25至40分钟",
+      "visitPlan": "白天从海墘路有标识的姓周桥入口进。只走对游客开放的路段，原路返回之后，再决定要不要看第二座桥。",
+      "culture": "几座桥的名字沿用了在此聚居的宗族姓氏。沿共用木栈道走，住家、小商铺和祭祀空间挨得很近，可以把栈道理解为抬高在水面上的住宅小巷。",
+      "cautions": "给住家门口和栈道支路留出空间。木板湿滑或人多时缩短路线，先让居民通行。"
     },
     "operatorSource": "https://gtwhi.com.my/ms/wp-content/uploads/2024/09/Nomination-Dossier-Historic-Cities-of-the-Straits-of-Malacca.pdf#page=701"
   },
@@ -730,12 +925,25 @@
         [
           "Are the clan houses on the route open as part of the street?",
           "They are separate visits. Check their own admission and opening details."
+        ],
+        [
+          "Can I see both the bicycle mural and an iron-rod work on the same walk?",
+          "Yes. After the mural, follow the same street to No. 89 for Then & Now."
+        ],
+        [
+          "How do I fit an indoor visit into the route?",
+          "Choose one separately managed site such as Cheah Kongsi, check its own hours, and leave extra time beyond the 45–60 minute street walk."
         ]
       ],
       "operator": "Penang Island City Council (MBPP) for the public realm. Individual sites have their own operators.",
       "history": "George Town World Heritage Incorporated traces the former Malay Lane to Malay and Jawi Peranakan metalworkers. The street later took the name of its Armenian connections, and shophouses linked with Straits Chinese families and clan associations added another chapter.",
       "architecture": "Look above the signs for timber shutters and below them for the covered five-foot way. Where several narrow units meet, their repeated proportions and individual details show how distinct businesses fit into a continuous street frontage.",
-      "observation": "At No. 89 find the iron-rod sculpture Then & Now. Its metalworker and rag collector draw attention to occupations easy to miss if you go straight to the bicycle mural."
+      "observation": "At No. 89 find the iron-rod sculpture Then & Now. Its metalworker and rag collector draw attention to occupations easy to miss if you go straight to the bicycle mural.",
+      "category": "Historic shophouse street and public art",
+      "visitDuration": "45–60 minutes",
+      "visitPlan": "Come in daylight, early if you want an unobstructed view of the shophouses. Start near Lebuh Cannon, pause for the bicycle mural, then continue to the iron-rod work and leave time for the galleries or clan houses you have chosen separately.",
+      "culture": "Metalwork and trade were part of the street’s daily life before its walls became stops on the street-art route. Find the iron-rod scene of a metalworker and compare it with the contemporary bicycle mural. Both use art at street level to bring attention to the people associated with the old town.",
+      "cautions": "Keep shop entrances and vehicle lanes clear when waiting for photographs. Uneven thresholds and busy corners are easier to manage when you pick one side of the street at a time."
     },
     "ms": {
       "name": "Lebuh Armenian",
@@ -774,12 +982,25 @@
         [
           "Adakah lawatan rumah kongsi termasuk dalam laluan jalan?",
           "Lawatan itu berasingan. Semak kemasukan dan waktu operasi masing-masing."
+        ],
+        [
+          "Boleh melihat mural basikal dan arca batang besi dalam lawatan yang sama?",
+          "Boleh. Selepas mural, ikut jalan yang sama ke No. 89 untuk melihat Then & Now."
+        ],
+        [
+          "Bagaimana memasukkan lawatan dalaman dalam laluan?",
+          "Pilih satu tempat yang diurus berasingan seperti Cheah Kongsi, semak waktunya dan sediakan masa tambahan daripada 45–60 minit yang diperuntukkan untuk berjalan."
         ]
       ],
       "operator": "Majlis Bandaraya Pulau Pinang (MBPP) bagi ruang awam. Setiap premis mempunyai pengendali sendiri.",
       "history": "George Town World Heritage Incorporated mengaitkan bekas Lorong Melayu dengan tukang logam Melayu dan Jawi Peranakan. Jalan itu kemudian mengambil nama daripada kaitannya dengan masyarakat Armenia. Rumah kedai keluarga Cina Selat dan persatuan klan menambah satu lagi lapisan sejarah.",
       "architecture": "Pandang ke atas papan tanda untuk melihat bidai kayu, kemudian lihat kaki lima berbumbung di bawah. Di bahagian beberapa unit sempit bersebelahan, nisbah yang berulang dan perincian berbeza menunjukkan cara perniagaan pelbagai jenis membentuk satu deretan jalan.",
-      "observation": "Di No. 89, cari arca batang besi Then & Now. Tukang logam dan pengutip barang terpakai dalam karya itu mengingatkan kepada pekerjaan yang mudah terlepas pandang jika terus menuju mural basikal."
+      "observation": "Di No. 89, cari arca batang besi Then & Now. Tukang logam dan pengutip barang terpakai dalam karya itu mengingatkan kepada pekerjaan yang mudah terlepas pandang jika terus menuju mural basikal.",
+      "category": "Jalan rumah kedai bersejarah dan seni awam",
+      "visitDuration": "45–60 minit",
+      "visitPlan": "Datang pada waktu siang, lebih awal jika mahu melihat rumah kedai tanpa kesesakan. Mulakan dekat Lebuh Cannon, singgah di mural basikal, kemudian teruskan ke arca batang besi dan tambah masa untuk galeri atau rumah kongsi yang dipilih secara berasingan.",
+      "culture": "Kerja logam dan perdagangan sudah lama menjadi sebahagian kehidupan jalan ini sebelum dindingnya menjadi persinggahan seni jalanan. Cari arca batang besi yang menggambarkan tukang logam dan bandingkan dengan mural basikal kontemporari. Kedua-duanya menarik perhatian kepada kehidupan orang di bandar lama.",
+      "cautions": "Pastikan pintu kedai dan laluan kenderaan lapang ketika menunggu untuk bergambar. Ambang yang tidak rata dan simpang yang sibuk lebih mudah dilalui jika anda kekal di satu sisi jalan pada satu-satu masa."
     },
     "zh": {
       "name": "亚美尼亚街（本头公巷）",
@@ -818,12 +1039,25 @@
         [
           "这条街上的宗祠可以一起参观吗？",
           "宗祠分开参观，出发前看各自开放和购票信息。"
+        ],
+        [
+          "脚踏车壁画和铁线雕塑能一次走到吗？",
+          "可以。看完壁画沿同一条街走到89号，可以看到《Then & Now》。"
+        ],
+        [
+          "想加一个室内景点，怎么安排？",
+          "挑选谢氏宗祠等独立管理的景点，查好开放时间，并在街区45至60分钟的基础上另留时间。"
         ]
       ],
       "operator": "槟岛市政局（MBPP）负责街道公共空间，各景点独立运营。",
       "history": "乔治市世界遗产机构记载，这条街曾称马来巷，早期有马来和爪夷土生社群的金属工匠。后来街名与亚美尼亚人联系起来，海峡华人家族及宗亲组织的店屋，则留下了另一层街区历史。",
       "architecture": "招牌上方可找木百叶窗，下方留意有顶的五脚基。几间狭长店屋连在一起时，重复的比例与各家的细节变化，能说明不同商号如何共用一条连续街面。",
-      "observation": "到89号找《Then & Now》铁线雕塑。人物是金属工匠和废品收集者，从脚踏车壁画之外认识这条街曾经的日常职业。"
+      "observation": "到89号找《Then & Now》铁线雕塑。人物是金属工匠和废品收集者，从脚踏车壁画之外认识这条街曾经的日常职业。",
+      "category": "历史店屋街与公共艺术",
+      "visitDuration": "45至60分钟",
+      "visitPlan": "白天到访，想从容看店屋可早点来。从大铳巷附近出发，先到脚踏车壁画，再找铁线雕塑。如果要进展馆或宗祠，分别查开放时间并另外留时。",
+      "culture": "在墙面成为街头艺术打卡点之前，金属加工和买卖早已是街坊的日常。从描绘金属工匠的铁线雕塑看到当代脚踏车壁画，两种街面艺术都让人留意与老城区有关的人和行业。",
+      "cautions": "排队拍照别占店门和车道。遇高低不平的门槛和繁忙路口，先走完一侧再安全过街。"
     },
     "operatorSource": "https://www.mbpp.gov.my/en/corporate/sumber/opendata?catid=111&id=772%3Asculpture-33-then-now&view=article"
   },
@@ -868,12 +1102,25 @@
         [
           "How do I find a sit-down meal while others are shopping?",
           "Agree on a junction such as Lebuh Pasar and Lebuh Queen as a meeting point. Browse the nearby menus and check the restaurant’s hours separately."
+        ],
+        [
+          "Where should I start if spices are my main interest?",
+          "Enter Lebuh Pasar and start with its spice merchants, then turn into Lebuh Queen for textile shopfronts."
+        ],
+        [
+          "Can I plan a temple visit around shopping?",
+          "Yes. Check temple visitor hours and dress requirements first, then keep time for the public streets before or after that window."
         ]
       ],
       "operator": "Penang Island City Council (MBPP) oversees local commercial licensing. Businesses operate independently.",
       "history": "Lebuh Pasar’s spice dealers preserve part of the trading history of a port that supplied wholesale buyers as well as households and restaurants. The lively retail streets around them make this history visible in everyday transactions.",
       "architecture": "Read the shophouses in layers. Narrow frontages open directly on the route, covered ground-floor walkways shelter customers moving between stores, and upper-level windows recall the long link between business and housing.",
-      "observation": "Walk the junctions of Lebuh Pasar and Lebuh Queen slowly. You can compare a windowful of textiles, the dry goods of a spice merchant and the separate entrance of a Hindu temple within a brief walk."
+      "observation": "Walk the junctions of Lebuh Pasar and Lebuh Queen slowly. You can compare a windowful of textiles, the dry goods of a spice merchant and the separate entrance of a Hindu temple within a brief walk.",
+      "category": "Historic commercial quarter",
+      "visitDuration": "30–45 minutes, longer for a meal",
+      "visitPlan": "Walk in from Lebuh Queen or Lebuh Pasar in daylight. Start with spice and textile storefronts, then stop for a meal or visit Sri Mahamariamman Temple separately according to its visitor hours.",
+      "culture": "The spice trade helped this port district serve restaurants and households. The textiles sold nearby and the temple on Lebuh Queen add different aspects of community life. Notice the close relationship between everyday goods, food and religious space on a short walk.",
+      "cautions": "Let people pass along the covered walkways. Ask before photographing shops or ceremonies, and check a dish’s ingredients with the vendor if you have dietary needs."
     },
     "ms": {
       "name": "Little India",
@@ -912,12 +1159,25 @@
         [
           "Bagaimana mencari tempat makan sementara orang lain membeli-belah?",
           "Pilih simpang seperti Lebuh Pasar dengan Lebuh Queen sebagai tempat bertemu. Lihat menu berdekatan dan semak waktu restoran secara berasingan."
+        ],
+        [
+          "Di mana patut bermula jika mahu mencari rempah?",
+          "Masuk ke Lebuh Pasar dan singgah di kedai rempah dahulu. Kemudian belok ke Lebuh Queen untuk melihat kedai kain."
+        ],
+        [
+          "Boleh menyesuaikan lawatan kuil dengan masa membeli-belah?",
+          "Boleh. Semak waktu lawatan dan pakaian yang diperlukan, kemudian jadualkan berjalan di jalan awam sebelum atau selepas waktu tersebut."
         ]
       ],
       "operator": "Majlis Bandaraya Pulau Pinang (MBPP) menyelia pelesenan perniagaan tempatan. Setiap perniagaan beroperasi secara bebas.",
       "history": "Peniaga rempah Lebuh Pasar meneruskan sebahagian sejarah pelabuhan yang membekalkan barangan kepada pemborong, isi rumah dan restoran. Deretan kedai yang masih aktif menjadikan sejarah itu nyata melalui jual beli harian.",
       "architecture": "Lihat susunan rumah kedai dari bawah ke atas. Muka kedai yang sempit terbuka ke laluan, kaki lima berbumbung melindungi pembeli ketika bergerak di antara kedai, dan tingkap atas menunjukkan hubungan lama antara tempat berniaga dengan rumah.",
-      "observation": "Berjalan perlahan di persimpangan Lebuh Pasar dengan Lebuh Queen. Dalam jarak singkat, anda boleh membandingkan kain di tingkap, barangan kering kedai rempah dan pintu masuk kuil Hindu yang tersendiri."
+      "observation": "Berjalan perlahan di persimpangan Lebuh Pasar dengan Lebuh Queen. Dalam jarak singkat, anda boleh membandingkan kain di tingkap, barangan kering kedai rempah dan pintu masuk kuil Hindu yang tersendiri.",
+      "category": "Kawasan niaga bersejarah",
+      "visitDuration": "30–45 minit, lebih lama jika makan",
+      "visitPlan": "Masuk dari Lebuh Queen atau Lebuh Pasar pada waktu siang. Mulakan dengan kedai rempah dan kain, kemudian berhenti makan atau kunjungi Kuil Sri Mahamariamman secara berasingan mengikut waktu pelawat.",
+      "culture": "Perdagangan rempah membantu kawasan pelabuhan ini membekalkan keperluan restoran dan isi rumah. Kedai kain dan kuil di Lebuh Queen menambah sudut lain kehidupan komuniti. Dalam perjalanan pendek, perhatikan hubungan antara barangan harian, makanan dan ruang ibadat.",
+      "cautions": "Beri laluan di kaki lima berbumbung. Minta izin sebelum mengambil gambar kedai atau upacara dan tanya peniaga tentang bahan makanan jika anda mempunyai keperluan diet."
     },
     "zh": {
       "name": "小印度",
@@ -956,12 +1216,25 @@
         [
           "同行者逛店时，怎么找地方坐下吃饭？",
           "可约在巴刹街与皇后街路口会合，先看看附近餐馆的菜单，再按各家营业时间安排。"
+        ],
+        [
+          "主要想看香料铺，从哪里开始？",
+          "先进入巴刹街看香料商，再转入皇后街看布料店。"
+        ],
+        [
+          "能配合逛街时间到寺庙参观吗？",
+          "可以。先看寺庙接待游客的时段与着装要求，再把逛街放在前后。"
         ]
       ],
       "operator": "槟岛市政局（MBPP）负责当地商家执照管理，各商家独立经营。",
       "history": "巴刹街的香料商延续了港城的贸易传统，当年香料既分销给批发商，也供家庭和餐馆采购。走进今天还在营业的店铺，就能从日常买卖中看到这段历史。",
       "architecture": "观察店屋时从下往上看。窄门面直接通向街道，有顶五脚基给进出不同店家的客人遮阴，上层窗户则让人想起同一栋楼兼作商铺与居所的历史。",
-      "observation": "在巴刹街与皇后街相交的几段慢一点走。短短一段就能比较布料橱窗、香料铺干货以及印度庙单独设置的入口。"
+      "observation": "在巴刹街与皇后街相交的几段慢一点走。短短一段就能比较布料橱窗、香料铺干货以及印度庙单独设置的入口。",
+      "category": "历史商业街区",
+      "visitDuration": "30至45分钟，用餐另加时间",
+      "visitPlan": "白天从皇后街或巴刹街走进来，先看香料铺和布料店，再找地方用餐。想进斯里玛哈玛丽安曼兴都庙，另按寺庙对游客开放的时段安排。",
+      "culture": "香料贸易曾让这片港口街区为餐馆和住户提供日常所需。附近的布料商铺与皇后街上的寺庙，也呈现社区生活的不同部分。走一小段就能体会日常采购、饮食和宗教空间如何相邻。",
+      "cautions": "在有顶骑楼内给行人让路。拍店铺或仪式前先询问，有饮食限制则向餐馆确认配料。"
     },
     "operatorSource": "https://www.mbpp.gov.my/images/05-penerbitan/ebuletin/buletin-bilangan-3-tahun-2022.pdf#page=14"
   },
@@ -1006,12 +1279,25 @@
         [
           "Is photography allowed?",
           "Photograph the exterior from the sidewalk and ask vendors before taking close-ups."
+        ],
+        [
+          "Should I bring cash?",
+          "Small notes and coins are useful for small purchases. Check what each stall accepts before ordering."
+        ],
+        [
+          "Where can I go after an early visit?",
+          "Walk back towards Jalan Penang for breakfast or continue on foot to Campbell Street Market if you want another morning market stop."
         ]
       ],
       "operator": "Penang Island City Council (MBPP)",
       "history": "The earliest purpose-built market here opened in 1890. Its Jalan Penang frontage was rebuilt in 1920 and the market was rebuilt again in 1961. Later council upgrades reshaped the building to serve the same busy neighbourhood market trade.",
       "architecture": "The market occupies a block between Jalan Penang, Jalan Chowrasta, Jalan Kuala Kangsar and Lebuh Tamil. Look at how the covered building and surrounding trading streets serve as parts of one shopping circuit.",
-      "observation": "Do one circuit inside for fresh food, then take a short walk outside past the shopfronts. The change in sound and pace between enclosed aisles and open trading streets gives a fuller picture of this morning market."
+      "observation": "Do one circuit inside for fresh food, then take a short walk outside past the shopfronts. The change in sound and pace between enclosed aisles and open trading streets gives a fuller picture of this morning market.",
+      "category": "Neighbourhood food and produce market",
+      "visitDuration": "25–40 minutes",
+      "visitPlan": "Use Jalan Chowrasta for a morning arrival. Browse the covered market first for fresh produce, then go out to the street for shops and breakfast. Buy anything perishable just before leaving.",
+      "culture": "The market shows how everyday cooking ingredients circulate in the city, from fresh produce to preserved fruit. Observe how shoppers move between the covered market and the adjoining streets. That everyday relationship is part of the market’s enduring character.",
+      "cautions": "Watch for wet patches near produce stalls and keep aisles clear. Carry only what you can comfortably take on the rest of your route."
     },
     "ms": {
       "name": "Pasar Chowrasta",
@@ -1050,12 +1336,25 @@
         [
           "Boleh mengambil gambar?",
           "Rakam bahagian luar dari kaki lima dan minta izin peniaga untuk gambar dekat."
+        ],
+        [
+          "Perlu bawa wang tunai?",
+          "Wang kertas bernilai kecil dan syiling berguna untuk pembelian kecil. Tanya kaedah bayaran yang diterima sebelum membeli."
+        ],
+        [
+          "Ke mana selepas datang awal?",
+          "Kembali ke Jalan Penang untuk sarapan atau berjalan ke Pasar Lebuh Campbell jika mahu melihat satu lagi pasar pagi."
         ]
       ],
       "operator": "Majlis Bandaraya Pulau Pinang (MBPP)",
       "history": "Bangunan pertama yang dibina khas sebagai pasar di sini dibuka pada 1890. Bahagian hadapan menghadap Jalan Penang dibina semula pada 1920, dan pasar dibina semula sekali lagi pada 1961. Kerja naik taraf majlis kemudian membentuk semula premis untuk mengekalkan kegunaannya sebagai pasar kejiranan.",
       "architecture": "Pasar memenuhi blok di antara Jalan Penang, Jalan Chowrasta, Jalan Kuala Kangsar dan Lebuh Tamil. Lihat bagaimana bangunan berbumbung dan jalan niaga di sekelilingnya saling melengkapi dalam satu laluan membeli-belah.",
-      "observation": "Buat satu pusingan di dalam untuk meninjau bahan segar, kemudian keluar dan berjalan di hadapan kedai. Perubahan bunyi dan rentak antara lorong di dalam dengan jalan niaga melengkapkan pengalaman pasar pagi."
+      "observation": "Buat satu pusingan di dalam untuk meninjau bahan segar, kemudian keluar dan berjalan di hadapan kedai. Perubahan bunyi dan rentak antara lorong di dalam dengan jalan niaga melengkapkan pengalaman pasar pagi.",
+      "category": "Pasar kejiranan untuk makanan dan hasil segar",
+      "visitDuration": "25–40 minit",
+      "visitPlan": "Datang pada waktu pagi melalui Jalan Chowrasta. Tinjau dahulu hasil segar di dalam pasar berbumbung, kemudian keluar melihat kedai dan mencari sarapan. Beli barangan yang cepat rosak sejurus sebelum beredar.",
+      "culture": "Pasar ini menunjukkan bagaimana bahan masakan harian beredar di bandar, daripada hasil segar hingga jeruk buah. Lihat cara pembeli bergerak antara pasar berbumbung dan jalan sekitarnya. Hubungan harian itu sebahagian daripada watak pasar yang masih kekal.",
+      "cautions": "Berhati-hati di bahagian basah berhampiran gerai hasil segar dan pastikan lorong lapang. Bawa hanya barangan yang mudah dibawa sepanjang perjalanan seterusnya."
     },
     "zh": {
       "name": "吉灵万山（Chowrasta Market）",
@@ -1094,12 +1393,25 @@
         [
           "市场可以拍照吗？",
           "外观可从人行道拍，近拍摊位先询问商家。"
+        ],
+        [
+          "需要带现金吗？",
+          "小额纸币和硬币方便买少量商品。下单前先问摊主接受什么付款方式。"
+        ],
+        [
+          "早市逛完往哪里走？",
+          "回槟榔律吃早餐，或步行去新街巴刹，再逛一座街坊市场。"
         ]
       ],
       "operator": "槟岛市政局（MBPP）",
       "history": "这里第一座专门兴建的市场于1890年开业。朝槟榔律的正面在1920年重建，1961年整座市场再建。市政机构后来继续整修，让楼宇满足同一片街坊的买卖需求。",
       "architecture": "市场占据槟榔律、Jalan Chowrasta、Jalan Kuala Kangsar 和 Lebuh Tamil 围合的街块。楼内有顶通道，楼外沿街经营，逛起来是连着的一圈。",
-      "observation": "先在楼里看生鲜，再走到市场外的沿街商铺前。室内过道与露天商业街的声音、节奏不同，两边都走到才能看出早市的面貌。"
+      "observation": "先在楼里看生鲜，再走到市场外的沿街商铺前。室内过道与露天商业街的声音、节奏不同，两边都走到才能看出早市的面貌。",
+      "category": "街坊生鲜与食品市场",
+      "visitDuration": "25至40分钟",
+      "visitPlan": "早上从 Jalan Chowrasta 一侧抵达。先逛有顶市场内的生鲜区，再出来看沿街店铺或吃早餐。容易变质的东西留到离开前买。",
+      "culture": "从新鲜食材到腌渍果品，这里可以看到日常烹饪所需如何在城市流通。留意采购的人怎样往返楼内和周围街道，这种日常联系延续了市场的街坊面貌。",
+      "cautions": "留意生鲜档附近的湿滑路面，给过道留出空间。买东西时考虑后续步行路程，别买得太重。"
     },
     "operatorSource": "https://govdocs.sinarproject.org/documents/national-audit-department/lkan-negeri-2014/ppinang-laporan-ketua-audit-negara-tahun-2014-siri-3.pdf#page=62"
   },
@@ -1119,7 +1431,7 @@
       "route": [
         "Look at the market frontage from the sidewalk.",
         "Go inside for a short browse while stalls are open.",
-        "Leave by Lebuh Campbell and look up at the neighbouring shophouse fronts. To extend the walk after the indoor visit, follow the shops along Lebuh Campbell and look for the changes in pavement level near doorways."
+        "Leave by Lebuh Campbell and look up at the neighbouring shophouse fronts. To extend the walk after the indoor visit, follow the shops along Lebuh Campbell and watch for changes in pavement level near doorways."
       ],
       "tips": "Leave space for customers with baskets and for vendors receiving stock. Take photos away from the entrance. For a short visit allow 15–20 minutes. If coming from Chowrasta, visit both before your lunch stop while market activity is the main draw.",
       "photo": "Frame the entrance from a safe point across the street, then look for a perspective along the shopfronts. Use a diagonal composition from the pavement to place the painted arch and corner frontage in one frame.",
@@ -1144,12 +1456,25 @@
         [
           "Can I combine both markets on foot?",
           "Yes. Walk between Lebuh Campbell and Jalan Chowrasta, using the two different map pins."
+        ],
+        [
+          "Can I go straight here from Chowrasta?",
+          "Yes. Walk from Jalan Chowrasta to Lebuh Campbell and look for the arch where it meets Lebuh Carnarvon."
+        ],
+        [
+          "What can I still see if I arrive after trading?",
+          "The white brick entrance arch and the corner frontage are visible from the public sidewalk. Save indoor browsing for another morning."
         ]
       ],
       "operator": "Penang Island City Council (MBPP), which carried out the market upgrade",
       "history": "The Municipal Commissioner bought the plot in 1899 for a market and the building followed in 1900. Its reuse and upgrade by the council kept an everyday shopping venue in the old city alongside heritage shophouses.",
       "architecture": "At the corner of Lebuh Campbell and Lebuh Carnarvon, pick out the distinct white-painted brick arch over the entrance. Inside, look up for the steel structural frame that supports the market roof over an open trading floor.",
-      "observation": "Take in the corner first, then compare how traders arrange their goods in the covered market with the narrow display windows of shops farther along the street."
+      "observation": "Take in the corner first, then compare how traders arrange their goods in the covered market with the narrow display windows of shops farther along the street.",
+      "category": "Heritage neighbourhood market",
+      "visitDuration": "15–25 minutes",
+      "visitPlan": "Come in the morning and approach the white arch from Lebuh Carnarvon. Take a short circuit of the stalls when they are trading. Return to Lebuh Campbell to see the adjacent shophouses.",
+      "culture": "The market and its neighbouring shopfronts serve different parts of the same local economy. The market handles everyday food shopping, while Campbell Street’s older storefronts include established trades such as textiles and jewellery. Look at how their entrances face the same pedestrian route.",
+      "cautions": "Keep the entrance clear for deliveries, and move aside before photographing a stall. Check for small steps or uneven pavement between nearby shops."
     },
     "ms": {
       "name": "Pasar Lebuh Campbell",
@@ -1188,12 +1513,25 @@
         [
           "Boleh berjalan ke kedua-dua pasar?",
           "Boleh. Berjalan antara Lebuh Campbell dan Jalan Chowrasta serta gunakan dua pin lokasi berasingan."
+        ],
+        [
+          "Boleh datang terus dari Chowrasta?",
+          "Boleh. Berjalan dari Jalan Chowrasta ke Lebuh Campbell dan cari gerbang di simpang Lebuh Carnarvon."
+        ],
+        [
+          "Apa yang masih boleh dilihat jika tiba selepas waktu niaga?",
+          "Gerbang bata putih dan muka bangunan sudut kelihatan dari kaki lima awam. Kembali pada waktu pagi untuk masuk ke pasar."
         ]
       ],
       "operator": "Majlis Bandaraya Pulau Pinang (MBPP), pelaksana naik taraf pasar",
       "history": "Pesuruhjaya Perbandaran membeli tapak itu pada 1899 untuk dijadikan pasar. Bangunan dibina pada 1900. Penggunaan berterusan dan kerja naik taraf majlis mengekalkan tempat membeli-belah harian di bandar lama bersama deretan rumah kedai warisan.",
       "architecture": "Di sudut Lebuh Campbell dan Lebuh Carnarvon, lihat gerbang bata berwarna putih di atas pintu masuk. Di dalam, pandang ke atas untuk melihat rangka keluli yang menyokong bumbung di atas ruang niaga terbuka.",
-      "observation": "Lihat dahulu sudut bangunan, kemudian bandingkan susunan barangan di pasar berbumbung dengan ruang pameran sempit kedai-kedai di sepanjang jalan."
+      "observation": "Lihat dahulu sudut bangunan, kemudian bandingkan susunan barangan di pasar berbumbung dengan ruang pameran sempit kedai-kedai di sepanjang jalan.",
+      "category": "Pasar kejiranan bersejarah",
+      "visitDuration": "15–25 minit",
+      "visitPlan": "Datang pada waktu pagi dan hampiri gerbang putih dari Lebuh Carnarvon. Pusing sekejap melihat gerai ketika peniaga beroperasi. Kembali ke Lebuh Campbell untuk melihat rumah kedai bersebelahan.",
+      "culture": "Pasar dan rumah kedai berdekatan melayani bahagian berbeza dalam ekonomi tempatan yang sama. Pasar memenuhi keperluan makanan harian, manakala premis lama di Lebuh Campbell meliputi perniagaan seperti kain dan barang kemas. Perhatikan bagaimana pintu masuknya menghadap laluan pejalan kaki yang sama.",
+      "cautions": "Pastikan pintu masuk lapang untuk penghantaran barang dan beralih ke tepi sebelum mengambil gambar gerai. Awasi anak tangga kecil atau permukaan kaki lima yang tidak rata antara kedai."
     },
     "zh": {
       "name": "新街巴刹（Campbell Street Market）",
@@ -1232,12 +1570,25 @@
         [
           "两座市场能步行串起来吗？",
           "可以，在新街和 Jalan Chowrasta 之间步行，导航用各自的地图标记。"
+        ],
+        [
+          "可以从吉灵万山直接走来吗？",
+          "可以。从 Jalan Chowrasta 走到新街，在新街与 Lebuh Carnarvon 交界处找白色拱门。"
+        ],
+        [
+          "收摊之后还有什么可看？",
+          "在人行道能看白砖拱门和转角立面。想逛楼内摊位，可以另一天清早再来。"
         ]
       ],
       "operator": "槟岛市政局（MBPP），负责市场改善工程",
       "history": "市政专员于1899年买下地段用来兴建市场，市场楼于1900年建成。市政机构之后翻修并延续其市场用途，让老城区仍有一处紧邻老店屋的日常购物场所。",
       "architecture": "在新街与 Lebuh Carnarvon 的转角，先找入口上方刷白的砖拱。走进室内抬头，可以看到钢构架如何把屋顶架在开敞的交易区上。",
-      "observation": "先从转角看市场立面，再比较有顶市场里的摆货方式和沿街窄门面橱窗的不同。"
+      "observation": "先从转角看市场立面，再比较有顶市场里的摆货方式和沿街窄门面橱窗的不同。",
+      "category": "历史街坊市场",
+      "visitDuration": "15至25分钟",
+      "visitPlan": "早上从 Lebuh Carnarvon 一侧走向白色拱门。摊位在营业时在楼内逛一小圈，再回新街看相邻的店屋。",
+      "culture": "市场与邻近店屋服务同一片街坊的不同需要。市场供居民买一日三餐的食材，新街老店则有布料和珠宝等行业。站在人行道上，可以看到两类门面怎样共用同一条步行路线。",
+      "cautions": "保持市场门口畅通，让商家搬货。拍档口前先靠边，走相邻店屋时留意小台阶和不平的路面。"
     },
     "operatorSource": "https://www.ovpm.org/wp-content/uploads/2018/09/proceedings-of-the-14th-congress-of-the-world-heritage-cities.pdf#page=35"
   },
@@ -1283,11 +1634,24 @@
         [
           "Is there parking on site?",
           "There are limited spaces. The visitor guide also lists nearby streets and private car parks."
+        ],
+        [
+          "How can I choose between Friday and the weekend?",
+          "The visitor guide lists the Friday market for 12:00–19:00 and the Saturday and Sunday market for 10:00–17:00. Choose accordingly if you want an earlier start."
+        ],
+        [
+          "What can I see if I arrive before the gallery opens?",
+          "During public-area hours, look at the former depot structure and courtyards, and check which independent outlets are already open."
         ]
       ],
       "history": "The Hin Company built the depot in 1947 to house and service its fleet of blue buses. It closed as a depot in 1999. Ernest Zacharevic’s 2014 exhibition brought the buildings back into use and began their shift to a creative venue.",
       "architecture": "The original Art Deco depot and the group of surrounding shophouses make up the complex. A number of the old structures remain, with repair and adaptation turning work areas and walls into galleries, business spaces and surfaces for art.",
-      "observation": "Start with the buildings before entering the gallery. From the outdoor areas, compare the large former vehicle spaces with the narrow, more domestic scale of adjacent shophouses, then look for where the new uses fit into both."
+      "observation": "Start with the buildings before entering the gallery. From the outdoor areas, compare the large former vehicle spaces with the narrow, more domestic scale of adjacent shophouses, then look for where the new uses fit into both.",
+      "category": "Contemporary art venue in a former bus depot",
+      "visitDuration": "45–75 minutes",
+      "visitPlan": "Use the 31A Jalan Gurdwara entrance. For an exhibition-focused visit, arrive after the main gallery opens. For a market-focused visit, choose Friday, Saturday or Sunday and check the market listing before heading out.",
+      "culture": "The depot once served Penang’s blue bus fleet and later hosted Ernest Zacharevic’s first solo exhibition. The site’s ongoing use by artists, food outlets and makers keeps the relationship between old industrial space and independent creative work visible.",
+      "cautions": "The courtyard is open to the weather. In heavy rain, plan around the units that are open and follow the gallery’s photography rules. Pets are not allowed on the premises."
     },
     "ms": {
       "name": "Hin Bus Depot",
@@ -1327,11 +1691,24 @@
         [
           "Ada parkir di depoh?",
           "Ruang terhad. Panduan pelawat turut menyenaraikan jalan dan parkir persendirian berhampiran."
+        ],
+        [
+          "Bagaimana memilih antara Jumaat dengan hujung minggu?",
+          "Panduan pelawat menyenaraikan pasar Jumaat pada 12:00–19:00 dan pasar Sabtu serta Ahad pada 10:00–17:00. Pilih mengikut masa anda mahu bermula."
+        ],
+        [
+          "Apa yang boleh dilihat sebelum galeri dibuka?",
+          "Dalam waktu ruang awam, lihat struktur bekas depoh dan halaman, kemudian semak premis bebas mana yang sudah dibuka."
         ]
       ],
       "history": "Hin Company membina depoh itu pada 1947 untuk menempatkan dan menyelenggara bas birunya. Operasi depoh tamat pada 1999. Pameran Ernest Zacharevic pada 2014 menghidupkan semula bangunan itu dan memulakan peralihannya kepada tempat kegiatan kreatif.",
       "architecture": "Depoh gaya Art Deco dan kelompok rumah kedai berdekatan membentuk kompleks ini. Beberapa struktur asal dikekalkan. Pembaikan dan penyesuaian menjadikan ruang kerja serta dinding lama sebagai galeri, premis niaga dan tempat mempamerkan seni.",
-      "observation": "Lihat bangunan sebelum memasuki galeri. Dari kawasan luar, bandingkan ruang bekas kenderaan yang luas dengan rumah kedai berdekatan yang lebih sempit, kemudian lihat cara kegunaan baharu disesuaikan pada kedua-duanya."
+      "observation": "Lihat bangunan sebelum memasuki galeri. Dari kawasan luar, bandingkan ruang bekas kenderaan yang luas dengan rumah kedai berdekatan yang lebih sempit, kemudian lihat cara kegunaan baharu disesuaikan pada kedua-duanya.",
+      "category": "Tempat seni kontemporari di bekas depoh bas",
+      "visitDuration": "45–75 minit",
+      "visitPlan": "Gunakan pintu masuk 31A Jalan Gurdwara. Jika mahu melihat pameran, tiba selepas galeri utama dibuka. Jika mahu mengunjungi pasar, pilih Jumaat, Sabtu atau Ahad dan semak jadualnya sebelum bertolak.",
+      "culture": "Depoh ini pernah menempatkan bas biru Pulau Pinang sebelum menjadi tempat pameran solo pertama Ernest Zacharevic. Kegunaannya oleh penggiat seni, pengusaha makanan dan pembuat kraf menunjukkan hubungan antara ruang perindustrian lama dengan usaha kreatif bebas.",
+      "cautions": "Halaman terdedah kepada cuaca. Ketika hujan lebat, rancang persinggahan di premis yang terbuka dan patuhi peraturan fotografi galeri. Haiwan peliharaan tidak dibenarkan di premis."
     },
     "zh": {
       "name": "Hin Bus Depot 兴巴士艺文空间",
@@ -1371,11 +1748,24 @@
         [
           "场内有停车位吗？",
           "有少量车位。运营方访客指南列出邻近的路边车位和私人停车场。"
+        ],
+        [
+          "周五和周末哪天逛市集合适？",
+          "访客指南列出的周五市集为12:00至19:00，周六与周日为10:00至17:00。想早点开始可以选周末。"
+        ],
+        [
+          "主展厅还没开，先看什么？",
+          "在公共区开放时段可以先看旧车库建筑和院子，再看哪些独立商铺已经营业。"
         ]
       ],
       "history": "Hin 公司在1947年兴建车库，用来停放和维修旗下的蓝色巴士。车库于1999年停用，2014年欧内斯特·扎哈列维奇的展览让建筑重新开放，并开始转型为艺文空间。",
       "architecture": "装饰艺术风格的旧车库和周围一组店屋共同组成这个空间。多处旧结构保留下来，原来的工作场地和墙面经过修整，成为展厅、店铺和创作表面。",
-      "observation": "进展厅前先看看建筑本身。站在室外，比较过去供车辆出入的宽大空间和旁边店屋的窄尺度，再找找两者如何适应今天的新用途。"
+      "observation": "进展厅前先看看建筑本身。站在室外，比较过去供车辆出入的宽大空间和旁边店屋的窄尺度，再找找两者如何适应今天的新用途。",
+      "category": "旧巴士车库里的当代艺术场地",
+      "visitDuration": "45至75分钟",
+      "visitPlan": "从 Jalan Gurdwara 31A号主入口进。想看展览就等主展厅开门后再来。想赶市集则选周五、周六或周日，出发前再看当天安排。",
+      "culture": "这里曾停放槟城的蓝色巴士，后来成为欧内斯特·扎哈列维奇首场个展的场地。今天艺术家、独立餐饮和手作摊位继续使用这组建筑，保留了旧工业空间与当地创作之间的联系。",
+      "cautions": "院子是露天的，遇大雨可把行程放在营业的室内场所。进展厅按现场规则拍照，宠物不得入内。"
     },
     "operatorSource": "https://hinbusdepot.com/about-us"
   },
@@ -1421,11 +1811,24 @@
         [
           "Can I include the garden in a walk from the old town?",
           "It is away from the heritage core. Take a ride to Jalan Kebun Bunga and save your walking time for the garden."
+        ],
+        [
+          "Which way should I go for an easy first visit?",
+          "Start on the signposted main paths and turn around at a clear landmark such as a gazebo. Leave forest trails for a separate walk."
+        ],
+        [
+          "What should I plan if visiting with an older relative?",
+          "Use the main entrance, choose a shorter route with a rest stop, and check the first stretch for gradients before committing to a loop."
         ]
       ],
       "history": "The gardens were established in 1884 and Charles Curtis served as their first curator. The garden department commemorates his role in the institution’s establishment and development with the Charles Curtis Trail.",
       "architecture": "Here it is the landscape rather than a single building that sets the route. Look for where formal lawns and plant beds give way to woodland, and use the department’s gazebo, pavilion and path signs as landmarks.",
-      "observation": "Pick a view across a grassy area to see the forested backdrop. On the way back, slow down by the plant labels to compare a cultivated display with the vegetation visible at the forest edge."
+      "observation": "Pick a view across a grassy area to see the forested backdrop. On the way back, slow down by the plant labels to compare a cultivated display with the vegetation visible at the forest edge.",
+      "category": "Botanic gardens and forest-edge walks",
+      "visitDuration": "60–90 minutes on the main paths",
+      "visitPlan": "Go in the cooler morning and enter at Jalan Kebun Bunga. Start along the main landscaped paths, using the garden signs to choose either a short out-and-back route or a longer outing if your group is comfortable.",
+      "culture": "Established in the nineteenth century, the gardens link the history of botanical work in Penang with a public place for education and recreation. Reading a few plant labels while you walk helps connect the managed collections with the vegetation of the surrounding slopes.",
+      "cautions": "Keep food zipped inside your bag around macaques. After rain, stay on the main paths if steps or sloping surfaces are slick, and turn back early enough to reach the entrance during opening hours."
     },
     "ms": {
       "name": "Taman Botani Pulau Pinang",
@@ -1465,11 +1868,24 @@
         [
           "Boleh berjalan dari bandar lama?",
           "Taman terletak di luar teras warisan. Naik kenderaan ke Jalan Kebun Bunga dan luangkan masa berjalan di taman."
+        ],
+        [
+          "Apakah laluan mudah untuk kali pertama?",
+          "Ikut laluan utama yang bertanda dan berpatah balik di mercu yang mudah dikenal seperti gazebo. Simpan denai hutan untuk lawatan lain."
+        ],
+        [
+          "Apakah rancangan sesuai jika datang bersama warga emas?",
+          "Gunakan pintu utama, pilih laluan pendek dengan tempat rehat dan periksa kecerunan bahagian pertama sebelum membuat pusingan."
         ]
       ],
       "history": "Taman ini ditubuhkan pada 1884 dan Charles Curtis ialah kurator pertamanya. Jabatan taman memperingati peranan beliau dalam penubuhan dan pembangunan taman melalui Denai Charles Curtis.",
       "architecture": "Di sini laluan dibentuk oleh landskap. Lihat perubahan daripada padang dan batas tanaman tersusun ke pinggir hutan. Gunakan gazebo, bangunan pavilion dan papan tanda jabatan sebagai panduan.",
-      "observation": "Cari pandangan merentasi padang untuk melihat hutan di latar belakang. Dalam perjalanan balik, berhenti di label tumbuhan untuk membandingkan tanaman yang dipamerkan dengan tumbuhan di pinggir hutan."
+      "observation": "Cari pandangan merentasi padang untuk melihat hutan di latar belakang. Dalam perjalanan balik, berhenti di label tumbuhan untuk membandingkan tanaman yang dipamerkan dengan tumbuhan di pinggir hutan.",
+      "category": "Taman botani dan laluan pinggir hutan",
+      "visitDuration": "60–90 minit di laluan utama",
+      "visitPlan": "Datang pada waktu pagi yang lebih nyaman dan masuk dari Jalan Kebun Bunga. Mulakan di laluan utama taman, kemudian gunakan papan tanda untuk memilih laluan singkat pergi balik atau perjalanan lebih panjang jika sesuai untuk kumpulan anda.",
+      "culture": "Taman yang ditubuhkan pada abad ke-19 ini menghubungkan sejarah kerja botani Pulau Pinang dengan sebuah ruang awam untuk pendidikan dan riadah. Baca beberapa label tumbuhan untuk memahami kaitan koleksi tanaman dengan tumbuhan di cerun sekeliling.",
+      "cautions": "Simpan makanan daripada kera. Selepas hujan, kekal di laluan utama jika tangga atau permukaan bercerun licin. Berpatah balik cukup awal supaya sampai di pintu keluar sebelum waktu tutup."
     },
     "zh": {
       "name": "槟城植物园",
@@ -1509,11 +1925,24 @@
         [
           "可以把这里安排进老城步行路线吗？",
           "植物园在遗产核心区之外。搭车到 Jalan Kebun Bunga，把步行时间留给园内。"
+        ],
+        [
+          "第一次来想走轻松路线，从哪里开始？",
+          "走有标识的主路，到凉亭等容易辨认的位置折返。林间小径可另选时间再走。"
+        ],
+        [
+          "带长辈来怎么安排？",
+          "从主入口进，挑一段有休息点的短路线。决定绕圈前先看前段坡度。"
         ]
       ],
       "history": "植物园于1884年设立，查尔斯·柯蒂斯任首任园长。园方以查尔斯·柯蒂斯步道纪念他在园区创立和发展中的角色。",
       "architecture": "这里的路线随景观而变。留意规整草地和栽培花圃如何过渡到林缘，可以用园方设置的凉亭、亭楼和步道指示辨认方向。",
-      "observation": "沿草地找一处视线开阔的地方，看后方的林坡。回程在植物标签旁放慢脚步，对比园艺展示区和林边能看到的自然植被。"
+      "observation": "沿草地找一处视线开阔的地方，看后方的林坡。回程在植物标签旁放慢脚步，对比园艺展示区和林边能看到的自然植被。",
+      "category": "植物园与林缘步道",
+      "visitDuration": "主路60至90分钟",
+      "visitPlan": "趁早晨较凉快时从 Jalan Kebun Bunga 进园。先走园景主路，再按园内标识选短距离原路折返或较长路线，视同行者体力而定。",
+      "culture": "植物园建于19世纪，既与槟城早期的植物研究有关，也是供市民学习与休闲的公共空间。沿路挑几块植物名牌读一读，就能比较园内栽培收藏与周围山坡植被。",
+      "cautions": "把食物收好，避免吸引猕猴。雨后若台阶或坡面湿滑，就走主路，并提早折返，确保在闭园前回到入口。"
     },
     "operatorSource": "https://botanicalgardens.penang.gov.my/index.php/hubungi-kami/peta-lokasi"
   }

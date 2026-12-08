@@ -41,11 +41,24 @@
         [
           "What can I see if I skip the hall steps?",
           "The square is the best place to see the stage and the full front of the clan hall together. Ask the entrance staff which additional spaces you can reach without steps."
+        ],
+        [
+          "Can I make a short visit with young children?",
+          "Set aside about half an hour for the courtyard, stage and carvings. Save the detailed family displays for a longer visit."
+        ],
+        [
+          "Can I see Khoo and Cheah Kongsi on one walk?",
+          "Yes. Return to Lebuh Armenian after Khoo Kongsi and continue to number 8 for Cheah Kongsi. Allow separate time for tickets and the indoor displays at each."
         ]
       ],
       "history": "George Town World Heritage Incorporated’s map dates the completion of the present Leong San Tong temple to 1906. The Khoo association’s role is legible in the complex itself: a shared ancestral hall held the lineage together while the courtyard supported larger gatherings.",
       "architecture": "Stand between hall and stage to understand the square. From there the deep roof over the hall protects layered timber carving, while the stonework around the front stair marks the approach to the ancestral space. Walk to one side for a closer view that shows the depth of the roof.",
-      "observation": "Allow 45–60 minutes if you want both the building and the family displays. On a short visit see the hall and stage from the square first, then use the museum to put the family names and activities in context."
+      "observation": "Allow 45–60 minutes if you want both the building and the family displays. On a short visit see the hall and stage from the square first, then use the museum to put the family names and activities in context.",
+      "category": "Hokkien clan house",
+      "visitDuration": "45–60 minutes",
+      "visitPlan": "Start at the Cannon Square ticket entrance, then use the courtyard to orient yourself before taking the hall steps. Read the exhibition last so the family names and objects have a building to connect them to.",
+      "culture": "In a kongsi, looking at a clan name, an altar and a performance space together puts ancestral observance and communal gathering into the same visit. The square also makes it possible to see both the audience area and the decorated hall from a single position.",
+      "cautions": "The paved court is exposed to sun and rain. Wear shoes with good grip for the steps and keep the stair landing clear while taking photos."
     },
     "ms": {
       "name": "Khoo Kongsi",
@@ -85,11 +98,24 @@
         [
           "Apakah yang boleh dilihat jika tidak menaiki tangga?",
           "Dataran ialah tempat terbaik untuk melihat pentas dan seluruh muka dewan. Tanya petugas pintu masuk tentang ruang lain yang boleh dicapai tanpa tangga."
+        ],
+        [
+          "Bolehkah saya singgah sekejap dengan anak kecil?",
+          "Luangkan kira-kira setengah jam untuk laman, pentas dan ukiran. Simpan bahagian pameran keluarga yang terperinci untuk lawatan lebih panjang."
+        ],
+        [
+          "Bolehkah Khoo Kongsi dan Cheah Kongsi dikunjungi dalam satu siar?",
+          "Ya. Kembali ke Lebuh Armenian selepas Khoo Kongsi dan terus ke nombor 8 untuk Cheah Kongsi. Peruntukkan masa berasingan untuk tiket serta pameran setiap tempat."
         ]
       ],
       "history": "Peta George Town World Heritage Incorporated menyatakan tokong Leong San Tong yang ada sekarang siap pada 1906. Fungsi persatuan Khoo terlihat pada susun aturnya: dewan leluhur mengekalkan ikatan keturunan, sementara laman menampung perhimpunan yang lebih besar.",
       "architecture": "Berdiri antara dewan dengan pentas untuk memahami dataran itu. Bumbung dewan yang menjulur melindungi ukiran kayu berlapis, manakala ukiran batu di sekitar tangga hadapan menandakan laluan ke ruang leluhur. Bergerak ke sisi untuk melihat kedalaman bumbung.",
-      "observation": "Peruntukkan 45–60 minit jika mahu melihat bangunan dan pameran keluarga. Jika masa singkat, lihat dewan dan pentas dari dataran dahulu sebelum membaca tentang nama dan kegiatan marga di muzium."
+      "observation": "Peruntukkan 45–60 minit jika mahu melihat bangunan dan pameran keluarga. Jika masa singkat, lihat dewan dan pentas dari dataran dahulu sebelum membaca tentang nama dan kegiatan marga di muzium.",
+      "category": "Rumah kongsi Hokkien",
+      "visitDuration": "45–60 minit",
+      "visitPlan": "Mulakan di pintu tiket Cannon Square dan lihat susun atur laman sebelum menaiki tangga dewan. Baca pameran selepas itu supaya nama dan barangan keluarga dapat dikaitkan dengan bangunan.",
+      "culture": "Di rumah kongsi, nama marga, altar dan pentas menunjukkan hubungan antara amalan menghormati leluhur dengan perhimpunan masyarakat. Dari dataran, ruang penonton dan dewan berhias dapat dilihat dari satu kedudukan.",
+      "cautions": "Laman berturap terdedah kepada matahari dan hujan. Pakai kasut yang mencengkam di tangga dan lapangkan pelantar ketika mengambil gambar."
     },
     "zh": {
       "name": "龙山堂邱公司",
@@ -129,11 +155,24 @@
         [
           "不登大殿台阶也能看什么？",
           "在庭院可同时看到戏台和大殿完整的正面。可向入口人员问问其他能无阶梯到达的空间。"
+        ],
+        [
+          "带小孩能快逛吗？",
+          "可留约半小时看庭院、戏台和雕刻。家族展文字较多，可等时间宽裕再细读。"
+        ],
+        [
+          "能把邱公司和谢公司排在一次步行里吗？",
+          "可以。出邱公司后回 Armenian Street，走到 8 号就是谢公司。两处各预留购票和看展的时间。"
         ]
       ],
       "history": "乔治市世界文化遗产机构的地图把现存龙山堂宗祠落成的时间列为 1906 年。格局仍能看出邱氏组织如何运作，共用的大殿维系族谱和祭祀，宽敞庭院则承担更大型的聚会。",
       "architecture": "站在大殿与戏台之间读格局。大殿深远的屋檐护着层层木雕，正面阶梯附近的石雕标明了走向祖祠的动线。再往侧面走，可看清屋檐向外伸出的深度。",
-      "observation": "建筑和家族展都想看，建议留 45 至 60 分钟。时间紧可先站在庭院看大殿与戏台，再到展室认识祠内出现的族人名字和活动。"
+      "observation": "建筑和家族展都想看，建议留 45 至 60 分钟。时间紧可先站在庭院看大殿与戏台，再到展室认识祠内出现的族人名字和活动。",
+      "category": "福建宗祠",
+      "visitDuration": "45–60 分钟",
+      "visitPlan": "从 Cannon Square 售票入口入场，先在庭院认清大殿、戏台和展厅的方位，再走大殿阶梯。最后看家族展，展品和名单便有了具体的建筑背景。",
+      "culture": "门额、祖先祭坛和戏台属于同一座宗祠，走一圈便能理解祭祖与宗亲聚会怎样共用场地。站在庭院还能同时看到戏台前的观演空间和装饰繁细的大殿。",
+      "cautions": "庭院无遮阳时要防晒，下雨后留意石阶是否湿滑。拍照时不要停在阶梯平台中央。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2019/06/Nomination-Dossier-Historic-Cities-of-the-Straits-of-Malacca.pdf#page=131",
     "operatorSource": "https://gtwhi.com.my/clan-houses/"
@@ -180,11 +219,24 @@
         [
           "Where should I start on a short visit?",
           "See the hall from the outer edge of the lawn so the wings and upper level fit in your view. Then choose the interpretation centre if you have another few minutes."
+        ],
+        [
+          "Do I need to use the Beach Street gate?",
+          "For ticketed visits, go to 8 Lebuh Armenian. Use the Beach Street view separately if you want a broader look at the frontage."
+        ],
+        [
+          "What is the value of a second clan-house visit here after Khoo Kongsi?",
+          "Look for the European-style arrangement of a two-storey house around a Chinese courtyard, then compare the role of the interpretation centre with the Khoo family displays."
         ]
       ],
       "history": "The association was organised in 1810 to support clanspeople from the same ancestral village in Fujian. Its trustees acquired the site in 1828; the temple works started in 1858 and finished in 1873. These dates describe the association and building as separate milestones.",
       "architecture": "The upper prayer hall anchors a two-storey composition, with ancillary rooms along the sides. Facing the building from the courtyard, trace the verandah and regular columns below the steep Chinese roof. The layout is the main reason to visit even if your time is limited.",
-      "observation": "Budget about 30–45 minutes. Compare the close entrance alley on Lebuh Armenian with the view back across the lawn toward Beach Street, then look at the interpretation displays for the family’s migration history."
+      "observation": "Budget about 30–45 minutes. Compare the close entrance alley on Lebuh Armenian with the view back across the lawn toward Beach Street, then look at the interpretation displays for the family’s migration history.",
+      "category": "Hokkien clan house",
+      "visitDuration": "30–45 minutes",
+      "visitPlan": "Choose the Armenian Street approach when arriving close to opening and allow a few minutes to find the narrow entrance. Make the main hall your first stop if open, then use the interpretation centre to put the rooms in sequence.",
+      "culture": "The clan association supported people with roots in the same Fujian village. Read the accounts of winter-solstice gatherings in that context: a shared ritual calendar gave far-flung relatives a reason to meet at the clan house.",
+      "cautions": "The principal prayer hall is upstairs. Ask staff whether on-the-day ground-floor alternatives are open if stairs are difficult."
     },
     "ms": {
       "name": "Cheah Kongsi",
@@ -224,11 +276,24 @@
         [
           "Di manakah patut bermula jika masa terhad?",
           "Lihat dewan dari pinggir laman untuk merangkumi sayap dan tingkat atas dalam pandangan. Kemudian singgah di pusat interpretasi jika masih ada masa."
+        ],
+        [
+          "Adakah saya perlu menggunakan pintu Lebuh Pantai?",
+          "Untuk lawatan bertiket, tuju ke 8 Lebuh Armenian. Gunakan pandangan dari Lebuh Pantai secara berasingan untuk melihat muka bangunan dengan lebih luas."
+        ],
+        [
+          "Apakah yang boleh dibandingkan selepas melawat Khoo Kongsi?",
+          "Perhatikan susun atur rumah dua tingkat gaya Eropah di sekeliling laman Cina, kemudian bandingkan pusat interpretasi di sini dengan pameran keluarga Khoo."
         ]
       ],
       "history": "Persatuan ini ditubuhkan pada 1810 untuk membantu ahli marga yang berasal dari kampung leluhur yang sama di Fujian. Pemegang amanah memperoleh tapak pada 1828. Kerja membina tokong bermula pada 1858 dan selesai pada 1873. Tarikh persatuan dan tarikh bangunan ialah dua peringkat berbeza.",
       "architecture": "Dewan sembahyang di tingkat atas menjadi pusat bangunan dua tingkat, dengan ruang sampingan di kiri dan kanan. Dari laman, perhatikan anjung dan tiang yang sekata di bawah bumbung Cina yang curam. Susun atur ini mudah dihargai walaupun masa singkat.",
-      "observation": "Peruntukkan kira-kira 30–45 minit. Bandingkan lorong masuk yang sempit di Lebuh Armenian dengan pandangan luas dari laman ke arah Lebuh Pantai, kemudian baca paparan tentang sejarah perpindahan marga di pusat interpretasi."
+      "observation": "Peruntukkan kira-kira 30–45 minit. Bandingkan lorong masuk yang sempit di Lebuh Armenian dengan pandangan luas dari laman ke arah Lebuh Pantai, kemudian baca paparan tentang sejarah perpindahan marga di pusat interpretasi.",
+      "category": "Rumah kongsi Hokkien",
+      "visitDuration": "30–45 minit",
+      "visitPlan": "Pilih laluan Lebuh Armenian jika tiba hampir waktu buka dan beri sedikit masa mencari pintu yang sempit. Lawat dewan utama dahulu jika dibuka, kemudian gunakan pusat interpretasi untuk memahami susunan ruang.",
+      "culture": "Persatuan ini membantu ahli marga yang berasal dari kampung yang sama di Fujian. Perhimpunan sempena solstis musim sejuk menunjukkan bagaimana tarikh upacara bersama mempertemukan semula saudara yang tinggal berjauhan.",
+      "cautions": "Dewan sembahyang utama terletak di tingkat atas. Jika sukar menaiki tangga, tanya petugas tentang ruang bawah yang dibuka pada hari lawatan."
     },
     "zh": {
       "name": "世德堂谢公司",
@@ -268,11 +333,24 @@
         [
           "时间很短，先看哪里？",
           "先在草坪边缘看大殿，把两侧翼楼和上层一起看进去。多几分钟就去解说中心了解族史。"
+        ],
+        [
+          "参观一定要走 Beach Street 的门吗？",
+          "购票参观请到 Armenian Street 8 号。想看更开阔的建筑立面，可另走到 Beach Street 一侧。"
+        ],
+        [
+          "看完邱公司再到这里，可以比较什么？",
+          "先看欧式双层建筑与中式庭院怎样组合，再比较谢公司的解说中心与邱氏家族展各自讲了什么。"
         ]
       ],
       "history": "谢氏宗亲组织于 1810 年成立，为来自福建同一祖籍村落的族人提供照应。信托人于 1828 年购入地段，宗祠 1858 年开建，1873 年完工。几个年份分别对应组织成立、置地和建祠。",
       "architecture": "主祭殿在二楼，两侧是辅助厅室。从庭院面朝大殿，沿着齐整的柱列看门廊，再抬头看上方陡起的中式屋顶。即使停留时间有限，也值得走到庭院看完整格局。",
-      "observation": "建议留 30 至 45 分钟。先比较 Armenian Street 狭巷入口与草坪朝 Beach Street 一侧的开阔视野，再到解说中心看族人的迁徙故事。"
+      "observation": "建议留 30 至 45 分钟。先比较 Armenian Street 狭巷入口与草坪朝 Beach Street 一侧的开阔视野，再到解说中心看族人的迁徙故事。",
+      "category": "福建宗祠",
+      "visitDuration": "30–45 分钟",
+      "visitPlan": "临近开门时间抵达时，走 Armenian Street 的窄入口，预留几分钟找门牌。大殿开放的话先上楼，再到解说中心对照各个空间原先的用途。",
+      "culture": "谢氏宗亲组织为同一福建祖籍村落的族人提供照应。冬至聚会是理解宗祠用途的一个切口，不同地方的宗亲会在共同的祭祀节日回到同一处。",
+      "cautions": "主祭殿在楼上。若不便走阶梯，可在购票前问工作人员当天开放哪些底层空间。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2025/02/City-Walk-2024-Booklet.pdf#page=17",
     "operatorSource": "https://cheahkongsi.org/contact/"
@@ -319,11 +397,24 @@
         [
           "How can I see the roof if the corner is crowded?",
           "Keep walking to an open section on Lebuh Armenian, then look back at the roof from that position. This gives room to see the skyline without blocking the corner."
+        ],
+        [
+          "Is this a useful quick stop if the doors are shut?",
+          "Yes. The entrance signage, corner shrine and roofline are the main sights on a short street-level visit."
+        ],
+        [
+          "Where can I continue toward places of worship?",
+          "From the corner follow Jalan Masjid Kapitan Keling north to the mosque and farther toward the Goddess of Mercy Temple, or turn into Queen Street for the Hindu temple."
         ]
       ],
       "history": "The World Heritage nomination identifies the Yap clan with Fujian and dates the ancestral hall adjoining its temple to 1924. The hall is attributed to Straits Chinese architect Chew Eng Eam; the temple served the clan’s ancestral and religious life.",
       "architecture": "This is a study in adjoining street façades. The hall has a more formal pediment and regular window openings, while the neighbouring Ciji Temple puts colour and intricate ornament directly at the corner. Look for the seam between them when you cross the street safely.",
-      "observation": "Set aside 10–15 minutes for the outside details. Start close enough to read the name, then shift your position to take in the roof and neighbouring corner; each angle explains a different part of the complex."
+      "observation": "Set aside 10–15 minutes for the outside details. Start close enough to read the name, then shift your position to take in the roof and neighbouring corner; each angle explains a different part of the complex.",
+      "category": "Hokkien clan house",
+      "visitDuration": "10–15 minutes",
+      "visitPlan": "Add this stop between Khoo Kongsi and the Street of Harmony. Read the signs on the shophouse side first and move farther back only after finding a clear pavement with a good view of the junction.",
+      "culture": "Read the clan hall and Ciji Temple as related spaces. One foregrounds surname and lineage while the neighbouring shrine shows how worship was given a visible presence on the corner.",
+      "cautions": "The busy junction offers little room for a group to stop together. Break into pairs and use a safe crossing to change sides."
     },
     "ms": {
       "name": "Tokong Yap Kongsi",
@@ -363,11 +454,24 @@
         [
           "Bagaimana melihat bumbung apabila simpang sesak?",
           "Terus berjalan ke bahagian Lebuh Armenian yang lapang dan pandang kembali ke arah bumbung. Anda boleh melihat garis langit tanpa menghalang simpang."
+        ],
+        [
+          "Adakah tempat ini sesuai untuk singgahan ringkas jika pintunya ditutup?",
+          "Ya. Papan nama, tokong di sudut dan garis bumbung ialah perkara utama yang dapat dilihat semasa kunjungan ringkas dari jalan."
+        ],
+        [
+          "Ke mana saya boleh berjalan untuk melihat rumah ibadat lain?",
+          "Dari simpang, ikut Jalan Masjid Kapitan Keling ke utara menuju masjid dan Tokong Dewi Kuan Yin, atau belok ke Lebuh Queen untuk ke kuil Hindu."
         ]
       ],
       "history": "Pencalonan Warisan Dunia mengaitkan marga Yap dengan Fujian dan mencatat dewan leluhur di sebelah tokong dibina pada 1924. Dewan dikaitkan dengan arkitek Cina Selat Chew Eng Eam, manakala tokong menyokong amalan leluhur dan ibadat marga.",
       "architecture": "Perhatikan dua muka bangunan yang bersebelahan. Dewan mempunyai pedimen yang lebih rasmi dan bukaan tingkap yang teratur, sementara Tokong Ciji menonjolkan warna dan hiasan halus di simpang. Cari garisan pertemuan kedua-duanya selepas melintas dengan selamat.",
-      "observation": "Peruntukkan 10–15 minit untuk perincian luar. Dekati dahulu untuk membaca nama, kemudian berundur supaya bumbung dan simpang kelihatan serentak. Setiap sudut menerangkan bahagian kompleks yang berlainan."
+      "observation": "Peruntukkan 10–15 minit untuk perincian luar. Dekati dahulu untuk membaca nama, kemudian berundur supaya bumbung dan simpang kelihatan serentak. Setiap sudut menerangkan bahagian kompleks yang berlainan.",
+      "category": "Rumah kongsi Hokkien",
+      "visitDuration": "10–15 minit",
+      "visitPlan": "Selitkan hentian ini antara Khoo Kongsi dengan Jalan Harmoni. Baca papan nama dari tepi rumah kedai terlebih dahulu dan undur hanya sesudah menemui kaki lima lapang yang menghadap simpang.",
+      "culture": "Lihat dewan marga dan Tokong Ciji sebagai dua ruang yang saling berkait. Dewan menonjolkan nama dan salasilah marga, sementara tokong di sebelah memperlihatkan amalan ibadat di simpang.",
+      "cautions": "Ruang berhenti beramai-ramai terhad di simpang yang sibuk. Bergerak berpasangan dan gunakan lintasan yang selamat untuk menukar sisi jalan."
     },
     "zh": {
       "name": "叶公司慈济宫",
@@ -407,11 +511,24 @@
         [
           "如果路口人多，怎样看屋顶？",
           "顺着 Armenian Street 走到开阔的人行位置再回望，可看清屋顶轮廓，也不用堵在路口。"
+        ],
+        [
+          "两处门都关了，还有必要停吗？",
+          "可以。短暂停留主要看临街门额、街角庙宇和屋顶轮廓，不必等待开门。"
+        ],
+        [
+          "接下来去宗教古迹怎么走？",
+          "从街角沿 Jalan Masjid Kapitan Keling 向北走，可接清真寺和观音亭。也可转入 Lebuh Queen 看兴都庙。"
         ]
       ],
       "history": "世界遗产申报材料记录，叶氏宗族来自福建，与庙宇相邻的宗祠建于 1924 年，由海峡华人建筑师 Chew Eng Eam 设计。相邻庙宇则承担族人的祭祖和信仰活动。",
       "architecture": "这一站适合比较并排的两种街面。宗祠较整齐的山墙与窗列，紧邻色彩浓、装饰密集的慈济宫。安全过街后，可找一找两座建筑立面交接的地方。",
-      "observation": "留 10 至 15 分钟看外观即可。先走近看门额，再退开看屋顶和街角，两个角度各能看到不同细节。"
+      "observation": "留 10 至 15 分钟看外观即可。先走近看门额，再退开看屋顶和街角，两个角度各能看到不同细节。",
+      "category": "福建宗祠",
+      "visitDuration": "10–15 分钟",
+      "visitPlan": "适合排在龙山堂邱公司与和谐街之间。先在店屋一侧看门额，找到安全、宽敞的人行位置后，再退后看街角和屋脊。",
+      "culture": "宗祠与慈济宫是相关的两个空间。前者重在宗族姓氏与谱系，相邻的庙则将日常信仰带入街角视野。",
+      "cautions": "街角忙时很难让一整群人停留。建议两三人分开站，换边取景时走安全的过街点。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2019/06/Nomination-Dossier-Historic-Cities-of-the-Straits-of-Malacca.pdf#page=131",
     "operatorSource": "https://mypenang.gov.my/all/directory/688/?lg=en"
@@ -458,11 +575,24 @@
         [
           "What detail can I see even if the gate is closed?",
           "The roof ridge dragons, bilingual naming at the entrance and the narrow dimensions of the lane can all be seen from outside."
+        ],
+        [
+          "Is this the same place as Lim Jetty?",
+          "No. The clan hall is on Lebuh Ah Quee; Lim Jetty is a separate waterfront settlement on Pengkalan Weld."
+        ],
+        [
+          "How can I pair it with a place that has indoor exhibits?",
+          "Visit one of the ticketed clan compounds on Lebuh Armenian first, then use Lim Kongsi as an outdoor comparison during the walk back to the Street of Harmony."
         ]
       ],
       "history": "The heritage agency’s Chinese walking map dates the George Town association to 1864. Lim is one of the five prominent Hokkien surname associations in the old city. The hall’s presence on Ah Quee Street shows that clan life extended into quieter streets beyond the principal temple squares.",
       "architecture": "Look up for the jiannian ornament on the roof ridge. George Town World Heritage Incorporated identifies a pair of dragons around a pearl, a motif assembled from pieces of coloured ceramic. Below it, read the nameplate over the entrance before looking back at the lane.",
-      "observation": "Allow ten minutes for a deliberate exterior stop. If you want to visit a clan hall interior the same day, reserve time separately for Khoo Kongsi or Cheah Kongsi, then use this stop to compare the frontage."
+      "observation": "Allow ten minutes for a deliberate exterior stop. If you want to visit a clan hall interior the same day, reserve time separately for Khoo Kongsi or Cheah Kongsi, then use this stop to compare the frontage.",
+      "category": "Hokkien clan house",
+      "visitDuration": "10–15 minutes",
+      "visitPlan": "Fit the stop between a Beach Street walk and Jalan Masjid Kapitan Keling. Aim for daylight rather than a precise entry time; the street-side view is the visit to plan around.",
+      "culture": "Lin or Lim is shared across different Chinese dialects and communities. Here the name on the hall identifies one specific Hokkien association and its ancestral space. The clan name also appears on a waterfront jetty, which has a different layout and function.",
+      "cautions": "Keep the gate and any nearby vehicle entrances clear. If visibility along the lane is poor, wait back from its mouth until there is space to pass."
     },
     "ms": {
       "name": "Kew Leong Tong Lim Kongsi",
@@ -502,11 +632,24 @@
         [
           "Apakah perincian yang masih kelihatan jika pintu pagar ditutup?",
           "Naga di rabung bumbung, nama dalam dua bahasa di pintu masuk dan susuk lorong sempit boleh dilihat dari luar."
+        ],
+        [
+          "Adakah ini tempat yang sama dengan Jeti Lim?",
+          "Tidak. Rumah kongsi di Lebuh Ah Quee, sementara Jeti Lim ialah penempatan persisiran berasingan di Pengkalan Weld."
+        ],
+        [
+          "Bagaimanakah saya boleh menggabungkan hentian ini dengan pameran dalaman?",
+          "Mulakan dengan salah satu kompleks kongsi bertiket di Lebuh Armenian. Kemudian singgah di hadapan Lim Kongsi semasa berjalan ke Jalan Harmoni untuk membandingkan muka bangunan."
         ]
       ],
       "history": "Peta jalan kaki bahasa Cina oleh agensi warisan merekodkan persatuan ini ditubuhkan pada 1864. Lim ialah salah satu daripada lima persatuan marga Hokkien utama di bandar lama. Letak dewan di Lebuh Ah Quee menunjukkan kehidupan marga turut berkembang di lorong tenang di luar dataran tokong utama.",
       "architecture": "Dongak ke rabung untuk melihat hiasan jiannian. George Town World Heritage Incorporated mengenal pasti sepasang naga yang mengapit sebutir mutiara, dibentuk daripada cebisan seramik berwarna. Di bawahnya, baca papan nama pintu sebelum melihat kembali ke arah lorong.",
-      "observation": "Luangkan sepuluh minit untuk meneliti bahagian luar. Jika mahu masuk ke rumah kongsi pada hari yang sama, sediakan masa berasingan untuk Khoo Kongsi atau Cheah Kongsi dan bandingkan muka bangunan di sini."
+      "observation": "Luangkan sepuluh minit untuk meneliti bahagian luar. Jika mahu masuk ke rumah kongsi pada hari yang sama, sediakan masa berasingan untuk Khoo Kongsi atau Cheah Kongsi dan bandingkan muka bangunan di sini.",
+      "category": "Rumah kongsi Hokkien",
+      "visitDuration": "10–15 minit",
+      "visitPlan": "Singgah di sini antara Lebuh Pantai dengan Jalan Masjid Kapitan Keling. Pilih waktu siang tanpa bergantung pada waktu masuk, kerana lawatan dirancang untuk melihat bahagian luar dari jalan.",
+      "culture": "Nama Lim atau Lin digunakan oleh komuniti dan penutur dialek Cina yang berbeza. Nama di pintu dewan ini merujuk kepada persatuan Hokkien dan ruang leluhur yang khusus. Nama marga yang sama terdapat pada sebuah jeti persisiran dengan susun atur dan fungsi berlainan.",
+      "cautions": "Lapangkan pintu pagar dan laluan kenderaan yang berhampiran. Jika pandangan ke dalam lorong terhad, tunggu di luar mulut lorong sehingga ada ruang untuk berjalan."
     },
     "zh": {
       "name": "九龙堂林公司",
@@ -546,11 +689,24 @@
         [
           "大门关着还能看见什么？",
           "屋脊的双龙、入口的双语门额以及宗祠与窄巷的比例，在外面都看得到。"
+        ],
+        [
+          "这里和姓林桥是同一个地方吗？",
+          "两站是不同地点。林公司在 Lebuh Ah Quee，姓林桥是在 Pengkalan Weld 的水上聚落。"
+        ],
+        [
+          "想搭配一处有室内展的宗祠，如何排？",
+          "先去 Armenian Street 一带的售票宗祠看展，再在步行往和谐街时比较林公司的街面。"
         ]
       ],
       "history": "乔治市世界文化遗产机构的中文地图记载，槟城林氏组织创立于 1864 年。林姓是老城重要的福建五大姓之一。槟城林氏在 Lebuh Ah Quee 上的宗祠，展现了宗族生活也深入几条远离大广场的老巷。",
       "architecture": "抬头找屋脊上的剪粘。古迹机构的宗祠手册指出，那是一对以彩色瓷片拼贴的双龙，中间夹一颗珠。看完屋脊，可再读门顶的匾额，观察宗祠与巷道的尺度。",
-      "observation": "留十分钟在街上看外观。如果当天还想看宗祠内部，可另排龙山堂邱公司或世德堂谢公司，再回想这处更贴近巷道的立面。"
+      "observation": "留十分钟在街上看外观。如果当天还想看宗祠内部，可另排龙山堂邱公司或世德堂谢公司，再回想这处更贴近巷道的立面。",
+      "category": "福建宗祠",
+      "visitDuration": "10–15 分钟",
+      "visitPlan": "在 Beach Street 与 Jalan Masjid Kapitan Keling 之间步行时顺路停留。安排白天看外观即可，无须围绕室内开放时间排程。",
+      "culture": "「林」姓跨越不同华语方言与社群。这里的门额指向槟城一个具体的福建宗亲组织和它的祖祠。海滨也能看到同姓的桥，但水上聚落与宗祠的空间和用途各异。",
+      "cautions": "别挡住铁门和附近出车口。巷内视野有限时，可以先停在巷口外等来车通过。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2019/05/GTWHI-Interactive-Map.pdf#page=20",
     "operatorSource": "https://gtwhi.com.my/clan-houses/"
@@ -597,11 +753,24 @@
         [
           "Can I see the temple from the main road?",
           "The street entrance is visible; the hall itself sits back behind the passage. Pause to read the sign and follow the access signs at the gate."
+        ],
+        [
+          "Can I combine this with Khoo Kongsi when it rains?",
+          "Yes, the entrances are close, but the streets and courtyards are partly exposed. Carry rain protection and follow the temple’s entry notices."
+        ],
+        [
+          "If the gate is closed, what else is close by?",
+          "Continue towards the Yap Kongsi and Ciji Temple corner on Lebuh Armenian for another exterior-led stop, or go to Cannon Square for the Khoo Kongsi entrance."
         ]
       ],
       "history": "This block held the headquarters of the Kien Tek Society before its dissolution in 1890. The Chinese Traders Society bought the site that year, after which it served as a Tua Pek Kong temple. Penang Heritage Trust records that several associations moved into the complex during the first half of the following century.",
       "architecture": "The temple is set behind the shopfronts, with a two-storey main building and a projecting porch recorded in late nineteenth-century plans. From the street, notice the contrast between the narrow entry and the space opening beyond it where the gate allows a view.",
-      "observation": "Allow 15–25 minutes if you can visit the interior. The passage and courtyard are the most useful places to understand how separate groups shared one address; ask which rooms are open rather than assuming every doorway is for visitors."
+      "observation": "Allow 15–25 minutes if you can visit the interior. The passage and courtyard are the most useful places to understand how separate groups shared one address; ask which rooms are open rather than assuming every doorway is for visitors.",
+      "category": "Hokkien clan temple",
+      "visitDuration": "15–25 minutes",
+      "visitPlan": "Start at number 57 rather than looking for a temple façade along the street. If the passage is open, pause at the first wider point to let arriving worshippers through and then ask where visitors may stand.",
+      "culture": "The temple’s social history comes from several Hokkien associations sharing one site. A sign or altar may speak for a particular association, so organisation names are useful clues when reading how the building was used.",
+      "cautions": "The entrance passage is narrow. Keep your party together against one side and never move between worshippers and the altar to take a picture."
     },
     "ms": {
       "name": "Tokong Hock Teik Cheng Sin",
@@ -641,11 +810,24 @@
         [
           "Adakah tokong kelihatan dari jalan utama?",
           "Pintu masuk kelihatan dari jalan, manakala dewan terletak di belakang lorong. Berhenti sebentar untuk membaca nama dan ikut arahan di pintu pagar."
+        ],
+        [
+          "Bolehkah disinggahi bersama Khoo Kongsi ketika hujan?",
+          "Boleh, kedua-dua pintu berdekatan tetapi sebahagian jalan dan laman terdedah. Bawa pelindung hujan dan ikut notis kemasukan tokong."
+        ],
+        [
+          "Apa yang ada berdekatan jika pintu pagar ditutup?",
+          "Teruskan ke sudut Yap Kongsi dan Tokong Ciji di Lebuh Armenian untuk melihat bangunan dari luar, atau ke pintu Khoo Kongsi di Cannon Square."
         ]
       ],
       "history": "Blok ini menjadi ibu pejabat Persatuan Kien Tek sebelum dibubarkan pada 1890. Persatuan Pedagang Cina membeli tapak itu pada tahun yang sama dan tempat itu kemudian menjadi tokong Tua Pek Kong. Penang Heritage Trust merekodkan beberapa persatuan berpindah ke kompleks ini pada separuh pertama abad berikutnya.",
       "architecture": "Tokong ini terletak di belakang muka kedai. Pelan akhir abad ke-19 menunjukkan bangunan utama dua tingkat dengan anjung menjorok. Dari jalan, lihat perbezaan antara laluan sempit dengan ruang yang terbuka di belakangnya apabila pintu membolehkan pandangan.",
-      "observation": "Luangkan 15–25 minit jika ruang dalam dibuka. Lorong dan laman menerangkan bagaimana persatuan berbeza berkongsi satu alamat. Tanya petugas ruang mana yang menerima pelawat."
+      "observation": "Luangkan 15–25 minit jika ruang dalam dibuka. Lorong dan laman menerangkan bagaimana persatuan berbeza berkongsi satu alamat. Tanya petugas ruang mana yang menerima pelawat.",
+      "category": "Tokong persatuan Hokkien",
+      "visitDuration": "15–25 minit",
+      "visitPlan": "Mulakan di nombor 57 dan cari pintu masuk di celah deretan kedai. Jika lorong dibuka, singgah di bahagian pertama yang luas untuk memberi laluan kepada penganut sebelum bertanya tempat pelawat boleh berdiri.",
+      "culture": "Sejarah sosial tokong terbentuk oleh beberapa persatuan Hokkien yang berkongsi tapak. Papan nama atau altar boleh mewakili persatuan tertentu, jadi nama pertubuhan membantu membaca fungsi ruang.",
+      "cautions": "Lorong masuk sempit. Pastikan kumpulan berada di satu sisi dan jangan menyelit di antara penganut dengan altar untuk mengambil gambar."
     },
     "zh": {
       "name": "福德正神庙",
@@ -685,11 +867,24 @@
         [
           "在大路上看得到主殿吗？",
           "从街上能看到入口，主殿在通道深处。可先看门额，再按入口指示行动。"
+        ],
+        [
+          "下雨可以和邱公司连着走吗？",
+          "可以，两处入口离得近，不过街上与部分庭院露天。带好雨具，并遵从门口的参观安排。"
+        ],
+        [
+          "福德正神庙关门时附近还有什么？",
+          "可沿 Armenian Street 走到叶公司慈济宫所在的街角看外观，或去 Cannon Square 找邱公司入口。"
         ]
       ],
       "history": "1890 年解散前，建德堂曾以这一街段为总部。同年华商组织购入这处地段，此后改为奉祀大伯公的庙宇。槟城古迹信托会记录，20 世纪上半叶又有多个团体迁入。",
       "architecture": "主楼藏在店屋后面，19 世纪末的测绘已标出两层楼身和向前凸出的门廊。站在街上，可以先看狭窄入口，再从获准观看的位置观察通道之后打开的空间。",
-      "observation": "如开放内部，建议留 15 至 25 分钟。通过入口和庭院，可读懂几个团体如何共用同一地址。想进入侧室，请问清楚当天哪些房间接待游客。"
+      "observation": "如开放内部，建议留 15 至 25 分钟。通过入口和庭院，可读懂几个团体如何共用同一地址。想进入侧室，请问清楚当天哪些房间接待游客。",
+      "category": "福建会馆庙宇",
+      "visitDuration": "15–25 分钟",
+      "visitPlan": "从 57 号入口找起，主殿不在沿街立面上。通道开放时，先在第一处较宽的位置让参拜者通过，再问游客可以站在哪里。",
+      "culture": "多个福建社团共用一处庙址，才形成今天看到的空间。门牌或祭坛可能分别与不同社团有关，可用各处社团名称作为阅读建筑的线索。",
+      "cautions": "入口通道较窄，同伴可靠同一侧走。拍照时别从香客和供桌之间穿过。"
     },
     "heritageSource": "https://www.pht.org.my/newsletters/2006_06.pdf#page=12",
     "operatorSource": "https://www.pht.org.my/newsletters/2006_06.pdf#page=12"
@@ -735,12 +930,25 @@
         [
           "How is it different from the Acheen Street Malay Mosque?",
           "The large dome and arches here reflect a different design and community history from the slender tower and small-scale compound on Lebuh Acheh."
+        ],
+        [
+          "Do I need to enter to see the main features?",
+          "The public exterior gives a clear view of the dome and minaret. Times or areas reserved for prayer can be left out without losing that architectural view."
+        ],
+        [
+          "How can I see several faith sites with different opening periods?",
+          "Start here after the midday prayer restrictions if visiting on a Friday, then use the posted hours to choose between the nearby Hindu temple and Chinese temple rather than trying to enter each in succession."
         ]
       ],
       "operator": "Kapitan Keling Mosque management committee",
       "history": "The mosque links its beginnings to the Maraikkayar seafaring community and the Indian Muslim leader Kapitan Cauder Mohudeen. Its account dates the early mosque to 1801 and notes a major redesign in 1916 that gave the building much of its present character.",
       "architecture": "Compare the lower arches with the heavy curves of the Mughal-Moorish domes. The minaret rises separately as a narrow vertical element, so you can see how the design works from both the Buckingham Street and Pitt Street sides.",
-      "observation": "As a walking stop, allow 15–20 minutes for the exterior. For a longer visit, start at the attendant or visitor point and ask which areas are available before moving away from the entrance."
+      "observation": "As a walking stop, allow 15–20 minutes for the exterior. For a longer visit, start at the attendant or visitor point and ask which areas are available before moving away from the entrance.",
+      "category": "Historic mosque",
+      "visitDuration": "15–30 minutes",
+      "visitPlan": "On a Friday use the mosque as an exterior stop before or after the published midday closure. On other days, start by speaking to the attendant and arrange your other Street of Harmony stops around the access you are offered.",
+      "culture": "The name preserves a title used by a leader of the Indian Muslim community. Seen in that context, the historic mosque records the community’s civic responsibilities alongside its role in worship.",
+      "cautions": "Bring clothing that covers shoulders and legs, follow any robe or head-covering instructions, and keep group conversations away from the prayer entrance."
     },
     "ms": {
       "name": "Masjid Kapitan Keling",
@@ -779,12 +987,25 @@
         [
           "Apakah bezanya daripada Masjid Melayu Lebuh Acheh?",
           "Kubah besar dan gerbang di sini mencerminkan reka bentuk dan sejarah komuniti yang berbeza daripada menara langsing serta kawasan masjid yang lebih kecil di Lebuh Acheh."
+        ],
+        [
+          "Perlukah masuk untuk melihat ciri utama?",
+          "Kubah dan menara dapat dilihat dengan jelas dari luar. Ketika ruang tertentu dikhaskan untuk solat, pandangan seni bina dari luar masih dapat dinikmati."
+        ],
+        [
+          "Bagaimana menyusun lawatan ke beberapa rumah ibadat dengan jadual berlainan?",
+          "Jika datang pada Jumaat, mulakan di sini selepas penutupan tengah hari. Kemudian pilih kuil Hindu atau tokong Cina berhampiran berdasarkan waktu yang dipaparkan."
         ]
       ],
       "operator": "Jawatankuasa Pengurusan Masjid Kapitan Keling",
       "history": "Masjid ini mengaitkan asal usulnya dengan komuniti pelaut Maraikkayar dan pemimpin Muslim India Kapitan Cauder Mohudeen. Sejarah masjid meletakkan permulaannya pada 1801 dan merekodkan reka bentuk semula pada 1916 yang membentuk sebahagian besar rupa hari ini.",
       "architecture": "Bandingkan gerbang rendah dengan lengkung kubah besar dalam gaya Mughal-Moor. Menara berdiri sebagai unsur menegak yang tersendiri. Bentuknya dapat dilihat dari arah Lebuh Buckingham dan Lebuh Pitt.",
-      "observation": "Sebagai hentian berjalan kaki, luangkan 15–20 minit untuk melihat bahagian luar. Untuk lawatan lebih lama, mulakan di tempat petugas dan tanya ruang yang dibuka sebelum beredar dari pintu masuk."
+      "observation": "Sebagai hentian berjalan kaki, luangkan 15–20 minit untuk melihat bahagian luar. Untuk lawatan lebih lama, mulakan di tempat petugas dan tanya ruang yang dibuka sebelum beredar dari pintu masuk.",
+      "category": "Masjid bersejarah",
+      "visitDuration": "15–30 minit",
+      "visitPlan": "Pada hari Jumaat, rancang melihat bahagian luar sebelum atau selepas tempoh penutupan tengah hari. Pada hari lain, tanya petugas dahulu dan susun hentian Jalan Harmoni yang lain mengikut ruang yang boleh dimasuki.",
+      "culture": "Nama masjid mengekalkan gelaran pemimpin masyarakat Muslim India. Dalam konteks itu, masjid bersejarah ini turut merakam peranan masyarakat tersebut dalam kehidupan bandar, selain kegiatan ibadat.",
+      "cautions": "Bawa pakaian yang menutup bahu dan kaki. Ikut arahan jubah atau penutup kepala dan elakkan perbualan berkumpulan dekat pintu solat."
     },
     "zh": {
       "name": "甲必丹吉灵清真寺",
@@ -823,12 +1044,25 @@
         [
           "它与亚齐街马来清真寺有什么区别？",
           "这里的大圆顶与拱门展现的是另一段社群和建筑历史。亚齐街那一站更适合看细长宣礼塔和小尺度的街坊院落。"
+        ],
+        [
+          "一定要进去才能看到主要看点吗？",
+          "在外面就能看清大圆顶和宣礼塔。如果部分区域留给信众使用，仍可在公共一侧完整欣赏主要外观。"
+        ],
+        [
+          "怎样安排开放时间不同的多座宗教古迹？",
+          "星期五可以在午间暂停结束后先看这座清真寺，再根据当天时间选邻近兴都庙或观音亭。"
         ]
       ],
       "operator": "甲必丹吉灵清真寺管理委员会",
       "history": "清真寺的资料把建寺与马拉伊卡亚尔航海社群及印度穆斯林领袖 Kapitan Cauder Mohudeen 联系起来。早期清真寺可追溯到 1801 年，现今大部分外观来自 1916 年的大规模改建。",
       "architecture": "比较下部拱门与莫卧儿—摩尔式的大圆顶。宣礼塔作为独立的细长垂直构件，从 Lebuh Buckingham 和椰脚街两个方向都值得看。",
-      "observation": "步行看外观可留 15 至 20 分钟。想延长停留，就从接待处问清当天开放的区域再走入院内。"
+      "observation": "步行看外观可留 15 至 20 分钟。想延长停留，就从接待处问清当天开放的区域再走入院内。",
+      "category": "历史清真寺",
+      "visitDuration": "15–30 分钟",
+      "visitPlan": "星期五可把看外观安排在公布的中午暂停前后。其他日子先向接待人员询问准许参观的范围，再决定和谐街其余各站的顺序。",
+      "culture": "「甲必丹吉灵」来自印度穆斯林社群领袖曾使用的头衔。这座清真寺除了礼拜用途，也让人看到该社群如何参与老城的公共生活。",
+      "cautions": "穿能遮住肩膀和腿部的衣服，按要求使用长袍或头巾。团体交谈可到远离礼拜入口的地方。"
     },
     "heritageSource": "https://masjidkapitankeling.com/",
     "operatorSource": "https://www.buletinmutiara.com/kapitan-keling-mosque-set-for-roof-revamp-using-unesco-funds/"
@@ -875,11 +1109,24 @@
         [
           "What should I do if I arrive during the afternoon break?",
           "Look at the tower from the public street, then visit the Goddess of Mercy Temple or return after 17:00 for the published evening session."
+        ],
+        [
+          "Which street should I use for the front photo?",
+          "Use the Queen Street side. Stand far enough back to include the whole tower without stepping into the carriageway."
+        ],
+        [
+          "Can I pair the temple with breakfast or dinner?",
+          "Yes. The two visiting sessions make it practical to pair a morning stop with breakfast or return after the afternoon closure before dinner in Little India."
         ]
       ],
       "history": "The heritage agency records an early shrine associated with Tamil and South Indian migrants on this site. The growing community enlarged it into a temple in 1833. The present name followed substantial renovation in 1980.",
       "architecture": "The gopuram is characteristic of the Dravidian architecture of South India. The tower narrows as it rises, packing more figures into each tier. The entrance and smaller side features look markedly different when the front is viewed straight on, rather than from close to the door.",
-      "observation": "Fifteen to twenty minutes works for a street-level look at the tower. If you want to observe worship, come during the morning or evening opening window and check where visitors may stand. Plan time for quieter streets after the colour and activity of Queen Street."
+      "observation": "Fifteen to twenty minutes works for a street-level look at the tower. If you want to observe worship, come during the morning or evening opening window and check where visitors may stand. Plan time for quieter streets after the colour and activity of Queen Street.",
+      "category": "Hindu temple",
+      "visitDuration": "15–25 minutes",
+      "visitPlan": "The morning window works well before a Little India walk; in the afternoon plan other stops and return after 17:00 if you specifically want to ask about entering. Start on the Queen Street pavement so you can see the full entrance before approaching the door.",
+      "culture": "Mariamman’s worship travelled with Tamil communities overseas. Looking up at the Dravidian entrance tower on Queen Street is one way to connect the old trading city’s migrant history with a faith still practised in the neighbourhood.",
+      "cautions": "Keep shoes out of the entrance path after removing them where instructed. Ask before photographing the sanctum and leave the steps clear for worshippers."
     },
     "ms": {
       "name": "Kuil Arulmigu Sri Maha Mariamman",
@@ -919,11 +1166,24 @@
         [
           "Apa yang boleh dibuat semasa kuil tutup pada petang?",
           "Lihat menara dari jalan awam, kemudian kunjungi Tokong Dewi Kuan Yin atau kembali selepas 17:00 untuk sesi petang yang disenaraikan."
+        ],
+        [
+          "Jalan manakah sesuai untuk foto dari hadapan?",
+          "Gunakan bahagian Lebuh Queen. Berdiri cukup jauh untuk merangkumi seluruh menara tanpa melangkah ke laluan kenderaan."
+        ],
+        [
+          "Bolehkah digabungkan dengan sarapan atau makan malam?",
+          "Boleh. Kunjungan pagi sesuai digabungkan dengan sarapan. Anda juga boleh kembali selepas jeda petang sebelum makan malam di Little India."
         ]
       ],
       "history": "Agensi warisan merekodkan sebuah tempat suci awal di tapak ini untuk penghijrah Tamil dan India Selatan. Komuniti yang berkembang membesarkannya menjadi kuil pada 1833. Nama sekarang digunakan selepas pengubahsuaian besar pada 1980.",
       "architecture": "Gopuram ialah ciri seni bina Dravidia dari India Selatan. Menara semakin mengecil ke atas dan setiap tingkat dipenuhi arca. Lihat dari arah hadapan untuk membezakan pintu masuk dan unsur lebih kecil di kiri dan kanan.",
-      "observation": "Luangkan 15 hingga 20 minit untuk melihat menara dari jalan. Jika mahu melihat ibadat, datang pada sesi pagi atau petang dan tanya di mana pelawat boleh berdiri. Beri masa berjalan di jalan yang lebih tenang selepas kesibukan Lebuh Queen."
+      "observation": "Luangkan 15 hingga 20 minit untuk melihat menara dari jalan. Jika mahu melihat ibadat, datang pada sesi pagi atau petang dan tanya di mana pelawat boleh berdiri. Beri masa berjalan di jalan yang lebih tenang selepas kesibukan Lebuh Queen.",
+      "category": "Kuil Hindu",
+      "visitDuration": "15–25 minit",
+      "visitPlan": "Sesi pagi sesuai sebelum bersiar di Little India. Pada sebelah petang, pilih hentian lain dan kembali selepas 17:00 jika mahu bertanya tentang akses ke dalam. Mulakan di kaki lima Lebuh Queen untuk melihat keseluruhan pintu sebelum menghampiri.",
+      "culture": "Pemujaan Mariamman dibawa oleh masyarakat Tamil yang berhijrah. Gopuram Dravidia di Lebuh Queen menghubungkan sejarah penghijrahan di kota dagang dengan amalan yang masih hidup di kawasan itu.",
+      "cautions": "Selepas menanggalkan kasut di tempat yang diarahkan, jangan letakkannya di laluan masuk. Tanya sebelum merakam ruang suci dan jangan menghalang penganut di tangga."
     },
     "zh": {
       "name": "马里安曼兴都庙",
@@ -942,7 +1202,7 @@
       "tips": "按指示脱鞋，拍摄仪式或神龛内部前先征询庙方同意。",
       "photo": "在 Lebuh Queen 不妨碍通行的位置用直幅，拍下色彩鲜明的整座入口塔。用适度变焦拍塔身高处的彩塑，给入口台阶留出通行空间。",
       "stay": "住在小印度或 Lebuh Chulia 附近，适合清早参观，或等下午休息时段结束后再来。",
-      "operator": "槟城兴都基金会",
+      "operator": "槟城兴都教基金会",
       "faq": [
         [
           "什么时候适合安排参观？",
@@ -963,11 +1223,24 @@
         [
           "赶在下午休息时段到达怎么办？",
           "可以在街上看入口塔，接着走去观音亭，或 17:00 后再回来。"
+        ],
+        [
+          "从哪条街拍入口塔正面？",
+          "从 Lebuh Queen 一侧拍。站在能拍全塔身的人行位置，别退到车道上。"
+        ],
+        [
+          "能配合早饭或晚饭一起安排吗？",
+          "可以。可在早餐前后安排早间一站，或待午间暂停结束后回来，再去小印度吃晚饭。"
         ]
       ],
       "history": "古迹机构记载，这里原是泰米尔人与南印度移民使用的小型祭祀场所。随着社群扩大，1833 年扩建为庙。1980 年大修之后，开始使用现名。",
       "architecture": "入口塔体现南印度的达罗毗荼式建筑。塔身逐层向上收窄，各层布置了大量彩塑。站在正对立面的位置，比贴近大门更容易看清入口和两侧的小型构件。",
-      "observation": "只看外观可安排 15 至 20 分钟。想看礼仪，可在早晚开放时段到达，向庙方问清访客站位。离开热闹的 Lebuh Queen 后，还可留时间走走旁边安静的街道。"
+      "observation": "只看外观可安排 15 至 20 分钟。想看礼仪，可在早晚开放时段到达，向庙方问清访客站位。离开热闹的 Lebuh Queen 后，还可留时间走走旁边安静的街道。",
+      "category": "兴都庙",
+      "visitDuration": "15–25 分钟",
+      "visitPlan": "可在早间开放时先看庙，再逛小印度。下午可先走别处，若想问清入内参观安排，17:00 后再回来。抵达时先站在 Lebuh Queen 的人行空间看整座入口塔，再走近大门。",
+      "culture": "马里安曼信仰随泰米尔社群迁徙传播。Lebuh Queen 上的达罗毗荼式入口塔，把古港口的移民历史与街坊至今仍有的信仰活动联系在一起。",
+      "cautions": "依指示脱鞋后，请把鞋放在不会挡路的位置。拍神殿内部前先问，给上台阶的信众留出通道。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2025/02/City-Walk-2024-Booklet.pdf#page=12",
     "operatorSource": "https://hebpenang.gov.my/introduction/"
@@ -1013,12 +1286,25 @@
         [
           "How can I look at the architecture without entering the worship area?",
           "Use the open edge of the forecourt, where you can see the facade, roof and China Street axis while leaving the centre clear for worshippers."
+        ],
+        [
+          "Where should I wait for companions who go nearer the altar?",
+          "Choose an agreed point near the outside edge of the courtyard. This lets the people coming to worship follow the central route."
+        ],
+        [
+          "Can I photograph offerings or worshippers?",
+          "Photograph the architecture first. Ask before pointing the camera at a person or a ritual closely, and follow temple signage near the altar."
         ]
       ],
       "operator": "Kong Hock Keong Board of Trustees",
       "history": "The heritage agency dates the temple’s origins to 1800. Early Chinese settlers supported its construction and used it for collective religious and community activities. The historical name Kong Hock Keong is useful to recognise in source material and signs.",
       "architecture": "The broad granite forecourt sets the decorated curved roof back from the street. Look for ceramic-shard motifs on the ridge. The temple was planned to face the waterfront along China Street; stand near the forecourt edge and look along that line without crossing the traffic.",
-      "observation": "Set aside around 15–25 minutes to observe the forecourt and the roof detail. If coming with children or anyone sensitive to incense, pick a position at the open edge and keep your stay brief when there is heavy smoke."
+      "observation": "Set aside around 15–25 minutes to observe the forecourt and the roof detail. If coming with children or anyone sensitive to incense, pick a position at the open edge and keep your stay brief when there is heavy smoke.",
+      "category": "Chinese temple",
+      "visitDuration": "15–25 minutes",
+      "visitPlan": "Take the Lebuh China approach to preview the temple across Pitt Street. Start at the quiet edge of the courtyard and decide whether to go closer after seeing how busy the incense and altar areas are.",
+      "culture": "Hokkien and Cantonese communities shared this temple, while the worship of Guanyin and the maritime protector Ma Chor Poh reflects different concerns in the trading town. The forecourt shows how a shared worship site can also face directly onto the life of the street.",
+      "cautions": "Heat, ash and smoke can be noticeable in front of the incense burners. Keep small children out of the flow around the braziers and move to the open side if breathing is uncomfortable."
     },
     "ms": {
       "name": "Tokong Dewi Kuan Yin",
@@ -1057,12 +1343,25 @@
         [
           "Bagaimana melihat seni bina tanpa masuk ke ruang ibadat?",
           "Gunakan pinggir halaman yang terbuka untuk melihat muka tokong, bumbung dan paksi Lebuh China sambil melapangkan bahagian tengah untuk penganut."
+        ],
+        [
+          "Di manakah patut menunggu teman yang mendekati altar?",
+          "Pilih tempat bertemu di pinggir halaman. Laluan tengah akan kekal lapang untuk penganut."
+        ],
+        [
+          "Bolehkah mengambil gambar bahan persembahan atau penganut?",
+          "Mulakan dengan seni bina. Minta izin sebelum merakam seseorang atau upacara dari dekat dan ikut papan tanda di sekitar altar."
         ]
       ],
       "operator": "Lembaga Pemegang Amanah Kong Hock Keong",
       "history": "Agensi warisan meletakkan asal usul tokong ini pada 1800. Peneroka awal Cina mendukung pembinaannya untuk kegiatan agama dan komuniti bersama. Nama lama Kong Hock Keong berguna apabila membaca sumber atau papan tanda.",
       "architecture": "Halaman granit luas memisahkan bumbung melengkung yang berhias daripada jalan. Cari hiasan cebisan seramik pada rabung. Tokong dirancang menghadap pesisir melalui Lebuh China; dari tepi halaman, pandang sepanjang paksi itu tanpa melintas di tengah trafik.",
-      "observation": "Peruntukkan sekitar 15–25 minit untuk melihat halaman dan perincian bumbung. Jika bersama kanak-kanak atau pengunjung yang sensitif kepada asap colok, lihat dari pinggir terbuka dan singkatkan kunjungan ketika asap tebal."
+      "observation": "Peruntukkan sekitar 15–25 minit untuk melihat halaman dan perincian bumbung. Jika bersama kanak-kanak atau pengunjung yang sensitif kepada asap colok, lihat dari pinggir terbuka dan singkatkan kunjungan ketika asap tebal.",
+      "category": "Tokong Cina",
+      "visitDuration": "15–25 minit",
+      "visitPlan": "Ikut Lebuh China untuk melihat tokong dari seberang Lebuh Pitt. Mulakan di pinggir halaman dan dekati hanya selepas melihat keadaan sekitar tempat colok dan altar.",
+      "culture": "Komuniti Hokkien dan Kantonis berkongsi tokong ini. Pemujaan Guanyin dan pelindung pelaut Ma Chor Poh memperlihatkan perhatian yang berbeza dalam sebuah bandar dagang. Halaman depan pula menunjukkan hubungan langsung tempat ibadat dengan kegiatan jalan.",
+      "cautions": "Haba, abu dan asap dapat dirasai berhampiran bekas pembakaran colok. Jauhkan kanak-kanak daripada laluan sekitar tempat colok dan bergerak ke sisi terbuka jika pernafasan kurang selesa."
     },
     "zh": {
       "name": "广福宫观音亭",
@@ -1101,12 +1400,25 @@
         [
           "怎样在不走入祭祀区的情况下看建筑？",
           "站在前院开放的边缘，就能看见立面、屋顶和 Lebuh China 的轴线，也能把中央让给参拜者。"
+        ],
+        [
+          "同伴去祭坛附近，我在哪里等？",
+          "可事先约在前院外缘的人行位置，把中间的主通道让给进出祭祀的信众。"
+        ],
+        [
+          "供品或信众能拍吗？",
+          "可以先拍建筑。近距离拍个人或仪式前先询问，并遵守祭坛附近的指示。"
         ]
       ],
       "operator": "槟榔屿广福宫信理会",
       "history": "古迹机构把观音亭的历史追溯到 1800 年。早期华人移民出资建庙，把这里用作共同信仰与社群活动的场所。在资料或牌匾上看到 Kong Hock Keong，指的就是广福宫。",
       "architecture": "宽阔的花岗岩前院把带装饰的曲线屋顶与车流隔开。可抬头找屋脊上的剪瓷装饰。庙的朝向沿 Lebuh China 对着海滨，从前院边缘便可以顺这条轴线望过去。",
-      "observation": "可留 15 至 25 分钟看前院和屋脊。带孩子或同行者对香烟敏感时，宜站在空气流通的外缘，香烟较浓时可缩短停留。"
+      "observation": "可留 15 至 25 分钟看前院和屋脊。带孩子或同行者对香烟敏感时，宜站在空气流通的外缘，香烟较浓时可缩短停留。",
+      "category": "华人庙宇",
+      "visitDuration": "15–25 分钟",
+      "visitPlan": "可沿 Lebuh China 接近观音亭，从椰脚街对面先认清前院格局。入前院后先站在边缘，观察香炉和祭坛周围的人流，再决定要不要走近。",
+      "culture": "福建和广东移民共用过这座庙，观音信仰与护佑航海的妈祖信仰也反映海港居民的不同祈愿。与街道相接的前院，至今能看到这个共同的信仰场所怎样融入日常街坊生活。",
+      "cautions": "香炉旁有热气、香灰与烟。照看孩子，避开香炉周围的人流。如果感到呼吸不适，就转到空气流通的一侧。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2025/02/City-Walk-2024-Booklet.pdf#page=11",
     "operatorSource": "https://www.buletinmutiara.com/download/2017/BuletinMutiaraJuly12017-MIX.pdf#page=2"
@@ -1153,11 +1465,24 @@
         [
           "Why does the roof slope behind the portico?",
           "The current gabled roof dates to an 1864 change from the original flat roof. View the roof from the side for the clearest comparison."
+        ],
+        [
+          "How much time should I allow if I only want a photo?",
+          "Fifteen minutes is enough for the portico and tower from a public viewpoint. Allow more for the heritage centre or an interior tour."
+        ],
+        [
+          "What can I see nearby while waiting for the tour window?",
+          "Walk to the twin towers of the Church of the Assumption on Lebuh Farquhar, or follow the Street of Harmony south to the Goddess of Mercy Temple."
         ]
       ],
       "history": "The church was constructed in 1818. George Town World Heritage Incorporated records that the original flat roof proved unsuitable for the climate and was replaced by the present gabled roof in 1864. The site entered Malaysia’s first 50 National Heritage Treasures in 2007.",
       "architecture": "The frontal view shows a white columned portico below the steeple. Seen from the side, the pitched roof runs the length of the church. Compare both angles to see how the nineteenth-century roof modification sits behind the classical entrance.",
-      "observation": "If passing on a tight schedule, allow 15 minutes for the exterior. For a church tour, give yourself another 30 minutes and schedule around the distinct opening hours of the church and its heritage centre."
+      "observation": "If passing on a tight schedule, allow 15 minutes for the exterior. For a church tour, give yourself another 30 minutes and schedule around the distinct opening hours of the church and its heritage centre.",
+      "category": "Anglican church",
+      "visitDuration": "15–45 minutes",
+      "visitPlan": "For an interior visit come in the morning during the listed tour period, and consider Tuesday to Saturday if the heritage centre is also part of your plan. When the sites have different schedules, start with the shorter tour window.",
+      "culture": "The Anglican parish still worships here. Let the broad grounds and formal church front put the present place of worship in its colonial civic context, then use the heritage centre to learn what the architecture leaves unsaid.",
+      "cautions": "Stay on public or designated paths around the grounds. Take care crossing at the Lebuh Farquhar corner and avoid photographs in a service."
     },
     "ms": {
       "name": "Gereja St. George",
@@ -1197,11 +1522,24 @@
         [
           "Mengapa bumbung di belakang serambi itu bercerun?",
           "Bumbung tebar layar berasal daripada perubahan pada 1864 untuk menggantikan bumbung asal yang rata. Lihat dari sisi untuk perbandingan yang jelas."
+        ],
+        [
+          "Berapa lama diperlukan jika saya hanya mahu mengambil gambar?",
+          "Lima belas minit mencukupi untuk serambi dan menara dari ruang awam. Luangkan lebih masa untuk pusat warisan atau lawatan dalaman."
+        ],
+        [
+          "Apakah yang boleh dilihat sementara menunggu waktu lawatan?",
+          "Berjalan ke gereja Assumption yang bermenara kembar di Lebuh Farquhar, atau ikut Jalan Harmoni ke selatan menuju Tokong Dewi Kuan Yin."
         ]
       ],
       "history": "Gereja ini dibina pada 1818. George Town World Heritage Incorporated mencatat bumbung rata asal tidak sesuai dengan iklim, lalu diganti dengan bumbung tebar layar pada 1864. Tapak ini termasuk dalam 50 Warisan Kebangsaan pertama Malaysia pada 2007.",
       "architecture": "Dari hadapan, serambi bertiang putih berada di bawah menara. Dari sisi, bumbung curam kelihatan sepanjang gereja. Bandingkan kedua-dua sudut untuk melihat bagaimana perubahan abad ke-19 itu terletak di belakang pintu klasik.",
-      "observation": "Jika masa singkat, luangkan 15 minit di luar. Untuk lawatan gereja, tambahkan 30 minit dan pertimbangkan jadual berasingan gereja serta pusat warisan."
+      "observation": "Jika masa singkat, luangkan 15 minit di luar. Untuk lawatan gereja, tambahkan 30 minit dan pertimbangkan jadual berasingan gereja serta pusat warisan.",
+      "category": "Gereja Anglikan",
+      "visitDuration": "15–45 minit",
+      "visitPlan": "Untuk ke dalam gereja, datang pada pagi dalam waktu lawatan yang disenaraikan. Pilih Selasa hingga Sabtu jika mahu singgah di pusat warisan. Jika waktu kedua-duanya berbeza, dahulukan lawatan yang tempohnya lebih singkat.",
+      "culture": "Paroki Anglikan masih beribadat di sini. Kawasan lapang dan muka gereja yang rasmi memberi konteks kepada kedudukan gereja dalam sejarah bandar zaman kolonial. Pusat warisan menambah sejarah yang tidak dapat dibaca daripada seni bina sahaja.",
+      "cautions": "Kekal di laluan awam atau laluan yang ditetapkan dalam kawasan gereja. Berhati-hati ketika melintas di simpang Lebuh Farquhar dan elakkan foto semasa ibadat."
     },
     "zh": {
       "name": "圣乔治教堂",
@@ -1241,11 +1579,24 @@
         [
           "为什么门廊后面的屋顶是斜的？",
           "1864 年用双坡屋顶替换了原来的平顶。从侧面看，轮廓最清楚。"
+        ],
+        [
+          "只拍照需要留多久？",
+          "从公用位置看门廊和尖塔，15 分钟左右足够。若看古迹解说中心或参加室内导览，请多留时间。"
+        ],
+        [
+          "等导览期间附近能看什么？",
+          "可去同街的圣母升天堂看双塔，或沿和谐街向南到观音亭。"
         ]
       ],
       "history": "教堂建于 1818 年。乔治市世界文化遗产机构记载，原来的平顶不适应当地气候，1864 年改成现有的双坡屋顶。2007 年，这处古迹列入马来西亚首批 50 项国家遗产。",
       "architecture": "正面能看到尖塔下的白柱门廊，绕到侧面又能看见斜屋顶沿教堂一路伸展。两个角度一起看，便能看清 19 世纪改过的屋顶怎样接在古典入口后面。",
-      "observation": "时间紧可留 15 分钟看外观。计划参加教堂参访可另外留半小时，并留意教堂与古迹解说中心使用不同开放时间。"
+      "observation": "时间紧可留 15 分钟看外观。计划参加教堂参访可另外留半小时，并留意教堂与古迹解说中心使用不同开放时间。",
+      "category": "圣公会教堂",
+      "visitDuration": "15–45 分钟",
+      "visitPlan": "想看室内，可按公布的导览时段选上午抵达。若也想进解说中心，优先安排星期二至六。两处时段不同时，先参加开放时间较短的教堂导览。",
+      "culture": "圣公会堂区至今仍在这里礼拜。宽阔草坪和正式的正门布局，能帮助理解教堂在殖民时期老城公共空间中的位置。解说中心则可补足建筑外观读不出的故事。",
+      "cautions": "在教堂范围使用公共或指定通道。Lebuh Farquhar 路口过街时留意车流，礼拜期间不要拍照。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2025/02/City-Walk-2024-Booklet.pdf#page=9",
     "operatorSource": "https://anglicanwestmalaysia.org.my/?wpbdp_listing=st-georges-church-penang"
@@ -1292,11 +1643,24 @@
         [
           "Why does the church have two dates in its history?",
           "1786 is the founding of the parish; the present church on Lebuh Farquhar was consecrated in 1860 and extended in 1929."
+        ],
+        [
+          "Is there a place to meet others without disrupting Mass?",
+          "Agree on a point on the pavement outside, leaving the gate and front steps clear for the congregation."
+        ],
+        [
+          "Can I compare the two Farquhar Street churches in one outing?",
+          "Yes. The twin towers here and the portico and single steeple at St. George’s Church are visible from the street. Check their different schedules if planning to enter both."
         ]
       ],
       "history": "The first parish community formed in 1786 with Catholic arrivals from Kedah. The replacement church on Lebuh Farquhar was consecrated in 1860. It was reshaped and extended with new side wings in 1929, helping explain the width of the present building.",
       "architecture": "The central arched entry is balanced by twin white towers. From slightly to one side, follow the wall back toward the newer wings; the wider footprint becomes easier to appreciate than from a close, straight-on photo.",
-      "observation": "Allow a short exterior stop of 10–15 minutes, or longer during public opening if you want to see the interior. Compare the twin towers here with the single tall steeple at nearby St. George’s Church."
+      "observation": "Allow a short exterior stop of 10–15 minutes, or longer during public opening if you want to see the interior. Compare the twin towers here with the single tall steeple at nearby St. George’s Church.",
+      "category": "Catholic church",
+      "visitDuration": "15–30 minutes",
+      "visitPlan": "Use the diocesan timetable to select a visiting period away from Mass, especially at Sunday midmorning. For a photography-led visit, begin with the wider street-level view and then decide whether to approach the entrance.",
+      "culture": "The parish’s early ties to a Catholic community arriving from Kedah help explain why the origins of the community and the age of this building are different. Put the parish’s ongoing worship and the later wings in the context of a church that adapted with its congregants.",
+      "cautions": "Dress for a church visit and keep the central doorway clear. If the congregation is arriving or leaving, wait for the flow to pass before taking exterior photographs."
     },
     "ms": {
       "name": "Gereja Assumption",
@@ -1336,11 +1700,24 @@
         [
           "Mengapa ada dua tarikh dalam sejarah gereja?",
           "1786 ialah tahun penubuhan paroki. Gereja sekarang di Lebuh Farquhar diberkati pada 1860 dan diperluas pada 1929."
+        ],
+        [
+          "Di manakah patut bertemu tanpa mengganggu Misa?",
+          "Tetapkan tempat di kaki lima di luar, sambil memastikan pintu pagar dan anak tangga hadapan lapang untuk jemaah."
+        ],
+        [
+          "Bolehkah kedua-dua gereja Lebuh Farquhar dibandingkan dalam satu kunjungan?",
+          "Boleh. Menara kembar di sini serta serambi dan menara tunggal di Gereja St. George boleh dilihat dari jalan. Semak jadual berasingan jika mahu masuk ke kedua-duanya."
         ]
       ],
       "history": "Komuniti paroki pertama bermula pada 1786 bersama penganut Katolik dari Kedah. Gereja pengganti di Lebuh Farquhar diberkati pada 1860. Pengubahsuaian dan penambahan sayap kiri dan kanan siap pada 1929, menjelaskan lebarnya bangunan hari ini.",
       "architecture": "Pintu gerbang tengah diimbangi oleh dua menara putih. Dari sedikit ke sisi, ikuti dinding ke arah sayap tambahan; keluasan tapak lebih mudah difahami daripada sudut foto dekat di hadapan.",
-      "observation": "Peruntukkan 10–15 minit untuk melihat bahagian luar atau lebih lama semasa waktu lawatan jika mahu melihat bahagian dalam. Bandingkan dua menara di sini dengan menara tunggal yang tinggi di Gereja St. George."
+      "observation": "Peruntukkan 10–15 minit untuk melihat bahagian luar atau lebih lama semasa waktu lawatan jika mahu melihat bahagian dalam. Bandingkan dua menara di sini dengan menara tunggal yang tinggi di Gereja St. George.",
+      "category": "Gereja Katolik",
+      "visitDuration": "15–30 minit",
+      "visitPlan": "Gunakan jadual keuskupan untuk memilih waktu di luar Misa, terutama pada pertengahan pagi Ahad. Untuk kunjungan berfokus foto, mula dengan pandangan lebih luas dari jalan sebelum mendekati pintu.",
+      "culture": "Hubungan awal paroki dengan komuniti Katolik yang tiba dari Kedah menerangkan mengapa sejarah komuniti bermula sebelum bangunan ini. Amalan ibadat yang berterusan dan sayap yang dibina kemudian menunjukkan cara gereja menyesuaikan diri dengan jemaahnya.",
+      "cautions": "Berpakaian sesuai untuk gereja dan pastikan pintu utama lapang. Jika jemaah sedang masuk atau keluar, tunggu sehingga keadaan reda sebelum mengambil gambar luar."
     },
     "zh": {
       "name": "圣母升天堂",
@@ -1380,11 +1757,24 @@
         [
           "为何教堂历史会提到两个不同的日期？",
           "1786 年是堂区设立的年份，Lebuh Farquhar 现址教堂于 1860 年祝圣，并于 1929 年扩建。"
+        ],
+        [
+          "想与同伴会合，哪里不干扰弥撒？",
+          "可约在围墙外的人行位置，把铁门和前阶留给来参加礼拜的信众。"
+        ],
+        [
+          "同一趟能比较 Lebuh Farquhar 两座教堂吗？",
+          "可以。这里的双塔和圣乔治教堂的门廊与单尖塔都能从街上看到。若想同时进两座，就各查一次开放时段。"
         ]
       ],
       "history": "1786 年，来自吉打的天主教社群在此建立堂区。Lebuh Farquhar 的现址教堂于 1860 年祝圣。1929 年完成大规模改建并加盖两翼，这也解释了如今较宽的平面。",
       "architecture": "中央拱门由双塔对称夹住。往一侧斜走几步，从墙身看到后来增建的两翼，比贴近正面拍照更能读出教堂宽阔的平面。",
-      "observation": "看外观可留 10 至 15 分钟，想看内部可在开放时段多留一些时间。把这里的双塔与邻近圣乔治教堂的单座高尖塔比较，也是两站连走的理由。"
+      "observation": "看外观可留 10 至 15 分钟，想看内部可在开放时段多留一些时间。把这里的双塔与邻近圣乔治教堂的单座高尖塔比较，也是两站连走的理由。",
+      "category": "天主教堂",
+      "visitDuration": "15–30 分钟",
+      "visitPlan": "依教区时刻表找弥撒以外的时段，星期日上午更要留意。以拍照为主的话，先在街上看完整轮廓，再决定是否走近入口。",
+      "culture": "堂区与早年从吉打来到槟城的天主教社群有关，因此信众群体的历史比现址建筑更早。至今持续的礼拜和后来增建的两翼，都可放在教堂随信众需求调整的脉络里理解。",
+      "cautions": "按教堂访问的礼节穿着，保持中央入口畅通。如果碰到信众集中进出，等人流过去再拍门面。"
     },
     "heritageSource": "https://gtwhi.com.my/ms/wp-content/uploads/2019/05/A-Guide-to-George-Town_s-Historic-Commercial-and-Civic-Precincts.pdf#page=50",
     "operatorSource": "https://pgdiocese.org/parish/city-parish/"
@@ -1431,11 +1821,24 @@
         [
           "Why do several houses stand so close to the mosque?",
           "They are part of the historic settlement, and some still house residents. Keep to the public street and the area the mosque explicitly opens to visitors."
+        ],
+        [
+          "What is the best way to decide whether to enter?",
+          "Read the gate sign and speak to the attendant. If prayer is in progress or nobody can receive visitors, enjoy the tower from Lebuh Acheh."
+        ],
+        [
+          "Can I include nearby timber homes in my visit?",
+          "View the street setting where it is public. Leave gates and paths to the homes free and avoid photographing people or private interiors."
         ]
       ],
       "history": "Local heritage records date the mosque to 1808 in an early Malay settlement. It stood at a point where pilgrims gathered before sailing to Mecca, and the founder’s family burial ground next door records the family’s long association with the site.",
       "architecture": "The slender minaret combines a distinctive profile with small arched openings and projecting levels. The compound also incorporates Acehnese roof tiles and Neoclassical columns. Notice how the tower, main hall and surrounding houses vary widely in scale.",
-      "observation": "From the street, 15 minutes is enough to see the tower and read the gate signs. If there is an opportunity to visit inside, give extra time to listen to the attendant and keep the focus on the mosque rather than the adjoining homes."
+      "observation": "From the street, 15 minutes is enough to see the tower and read the gate signs. If there is an opportunity to visit inside, give extra time to listen to the attendant and keep the focus on the mosque rather than the adjoining homes.",
+      "category": "Historic mosque",
+      "visitDuration": "15–25 minutes",
+      "visitPlan": "Treat the street view as the core stop and check the gate on arrival for any public visiting opportunity outside prayer times. For an exterior-only route, look at the minaret first and then walk back toward Cannon Square.",
+      "culture": "The mosque illustrates the role the neighbourhood held as pilgrims gathered for a voyage to Mecca. That history ties a small-scale street and religious complex to routes well beyond Penang; the buildings now sit within a living community.",
+      "cautions": "Keep voices low at the entrance and never step into an unmarked yard to get a better view. Nearby properties are homes, including within the compound."
     },
     "ms": {
       "name": "Masjid Melayu Lebuh Acheh",
@@ -1475,11 +1878,24 @@
         [
           "Mengapa ada rumah begitu dekat dengan masjid?",
           "Rumah itu sebahagian daripada penempatan bersejarah dan sebahagiannya masih didiami. Kekal di jalan awam dan kawasan yang dibuka oleh masjid kepada pelawat."
+        ],
+        [
+          "Bagaimana cara menentukan sama ada boleh masuk?",
+          "Baca papan tanda dan tanya petugas. Jika solat sedang berlangsung atau tiada petugas menerima pelawat, lihat menara dari Lebuh Acheh."
+        ],
+        [
+          "Bolehkah rumah kayu di sekeliling dimasukkan dalam lawatan?",
+          "Lihat suasana dari jalan awam. Jangan halang pagar dan laluan rumah, serta elakkan merakam orang atau ruang persendirian."
         ]
       ],
       "history": "Rekod warisan tempatan meletakkan pembinaan masjid pada 1808 di sebuah penempatan Melayu awal. Di sinilah jemaah berkumpul sebelum belayar ke Makkah. Tanah perkuburan keluarga pengasas di sebelah masjid menunjukkan hubungan lama keluarga dengan tempat ini.",
       "architecture": "Menara langsing mempunyai gerbang kecil dan tingkat yang menjorok. Genting Acheh dan tiang Neoklasik turut digunakan di kompleks ini. Perhatikan perbezaan skala antara menara, dewan utama dan rumah sekeliling.",
-      "observation": "Dari jalan, 15 minit memadai untuk melihat menara dan membaca papan tanda. Jika dibenarkan masuk, luangkan masa mendengar penerangan petugas dan beri tumpuan kepada masjid sambil menghormati rumah di sebelahnya."
+      "observation": "Dari jalan, 15 minit memadai untuk melihat menara dan membaca papan tanda. Jika dibenarkan masuk, luangkan masa mendengar penerangan petugas dan beri tumpuan kepada masjid sambil menghormati rumah di sebelahnya.",
+      "category": "Masjid bersejarah",
+      "visitDuration": "15–25 minit",
+      "visitPlan": "Rancang untuk melihat masjid dari jalan, kemudian semak papan tanda di pintu jika lawatan awam dibenarkan di luar waktu solat. Jika hanya melihat bahagian luar, mulakan dengan menara sebelum berjalan kembali ke Cannon Square.",
+      "culture": "Masjid menunjukkan peranan kejiranan ketika jemaah berkumpul bagi pelayaran ke Makkah. Sejarah itu mengaitkan jalan kecil dan kompleks ibadat dengan laluan jauh dari Pulau Pinang, sementara kawasan ini masih menjadi tempat tinggal penduduk.",
+      "cautions": "Rendahkan suara di pintu. Jangan masuk ke laman yang tidak ditandakan untuk mencari sudut lebih baik. Bangunan berdekatan, termasuk di dalam kawasan masjid, masih menjadi rumah kediaman."
     },
     "zh": {
       "name": "亚齐街马来清真寺",
@@ -1519,11 +1935,24 @@
         [
           "为什么清真寺旁边紧挨着几间房屋？",
           "这些是历史聚落的一部分，有些仍住着居民。只走公共街道及清真寺明确对游客开放的空间。"
+        ],
+        [
+          "怎么判断是否可以入内？",
+          "读入口标示，再问接待人员。若正值礼拜或暂时无人接待，可留在 Lebuh Acheh 看宣礼塔。"
+        ],
+        [
+          "游览可以把附近的木屋也算进去吗？",
+          "只从公共道路看街景，保持木屋大门和通道畅通，避免拍居民或室内。"
         ]
       ],
       "history": "地方古迹资料记载，清真寺建于 1808 年，属于老城早期的马来聚落。早年朝觐者在此集合，再乘船前往麦加。旁边的家族墓地也保留了创建者家族与这处地方的联系。",
       "architecture": "细长的宣礼塔有小拱窗和向外伸出的层檐，院落内还有亚齐式屋瓦与新古典式柱子。可以比较塔、礼拜厅和附近住宅三种截然不同的尺度。",
-      "observation": "若只在街上看，15 分钟足以看宣礼塔与大门公告。如获准入内，可多留时间听接待者介绍，并尊重相邻住户的空间。"
+      "observation": "若只在街上看，15 分钟足以看宣礼塔与大门公告。如获准入内，可多留时间听接待者介绍，并尊重相邻住户的空间。",
+      "category": "历史清真寺",
+      "visitDuration": "15–25 分钟",
+      "visitPlan": "以临街看宣礼塔为主要安排，到入口再看礼拜以外时段有没有接待游客。若只看外观，可先看塔，再走回 Cannon Square。",
+      "culture": "这处街坊曾迎接准备出海前往麦加的朝觐者。登船前的集聚，把这条小街和清真寺与跨海航路连起来。今天清真寺周围仍是居民生活的地方。",
+      "cautions": "经过入口降低音量。不要为找机位走入没有开放指示的院子，院内外的部分房屋仍作住宅使用。"
     },
     "heritageSource": "https://gtwhi.com.my/wp-content/uploads/2025/02/City-Walk-2024-Booklet.pdf#page=14",
     "operatorSource": "https://www.malaymail.com/amp/news/malaysia/2025/06/30/george-towns-mini-mecca-acheen-street-mosque-opens-its-doors-for-cultural-harmony-and-heritage/181812"

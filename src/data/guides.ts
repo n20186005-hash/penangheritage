@@ -4,6 +4,7 @@ import museums from './guide-museums.json';
 import streets from './guide-streets.json';
 import photos from './guide-photos.json';
 import extraPhotos from './guide-photo-extras.json';
+import ratingSnapshots from './guide-ratings.json';
 
 interface LocalGuide {
   name: string;
@@ -11,6 +12,11 @@ interface LocalGuide {
   tagline: string;
   intro: string;
   highlights: string;
+  category: string;
+  visitDuration: string;
+  visitPlan: string;
+  culture: string;
+  cautions: string;
   history: string;
   architecture: string;
   observation: string;
@@ -32,11 +38,18 @@ interface GuidePhoto {
   caption?: Record<Lang, string>;
 }
 
+interface GuideRating {
+  value: number;
+  count: number;
+  date: string;
+  url: string;
+}
+
 export type Guide = Record<Lang, LocalGuide> & {
   slug: string;
   mapName: string;
   source: string;
-  rating?: { value: number; count: number; date: string; url: string };
+  rating?: GuideRating;
   operatorSource?: string;
   heritageSource?: string;
   image?: GuidePhoto;
@@ -45,8 +58,9 @@ export type Guide = Record<Lang, LocalGuide> & {
 
 const imageBySlug: Record<string, GuidePhoto> = photos;
 const extrasBySlug: Record<string, GuidePhoto[]> = extraPhotos;
+const ratingBySlug: Record<string, GuideRating> = ratingSnapshots;
 export const guideGroups: Guide[][] = [culture, museums, streets].map((group: Guide[]) =>
-  group.map((guide) => ({ ...guide, image: imageBySlug[guide.slug], extraPhotos: extrasBySlug[guide.slug] }))
+  group.map((guide) => ({ ...guide, rating: ratingBySlug[guide.slug] ?? guide.rating, image: imageBySlug[guide.slug], extraPhotos: extrasBySlug[guide.slug] }))
 );
 export const guides = guideGroups.flat();
 
