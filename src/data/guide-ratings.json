@@ -1,81 +1,107 @@
 {
   "church-of-the-assumption": {
     "value": 4.6,
-    "count": 547,
+    "count": 549,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/235375"
+    "url": "https://www.google.com/maps?cid=16241083170461942202",
+    "placeId": "ChIJu40ep5rDSjARuoH1NhjrY-E",
+    "directGoogleMaps": true
   },
   "fort-cornwallis": {
-    "value": 3.5,
-    "count": 4595,
+    "value": 3.7,
+    "count": 5093,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/42216"
+    "url": "https://www.google.com/maps?cid=15331881961419334878",
+    "placeId": "ChIJSYg_noXDSjAR3mSegGnJxdQ",
+    "directGoogleMaps": true
   },
   "ghost-museum": {
     "value": 4.5,
-    "count": 4597,
+    "count": 4717,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/235396"
+    "url": "https://www.google.com/maps?cid=17598774817229156689",
+    "placeId": "ChIJMVwPuZPDSjARUbEIN3RoO_Q",
+    "directGoogleMaps": true
   },
   "penang-state-museum": {
     "value": 4,
-    "count": 513,
+    "count": 559,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/235362"
+    "url": "https://www.google.com/maps?cid=16711247046413217042",
+    "placeId": "ChIJU4UrVYXDSjAREm1BE6ZG6uc",
+    "directGoogleMaps": true
   },
   "kapitan-keling-mosque": {
     "value": 4.6,
-    "count": 3444,
+    "count": 3475,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/74942"
+    "url": "https://www.google.com/maps?cid=4991979889864863075",
+    "placeId": "ChIJq5qauJHDSjARY-1J3UITR0U",
+    "directGoogleMaps": true
   },
   "yap-kongsi": {
     "value": 4.3,
-    "count": 167,
+    "count": 172,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/74940"
+    "url": "https://www.google.com/maps?cid=2889812702395482596",
+    "placeId": "ChIJFbbji5HDSjAR5MGxiVetGig",
+    "directGoogleMaps": true
   },
   "clan-jetties": {
     "value": 4.2,
-    "count": 4265,
+    "count": 4274,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/41784"
+    "url": "https://www.google.com/maps?cid=13718928568288432265",
+    "placeId": "ChIJESJTC43DSjARiVDKy9hsY74",
+    "directGoogleMaps": true
   },
   "blue-mansion": {
     "value": 4.4,
-    "count": 5658,
+    "count": 5664,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/30594"
+    "url": "https://www.google.com/maps?cid=959092630069991632",
+    "placeId": "ChIJJZ1Pb5rDSjAR0FgEYqphTw0",
+    "directGoogleMaps": true
   },
   "sun-yat-sen-museum": {
     "value": 4.6,
-    "count": 1361,
+    "count": 1369,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/74945"
+    "url": "https://www.google.com/maps?cid=2381485401952454123",
+    "placeId": "ChIJb4Pwg5HDSjAR64Un_Vq8DCE",
+    "directGoogleMaps": true
   },
   "batik-painting-museum": {
     "value": 4.6,
-    "count": 169,
+    "count": 172,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/235363"
+    "url": "https://www.google.com/maps?cid=2090009762497560821",
+    "placeId": "ChIJ3XFFHJLDSjAR9QDEPs40AR0",
+    "directGoogleMaps": true
   },
   "penang-3d-trick-art-museum": {
     "value": 4.3,
-    "count": 4440,
+    "count": 4454,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/75728"
+    "url": "https://www.google.com/maps?cid=15012139190211472040",
+    "placeId": "ChIJ-0kMfI_DSjARqGpGRw7VVdA",
+    "directGoogleMaps": true
   },
   "teochew-puppet-opera-house": {
     "value": 4.9,
-    "count": 696,
+    "count": 743,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/74941"
+    "url": "https://www.google.com/maps?cid=10880148838327162393",
+    "placeId": "ChIJlyadhJHDSjARGZbeE7kN_pY",
+    "directGoogleMaps": true
   },
   "campbell-street-market": {
     "value": 4.1,
     "count": 351,
     "date": "2026-12-08",
-    "url": "https://wanderlog.com/place/details/75187"
+    "url": "https://www.google.com/maps?cid=13733095274141741405",
+    "placeId": "ChIJjZPDCZHDSjARXXHQCWTBlb4",
+    "directGoogleMaps": true
   },
   "khoo-kongsi": {
     "value": 4.4,
