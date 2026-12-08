@@ -2,7 +2,7 @@
   {
     "slug": "fort-cornwallis",
     "mapName": "Fort Cornwallis George Town Penang",
-    "source": "https://thinkcity.com.my/about/media-centre/press-releases/about/media-centre/press-releases/pembukaan-semula-fort-cornwallis-sinar-baharu-buat-pusat-sivik-bersejarah-george-town",
+    "source": "https://thinkcity.com.my/about/media-centre/press-releases/pembukaan-semula-fort-cornwallis-sinar-baharu-buat-pusat-sivik-bersejarah-george-town",
     "en": {
       "name": "Fort Cornwallis",
       "area": "Jalan Tun Syed Sheh Barakbah, George Town",
@@ -11,14 +11,14 @@
       "highlights": "Follow the line of the masonry around a corner of the moat, then visit the interpretation galleries and vaulted storerooms. The courtyard gives you room to pause and see how the enclosed spaces relate to the outer walls.",
       "hours": "Check the fort’s current entry notice before arranging a midday visit. The public waterfront and fort have separate access.",
       "fee": "Check current gallery and fort admission at the entrance. You can see the moat from the public side of the waterfront.",
-      "transport": "From Lebuh Light, continue toward the Esplanade and use the entrance on Jalan Tun Syed Sheh Barakbah. Keep to the pavement at the Queen Victoria Memorial Clock Tower roundabout.",
+      "transport": "From Lebuh Light, continue toward the Esplanade and use the entrance on Jalan Tun Syed Sheh Barakbah. Keep to the pavement at the Queen Victoria Memorial Clock Tower roundabout. From the Swettenham Pier area, use the waterfront streets and approach the fort without crossing the middle of the clock-tower roundabout.",
       "route": [
         "Trace the southern or western moat from the outside path.",
-        "Enter the fort and visit the galleries and vaulted storerooms.",
+        "Enter the fort and visit the galleries and vaulted storerooms. Start with the room that explains the fort’s plan, then use the courtyard to locate the features you just saw.",
         "Continue along the Esplanade waterfront toward City Hall."
       ],
-      "tips": "Carry water and plan a shaded pause between the exposed courtyard and seafront walk. Keep children back from the moat.",
-      "photo": "From the public side of the moat, frame the brickwork diagonally with the water in the foreground.",
+      "tips": "Carry water and plan a shaded pause between the exposed courtyard and seafront walk. Keep children back from the moat. Combine the shaded galleries with the exposed waterfront in stages. At the clock-tower roundabout, cross at a designated point and use the path rather than the traffic island.",
+      "photo": "From the public side of the moat, frame the brickwork diagonally with the water in the foreground. For a second view, wait for a gap on the path and use the angled wall to lead the eye into the frame.",
       "stay": "Choose Lebuh Light or Lebuh Pantai for an early walk to the fort and a separate afternoon museum stop.",
       "faq": [
         [
@@ -40,8 +40,16 @@
         [
           "Which landmark helps me find the approach?",
           "Look for the Queen Victoria Memorial Clock Tower near the fort’s southeastern corner."
+        ],
+        [
+          "Is an afternoon waterfront walk a good fit?",
+          "Yes. See the galleries before the fort’s published closing time, then continue along the public waterfront as the sun gets lower."
         ]
-      ]
+      ],
+      "history": "The fort stands where the British East India Company established its settlement in 1786. During the early 1920s, the moat was filled in amid an outbreak of malaria. Archaeological and archival research informed the recent restoration, which put water back along the south and west sides.",
+      "architecture": "Look at a projecting corner from the public path before going inside. The angled walls give a clearer sense of the star-shaped plan than a view straight across the moat. Inside, the vaulted storerooms show how brick construction creates a protected space behind the walls.",
+      "observation": "Follow the waterline at one of the restored corners, then step back to see the newly connected public spaces at Padang Kota Lama. In the galleries, compare the building history with the wall and courtyard you can see outside.",
+      "operator": "Conservation and redevelopment led by George Town Conservation and Development Corporation (GTCDC), in collaboration with Penang Island City Council (MBPP)."
     },
     "ms": {
       "name": "Kota Cornwallis",
@@ -51,14 +59,14 @@
       "highlights": "Ikuti tembok batu dan bata hingga ke salah satu sudut parit, kemudian masuk ke galeri penerangan dan bilik simpanan berbumbung lengkung. Berhenti di laman tengah untuk melihat hubungan ruang dalaman dengan tembok luar.",
       "hours": "Semak notis kemasukan sebelum merancang kunjungan tengah hari. Pesisir awam dan kota mempunyai akses berasingan.",
       "fee": "Semak kadar kemasukan kota dan galeri di pintu masuk. Parit dapat dilihat dari laluan awam di pesisir.",
-      "transport": "Dari Lebuh Light, teruskan ke Padang Kota Lama dan cari pintu masuk di Jalan Tun Syed Sheh Barakbah. Gunakan laluan pejalan kaki di bulatan Menara Jam Peringatan Ratu Victoria.",
+      "transport": "Dari Lebuh Light, teruskan ke Padang Kota Lama dan cari pintu masuk di Jalan Tun Syed Sheh Barakbah. Gunakan laluan pejalan kaki di bulatan Menara Jam Peringatan Ratu Victoria. Dari kawasan Jeti Swettenham, ikut jalan pesisir dan dekati kota tanpa memotong tengah bulatan menara jam.",
       "route": [
         "Ikuti parit selatan atau barat melalui laluan luar.",
-        "Masuk ke kota dan singgah di galeri serta bilik simpanan berbumbung lengkung.",
+        "Masuk ke kota dan singgah di galeri serta bilik simpanan berbumbung lengkung. Mulakan di ruang yang menerangkan pelan kota, kemudian cari ciri yang ditunjukkan tadi dari laman tengah.",
         "Susuri pesisir Padang Kota Lama ke arah Dewan Bandaraya."
       ],
-      "tips": "Bawa air dan rancang rehat di bawah teduhan antara laman terbuka dengan pesisir. Pastikan anak kecil jauh daripada tepi parit.",
-      "photo": "Dari laluan awam, letakkan air di hadapan dan susun tembok bata secara menyerong dalam bingkai.",
+      "tips": "Bawa air dan rancang rehat di bawah teduhan antara laman terbuka dengan pesisir. Pastikan anak kecil jauh daripada tepi parit. Selang-selikan galeri teduh dengan bahagian pesisir terbuka. Di bulatan menara jam, menyeberang di tempat yang ditetapkan dan gunakan laluan pejalan kaki.",
+      "photo": "Dari laluan awam, letakkan air di hadapan dan susun tembok bata secara menyerong dalam bingkai. Untuk sudut kedua, tunggu laluan lengang dan gunakan tembok bersudut untuk membawa pandangan ke dalam gambar.",
       "stay": "Menginap di sekitar Lebuh Light atau Lebuh Pantai untuk berjalan awal ke kota dan mengunjungi muzium pada sebelah petang.",
       "faq": [
         [
@@ -80,8 +88,16 @@
         [
           "Apakah mercu tanda yang membantu mencari jalan masuk?",
           "Cari Menara Jam Peringatan Ratu Victoria dekat sudut tenggara kota."
+        ],
+        [
+          "Sesuai berjalan di pesisir pada sebelah petang?",
+          "Ya. Lihat galeri sebelum waktu tutup kota, kemudian sambung ke pesisir awam apabila matahari semakin rendah."
         ]
-      ]
+      ],
+      "history": "Kota ini berada di tapak penempatan yang dibuka Syarikat Hindia Timur Inggeris pada 1786. Parit ditambak ketika wabak malaria pada awal 1920-an. Kajian arkeologi dan arkib memandu pemulihan terkini yang mengembalikan air ke bahagian selatan dan barat.",
+      "architecture": "Sebelum masuk, lihat satu bucu yang menonjol dari laluan awam. Tembok bersudut menerangkan bentuk bintang dengan lebih jelas berbanding pandangan terus merentasi parit. Di dalam, binaan bata bilik simpanan berbumbung lengkung mewujudkan ruang terlindung di belakang tembok.",
+      "observation": "Ikuti garis air di salah satu bucu yang dipulihkan, kemudian undur untuk melihat ruang awam yang disambung semula ke Padang Kota Lama. Di galeri, bandingkan sejarah bangunan dengan tembok dan laman yang dapat dilihat di luar.",
+      "operator": "Pemuliharaan dan pembangunan semula diterajui George Town Conservation and Development Corporation (GTCDC) dengan kerjasama Majlis Bandaraya Pulau Pinang (MBPP)."
     },
     "zh": {
       "name": "康华利斯堡",
@@ -91,14 +107,14 @@
       "highlights": "沿砖石墙走到护城河一角，再进堡参观解说展厅与拱顶库房。站在庭院中央，能看清内部空间和外围城墙的布局。",
       "hours": "安排中午到访前先看古堡的入场公告。公共海滨步道与古堡入口分开。",
       "fee": "古堡和展厅的票价以入口公告为准。沿海滨公共步道即可看护城河。",
-      "transport": "从莱特街朝旧关仔角走，在敦赛赛巴拉巴路找古堡入口。经过维多利亚女王纪念钟楼环岛时走人行道。",
+      "transport": "从莱特街朝旧关仔角走，在敦赛赛巴拉巴路找古堡入口。经过维多利亚女王纪念钟楼环岛时走人行道。从瑞典咸码头一带出发，可沿海滨道路靠近古堡，避免横切钟楼环岛。",
       "route": [
         "沿南侧或西侧护城河的外部步道走一段。",
-        "入堡参观解说展厅和拱顶库房。",
+        "入堡参观解说展厅和拱顶库房。先找介绍古堡平面的展板，再从庭院辨认刚看过的构造。",
         "沿旧关仔角海滨步道继续走向市政厅。"
       ],
-      "tips": "庭院和海滨开阔，带水并留出遮阴休息时间。带小朋友同行时远离护城河边缘。",
-      "photo": "从护城河外的公共步道斜拍砖石墙，把水面留在前景。",
+      "tips": "庭院和海滨开阔，带水并留出遮阴休息时间。带小朋友同行时远离护城河边缘。把有遮阴的展厅和开扬的海滨分段走。到钟楼环岛时走指定过街点和人行道，避开车流。",
+      "photo": "从护城河外的公共步道斜拍砖石墙，把水面留在前景。想换个角度，可以等步道稍空时用折角城墙作引导线。",
       "stay": "住在莱特街或土库街一带，早上步行到古堡，下午再安排一处博物馆。",
       "faq": [
         [
@@ -120,9 +136,18 @@
         [
           "找入口时可以认哪座地标？",
           "古堡东南角旁就是维多利亚女王纪念钟楼。"
+        ],
+        [
+          "下午再走海滨合适吗？",
+          "可以。先在古堡闭馆前看展厅，等太阳低一些再沿公共海滨步道散步。"
         ]
-      ]
-    }
+      ],
+      "history": "这座古堡所在之处是英国东印度公司于 1786 年建立据点的地点。20 世纪 20 年代初，护城河在疟疾暴发期间被填平。近年的修复以考古和档案研究为基础，重新引水进入南侧和西侧护城河。",
+      "architecture": "进门前从公共步道观察一处向外突出的城墙转角。与隔着护城河正对墙面看相比，带角度的墙体更容易让人读出星形平面。进堡后看砖砌拱顶库房，便能明白墙后如何形成受保护的储藏空间。",
+      "observation": "沿恢复后的护城河水线找一个转角，再退后看城墙、旧关仔角广场和公共步道怎样连成一片。进展厅后，把展板上的变迁与刚才看到的墙体和庭院对照起来。",
+      "operator": "古堡保护和更新由乔治市保护与发展机构（GTCDC）牵头，与槟岛市政厅（MBPP）合作。"
+    },
+    "operatorSource": "https://thinkcity.com.my/about/media-centre/press-releases/pembukaan-semula-fort-cornwallis-sinar-baharu-buat-pusat-sivik-bersejarah-george-town"
   },
   {
     "slug": "blue-mansion",
@@ -136,15 +161,15 @@
       "highlights": "Pause in the courtyard to follow the rooflines and watch how light reaches the rooms. The guide connects the house’s Chinese courtyard layout to the merchant’s life and to details such as decorative tiles.",
       "hours": "Penang’s tourism directory lists guided tours at 11:00 and 15:30 and audio tours between 11:00 and 18:00 daily. Use the mansion’s booking calendar for your date.",
       "fee": "Book a paid guided or audio tour through the mansion. Each product displays its current price and available dates.",
-      "transport": "Walk along Lebuh Leith from either Lebuh Farquhar or Lebuh Chulia. Use number 14 as your drop-off point and arrive before your slot.",
-      "operator": "Cheong Fatt Tze – The Blue Mansion visitor and hotel team",
+      "transport": "Walk along Lebuh Leith from either Lebuh Farquhar or Lebuh Chulia. Use number 14 as your drop-off point and arrive before your slot. If coming from Love Lane, take the old-town streets toward Lebuh Leith and follow the street numbers to the blue frontage.",
+      "operator": "Straits Indigo Sdn. Bhd., operator of Cheong Fatt Tze Hotels & Residences",
       "route": [
         "Find the gate at 14 Lebuh Leith and check in for your booked tour.",
-        "Pause in the public courtyard to compare the roof and upper level with the ground floor.",
+        "Pause in the public courtyard to compare the roof and upper level with the ground floor. Take a moment to read how the ground-floor rooms open onto the courtyard before following the guide upstairs where included.",
         "Visit the exhibition spaces included in your tour before leaving for Lebuh Muntri."
       ],
-      "tips": "Follow the tour route and leave residential and hotel areas undisturbed. Ask about stairs before selecting a tour.",
-      "photo": "Use the forecourt for the indigo facade and a shaded arcade for a courtyard view, following the tour’s photo rules.",
+      "tips": "Follow the tour route and leave residential and hotel areas undisturbed. Ask about stairs before selecting a tour. If you prefer an audio tour, charge your phone and bring earphones. Allow time to reach the reception before the booked start.",
+      "photo": "Use the forecourt for the indigo facade and a shaded arcade for a courtyard view, following the tour’s photo rules. In the courtyard, let the roof eaves make a frame rather than relying on a wide-angle distortion of the facade.",
       "stay": "The mansion also operates as a hotel. Lebuh Leith and Lebuh Muntri put you near the evening food streets.",
       "faq": [
         [
@@ -166,8 +191,15 @@
         [
           "How long should I leave?",
           "Allow around 45 minutes for the guided tour and a little extra time for check-in."
+        ],
+        [
+          "Can I do the audio tour on my own phone?",
+          "Choose the audio-tour option in the booking link and bring a charged phone and earphones."
         ]
-      ]
+      ],
+      "history": "The mansion belonged to Cheong Fatt Tze, a merchant whose business linked several port cities in the region. Restoration in the 1990s revived the historic courtyard house and adapted it for new uses, including hotel stays and public tours.",
+      "architecture": "The World Heritage nomination records 38 rooms and five granite-paved courtyards. The same building also incorporates Art Nouveau stained glass and Scottish cast-iron staircases, making the house a compact example of the imported materials available to a prosperous port household.",
+      "observation": "In the main courtyard, look up to see the roof edges framing the sky, then lower your gaze to follow the galleries surrounding the airwell. That change of viewpoint helps explain how light reaches different levels of the house."
     },
     "ms": {
       "name": "Cheong Fatt Tze – Rumah Agam Biru",
@@ -177,15 +209,15 @@
       "highlights": "Berhenti di laman tengah untuk meneliti garis bumbung dan melihat bagaimana cahaya masuk ke ruang dalaman. Pemandu menerangkan susun atur rumah tradisional Cina ini, kisah saudagarnya dan hiasan seperti jubin.",
       "hours": "Direktori pelancongan Pulau Pinang menyenaraikan lawatan berpandu pada 11.00 pagi dan 3.30 petang, serta lawatan audio antara 11.00 pagi dengan 6.00 petang setiap hari. Pilih tarikh dalam kalendar tempahan rumah agam.",
       "fee": "Tempah lawatan berpandu atau audio berbayar dengan pihak rumah agam. Setiap pilihan memaparkan kadar dan tarikh tersedia.",
-      "transport": "Berjalan melalui Lebuh Leith dari Lebuh Farquhar atau Lebuh Chulia. Gunakan nombor 14 sebagai tempat turun dan tiba sebelum waktu tempahan.",
-      "operator": "Pasukan pelawat dan hotel Cheong Fatt Tze – Rumah Agam Biru",
+      "transport": "Berjalan melalui Lebuh Leith dari Lebuh Farquhar atau Lebuh Chulia. Gunakan nombor 14 sebagai tempat turun dan tiba sebelum waktu tempahan. Dari Lorong Love, ikut jalan bandar lama ke Lebuh Leith dan cari fasad biru mengikut nombor premis.",
+      "operator": "Straits Indigo Sdn. Bhd., pengendali Cheong Fatt Tze Hotels & Residences",
       "route": [
         "Cari pagar di 14 Lebuh Leith dan daftar masuk untuk lawatan.",
-        "Berhenti di laman tengah awam untuk membandingkan bumbung dan tingkat atas dengan aras bawah.",
+        "Berhenti di laman tengah awam untuk membandingkan bumbung dan tingkat atas dengan aras bawah. Sebelum mengikut pemandu ke tingkat atas jika termasuk dalam lawatan, lihat dahulu bagaimana bilik aras bawah menghadap laman.",
         "Lihat ruang pameran dalam laluan lawatan sebelum meneruskan ke Lebuh Muntri."
       ],
-      "tips": "Ikut laluan lawatan dan hormati privasi ruang penginapan. Tanya tentang tangga sebelum memilih lawatan.",
-      "photo": "Ambil gambar fasad nila dari laman depan dan laman tengah dari serambi teduh mengikut peraturan fotografi lawatan.",
+      "tips": "Ikut laluan lawatan dan hormati privasi ruang penginapan. Tanya tentang tangga sebelum memilih lawatan. Cas telefon dan bawa fon telinga jika memilih lawatan audio. Peruntukkan masa untuk tiba di kaunter sebelum waktu tempahan.",
+      "photo": "Ambil gambar fasad nila dari laman depan dan laman tengah dari serambi teduh mengikut peraturan fotografi lawatan. Di laman tengah, gunakan cucur atap sebagai bingkai tanpa meledingkan rupa fasad dengan sudut terlalu lebar.",
       "stay": "Rumah agam ini juga beroperasi sebagai hotel. Lebuh Leith dan Lebuh Muntri berdekatan jalan yang meriah dengan makanan pada waktu malam.",
       "faq": [
         [
@@ -207,8 +239,15 @@
         [
           "Berapa lama lawatan ini?",
           "Peruntukkan kira-kira 45 minit untuk lawatan berpandu dan sedikit masa tambahan untuk mendaftar."
+        ],
+        [
+          "Bolehkah saya menggunakan telefon sendiri untuk lawatan audio?",
+          "Pilih lawatan audio dalam pautan tempahan dan bawa telefon yang dicas serta fon telinga."
         ]
-      ]
+      ],
+      "history": "Rumah agam ini milik Cheong Fatt Tze, saudagar yang perniagaannya menghubungkan beberapa bandar pelabuhan di rantau ini. Pemulihan pada 1990-an menghidupkan semula kediaman berlaman tengah ini dan menyesuaikannya untuk penginapan hotel dan lawatan awam.",
+      "architecture": "Dokumen pencalonan Warisan Dunia mencatatkan 38 bilik dan lima laman berturap granit. Bangunan yang sama turut menggunakan kaca berwarna Art Nouveau dan tangga besi tuang dari Scotland, antara bahan import yang dapat diperoleh oleh keluarga berada di bandar pelabuhan.",
+      "observation": "Di laman tengah, pandang ke atas untuk melihat bingkai langit yang terbentuk daripada bumbung. Kemudian ikuti serambi yang mengelilingi ruang terbuka itu. Perubahan sudut ini membantu menjelaskan bagaimana cahaya sampai ke tingkat berlainan."
     },
     "zh": {
       "name": "张弼士故居（蓝屋）",
@@ -218,15 +257,15 @@
       "highlights": "在庭院停一停，沿着屋顶边缘看光线怎样照进室内。导览会结合张弼士的故事，介绍中式院落布局与装饰花砖等细节。",
       "hours": "槟城旅游目录列出每日 11:00 和 15:30 的导览，以及 11:00–18:00 的语音导览。实际场次请在蓝屋预约日历中选择。",
       "fee": "通过蓝屋预订收费的人工或语音导览，预约页面会列出各场次的价格和余位。",
-      "transport": "从华盖街或牛干冬步行进入莲花河路。叫车以下车点 14 号为准，预留入场签到时间。",
-      "operator": "张弼士故居（蓝屋）参观与酒店团队",
+      "transport": "从华盖街或牛干冬步行进入莲花河路。叫车以下车点 14 号为准，预留入场签到时间。从爱情巷过来，沿老城街道步行至莲花河路，再按门牌号找靛蓝立面。",
+      "operator": "Straits Indigo Sdn. Bhd.，张弼士酒店与公寓管理公司",
       "route": [
         "找到莲花河路 14 号大门，为已订场次签到。",
-        "到公共庭院里，对照地面、楼层和屋顶的布局。",
+        "到公共庭院里，对照地面、楼层和屋顶的布局。导览如包含上楼，可先看一遍底层房间的门窗如何朝向主庭院。",
         "离开前看完导览包含的展览区，再往南华医院街散步。"
       ],
-      "tips": "沿导览指定路线参观，避开住客专用区域。选场次前可先问馆方路线是否经过楼梯。",
-      "photo": "在前院拍靛蓝立面，从有遮阴的廊下拍庭院，遵守现场拍摄规定。",
+      "tips": "沿导览指定路线参观，避开住客专用区域。选场次前可先问馆方路线是否经过楼梯。选择语音导览可提前给手机充电、带上耳机，并留时间到接待处签到。",
+      "photo": "在前院拍靛蓝立面，从有遮阴的廊下拍庭院，遵守现场拍摄规定。在庭院内也能用屋檐自然框住画面，保留宅邸原有的比例。",
       "stay": "蓝屋本身兼营旅馆。住在莲花河路或南华医院街附近，晚上步行去吃饭很方便。",
       "faq": [
         [
@@ -248,9 +287,17 @@
         [
           "建议留多久？",
           "人工导览约 45 分钟，签到时间另计。"
+        ],
+        [
+          "语音导览可以用自己的手机吗？",
+          "预订时选择语音导览，出门带上充好电的手机和耳机。"
         ]
-      ]
-    }
+      ],
+      "history": "蓝屋原为张弼士的宅邸，他的商业活动横跨区域内多个港口城市。20 世纪 90 年代的修复让传统庭院宅邸恢复使用，也让旧宅得以接待住客和参加公开导览的游客。",
+      "architecture": "世界遗产申报资料记载，宅邸有 38 间房和 5 个铺花岗岩的庭院，同一座建筑里还能看到新艺术风格的彩色玻璃和苏格兰铸铁楼梯。把这些材料放在一起看，就能体会富裕港口商家当时如何从外地选购建材。",
+      "observation": "在主庭院抬头看屋檐如何框出一片天空，再把视线转向绕天井而建的走廊。上下换个角度，便能看懂日光如何照到不同楼层。"
+    },
+    "operatorSource": "https://www.cheongfatttzemansion.com/"
   },
   {
     "slug": "pinang-peranakan-mansion",
@@ -264,15 +311,15 @@
       "highlights": "Look for the contrast between Chinese carved screens and imported decorative materials. Compare the reception spaces with displays of tableware and clothing to see how trade influenced everyday customs.",
       "hours": "Daily 09:30–17:00, according to Penang’s tourism map.",
       "fee": "Paid museum admission. Consult the museum’s admission information for your age category and guided-visit options.",
-      "transport": "From Lebuh Pantai, turn onto Lebuh Gereja and look for the green facade at number 29. If arriving by car, give your driver the street number rather than the name of the old town.",
+      "transport": "From Lebuh Pantai, turn onto Lebuh Gereja and look for the green facade at number 29. If arriving by car, give your driver the street number rather than the name of the old town. From the ferry terminal, walk north toward Lebuh Gereja using Lebuh Pantai or the marked crossings on the waterfront streets.",
       "operator": "Pinang Peranakan Mansion museum team",
       "route": [
         "Start in the formal rooms and study the carved screens.",
-        "Follow the marked path to the collections and compare individual household objects.",
+        "Follow the marked path to the collections and compare individual household objects. In one room, compare a textile, a ceramic piece and its furniture setting before moving to the next collection.",
         "Leave by Lebuh Gereja and continue toward Lebuh Pantai."
       ],
-      "tips": "Leave extra time for the detailed exhibits. If stairs affect your visit, ask staff which galleries you can reach without them.",
-      "photo": "Frame the green facade from the pavement and use the interior courtyard for photographs where permitted.",
+      "tips": "Leave extra time for the detailed exhibits. If stairs affect your visit, ask staff which galleries you can reach without them. Ask for the guided-tour language before buying admission. Keep small bags close in passages and leave doorways clear for groups.",
+      "photo": "Frame the green facade from the pavement and use the interior courtyard for photographs where permitted. For the outside shot, wait for the front of the building to clear so the entrances and ironwork are visible.",
       "stay": "Choose Lebuh Pantai or Little India to pair the mansion with a meal and a short walk back to your accommodation.",
       "faq": [
         [
@@ -294,8 +341,15 @@
         [
           "What fits next on foot?",
           "Continue toward Lebuh Pantai and Little India, or head north for the civic waterfront."
+        ],
+        [
+          "Can I focus on the ground floor?",
+          "Ask the desk for a ground-floor route and an overview of upstairs displays before buying your ticket."
         ]
-      ]
+      ],
+      "history": "Kapitan Cina Chung Keng Kwee had the house built at the end of the nineteenth century. The museum now uses its rooms to present domestic customs of the Straits Chinese, whose practices are also visible in Penang’s language, food and family celebrations.",
+      "architecture": "The courtyard house brings together carved Chinese woodwork, English floor tiles and Scottish ironwork. In the same view, compare the patterned floor and carved partitions to see how trades from different regions contributed to a single interior.",
+      "observation": "Choose one setting, such as a table laid for guests, and compare its objects with those in a room used by the household. That contrast helps explain how owners presented themselves to visitors and how the home functioned day to day."
     },
     "ms": {
       "name": "Rumah Agam Peranakan Pinang",
@@ -305,15 +359,15 @@
       "highlights": "Perhatikan perbezaan antara sekatan berukir Cina dengan bahan hiasan import. Bandingkan ruang menerima tetamu dengan pameran pakaian dan pinggan mangkuk untuk melihat pengaruh perdagangan dalam adat seharian.",
       "hours": "Setiap hari 9.30 pagi–5.00 petang, menurut peta pelancongan Pulau Pinang.",
       "fee": "Tiket masuk dikenakan. Rujuk maklumat muzium untuk kategori umur dan pilihan lawatan berpandu.",
-      "transport": "Dari Lebuh Pantai, masuk ke Lebuh Gereja dan cari fasad hijau di nombor 29. Jika menaiki kereta, berikan nombor premis kepada pemandu.",
+      "transport": "Dari Lebuh Pantai, masuk ke Lebuh Gereja dan cari fasad hijau di nombor 29. Jika menaiki kereta, berikan nombor premis kepada pemandu. Dari terminal feri, berjalan ke utara menuju Lebuh Gereja melalui Lebuh Pantai atau lintasan bertanda di jalan pesisir.",
       "operator": "Pasukan muzium Rumah Agam Peranakan Pinang",
       "route": [
         "Mulakan di ruang rasmi dan perhatikan sekatan berukir.",
-        "Ikuti laluan bertanda ke koleksi dan bandingkan barangan rumah.",
+        "Ikuti laluan bertanda ke koleksi dan bandingkan barangan rumah. Di sebuah bilik, bandingkan tekstil, seramik dan perabot di sekelilingnya sebelum beralih ke koleksi lain.",
         "Keluar ke Lebuh Gereja dan teruskan ke Lebuh Pantai."
       ],
-      "tips": "Luangkan masa untuk pameran terperinci. Jika tangga menjadi halangan, tanya petugas tentang galeri yang boleh dikunjungi tanpa tangga.",
-      "photo": "Rakam fasad hijau dari laluan pejalan kaki dan gunakan laman tengah untuk bergambar di kawasan yang dibenarkan.",
+      "tips": "Luangkan masa untuk pameran terperinci. Jika tangga menjadi halangan, tanya petugas tentang galeri yang boleh dikunjungi tanpa tangga. Tanya bahasa lawatan berpandu sebelum membeli tiket. Rapatkan beg kecil ketika melalui lorong dan kosongkan pintu untuk rombongan.",
+      "photo": "Rakam fasad hijau dari laluan pejalan kaki dan gunakan laman tengah untuk bergambar di kawasan yang dibenarkan. Untuk gambar luar, tunggu sehingga ruang di depan bangunan lapang supaya pintu dan kerja besi kelihatan.",
       "stay": "Pilih Lebuh Pantai atau Little India untuk menggabungkan lawatan dengan makan dan perjalanan pulang yang singkat.",
       "faq": [
         [
@@ -335,8 +389,15 @@
         [
           "Ke mana boleh berjalan seterusnya?",
           "Teruskan ke Lebuh Pantai dan Little India atau menuju utara ke pesisir sivik."
+        ],
+        [
+          "Bolehkah saya fokus pada aras bawah?",
+          "Tanya di kaunter tentang laluan aras bawah dan pameran di tingkat atas sebelum membeli tiket."
         ]
-      ]
+      ],
+      "history": "Kapitan Cina Chung Keng Kwee membina rumah ini pada akhir abad ke-19. Kini bilik-biliknya memperlihatkan adat rumah tangga masyarakat Cina Selat, yang pengaruhnya juga kelihatan dalam bahasa, makanan dan perayaan keluarga di Pulau Pinang.",
+      "architecture": "Rumah berlaman tengah ini menghimpunkan ukiran kayu Cina, jubin lantai Inggeris dan kerja besi Scotland. Lihat lantai bercorak bersama sekatan berukir untuk memahami sumbangan pertukangan dari pelbagai tempat kepada satu ruang dalaman.",
+      "observation": "Pilih satu susunan, misalnya meja yang disediakan untuk tetamu, dan bandingkan barangannya dengan bilik yang digunakan ahli keluarga. Perbezaan ini menerangkan cara keluarga menerima tetamu dan menjalankan kehidupan harian."
     },
     "zh": {
       "name": "槟城侨生博物馆（娘惹博物馆）",
@@ -346,15 +407,15 @@
       "highlights": "仔细看看中式雕花隔扇与进口装饰材料的搭配。对照会客空间和服饰、餐具展品，就能看出港口贸易如何改变家庭里的日常习惯。",
       "hours": "槟城旅游地图列明每天 09:30–17:00 开放。",
       "fee": "博物馆入场收费。年龄票种和导览安排见馆方入场说明。",
-      "transport": "从土库街转入义兴街，认准 29 号绿色立面。叫车时把门牌号发给司机，便于直接到入口下车。",
+      "transport": "从土库街转入义兴街，认准 29 号绿色立面。叫车时把门牌号发给司机，便于直接到入口下车。从渡轮码头步行北上，可走土库街或利用海滨道路上的划线过街点，再转进义兴街。",
       "operator": "槟城侨生博物馆运营团队",
       "route": [
         "从正式会客空间开始，留意中式雕花隔扇。",
-        "沿标示路线看馆藏，对照生活器物在各房间的用途。",
+        "沿标示路线看馆藏，对照生活器物在各房间的用途。在其中一间房里把一件织物、一件瓷器和配套家具连着看，再换下一组展品。",
         "从义兴街离开，继续步行前往土库街。"
       ],
-      "tips": "细看馆藏需要时间。有楼梯通行需求时，先问馆员哪些展区能无台阶进入。",
-      "photo": "从人行道拍绿色立面，室内获准拍摄时可在庭院取景。",
+      "tips": "细看馆藏需要时间。有楼梯通行需求时，先问馆员哪些展区能无台阶进入。购票前可以先问当日导览语言。通过楼梯口和狭窄过道时把小包收近，给参观团留出门口。",
+      "photo": "从人行道拍绿色立面，室内获准拍摄时可在庭院取景。拍外景可等门前空些，让入口和铁艺构件都能看清。",
       "stay": "住在土库街或小印度附近，参观前后吃饭和返回住宿都方便。",
       "faq": [
         [
@@ -376,9 +437,17 @@
         [
           "走路接下来去哪儿？",
           "可以走向土库街和小印度，也可向北走到市政海滨区。"
+        ],
+        [
+          "行动不便时可以只看一楼吗？",
+          "购票前先在柜台问一楼的动线，以及有哪些展品需要上楼看。"
         ]
-      ]
-    }
+      ],
+      "history": "19 世纪末，华人甲必丹郑景贵建造了这座宅邸。博物馆如今利用原有房间呈现海峡华人的家庭习俗。这些传统在槟城的语言、美食和家庭庆典里仍可体会。",
+      "architecture": "这幢庭院式老宅把中式木雕、英国地砖和苏格兰铁艺用在同一个室内。把花砖地面与雕花隔扇放进同一视野，能看出来自不同地区的工艺如何共同装点一处住宅。",
+      "observation": "可选一组陈设细看，比如为客人布置的桌面，再与家人使用的房间比一比。从物件和摆放位置，能看出当时人如何接待来客，以及日常生活怎样展开。"
+    },
+    "operatorSource": "https://www.pinangperanakanmansion.com.my/"
   },
   {
     "slug": "sun-yat-sen-museum",
@@ -392,15 +461,15 @@
       "highlights": "Start with the permanent exhibition, then look up in the courtyard to see how this narrow house brings daylight into its centre. The building and the displays show two stories at once: domestic life in a tropical port and an overseas network of political supporters.",
       "hours": "Penang’s tourism directory lists daily hours of 09:00–18:00. Ask the museum about guide availability, especially on Sundays.",
       "fee": "Ask at the museum about admission and the price of any guided visit you want to book.",
-      "transport": "Walk along Lebuh Armenian toward the pocket park. The museum is at number 120, beside the separate Teochew Puppet and Opera House.",
+      "transport": "Walk along Lebuh Armenian toward the pocket park. The museum is at number 120, beside the separate Teochew Puppet and Opera House. If you are also booked at the puppet house next door, use the door numbers rather than the same general street pin for both venues.",
       "operator": "Sun Yat Sen Museum Penang visitor team",
       "route": [
         "Find number 120 by the pocket park.",
-        "Read the 1910 exhibition and take time to examine the central courtyard.",
+        "Read the 1910 exhibition and take time to examine the central courtyard. After the chronology, look from a rear room back through the courtyard to see how the townhouse is divided.",
         "Return to Lebuh Armenian and continue to the next heritage stop on foot."
       ],
-      "tips": "The rooms and passageways are narrow. Give other visitors space and ask before filming or photographing inside.",
-      "photo": "Use the pavement by the pocket park to include the frontage and street context in one frame.",
+      "tips": "The rooms and passageways are narrow. Give other visitors space and ask before filming or photographing inside. For an English or Mandarin tour, contact the museum at +60 16 212 1910. When using a stroller, ask about the narrowest parts of the route at the front desk.",
+      "photo": "Use the pavement by the pocket park to include the frontage and street context in one frame. For the outside composition, angle the camera along the row to show how narrow the entrance is relative to the rest of the street.",
       "stay": "Stay near Lebuh Armenian or Lebuh Acheh if you want to see this house and the surrounding clan buildings at a walking pace.",
       "faq": [
         [
@@ -422,8 +491,15 @@
         [
           "Is the puppet museum part of this ticket?",
           "It is a separate venue at number 122. Ask each venue about admission."
+        ],
+        [
+          "Can I pair a tour with other Sun Yat Sen sites?",
+          "Ask about the wider Sun Yat Sen heritage trail and choose a few stops after seeing the exhibition’s timeline."
         ]
-      ]
+      ],
+      "history": "The 1910 meeting at this address linked Sun Yat Sen’s plans for an uprising in Guangzhou with overseas support in Penang. The permanent gallery traces that political network in the city before Sun became the provisional president of the new Chinese republic.",
+      "architecture": "The street elevation gives little hint of how far the house extends behind it. In the middle, the small courtyard interrupts that depth and creates a source of daylight for rooms set back from Lebuh Armenian.",
+      "observation": "Read the exhibition’s chronology first, then walk back toward the entrance and look at the pocket park directly opposite. The contrast between the quiet street and the international story in the rooms is part of this visit’s appeal."
     },
     "ms": {
       "name": "Muzium Sun Yat Sen Pulau Pinang",
@@ -433,15 +509,15 @@
       "highlights": "Mulakan dengan pameran tetap, kemudian pandang ke atas dari laman tengah untuk melihat cara rumah sempit ini membawa cahaya siang ke bahagian dalam. Bangunan dan pameran menunjukkan kehidupan di pelabuhan tropika serta jaringan penyokong politik di luar negara.",
       "hours": "Direktori pelancongan menyenaraikan 9.00 pagi–6.00 petang setiap hari. Tanya pihak muzium tentang lawatan berpandu, terutama pada hari Ahad.",
       "fee": "Tanya pihak muzium tentang tiket masuk dan kadar lawatan berpandu yang ingin ditempah.",
-      "transport": "Susuri Lebuh Armenian menuju taman kecil. Muzium terletak di nombor 120, bersebelahan Rumah Boneka dan Opera Teochew yang berasingan.",
+      "transport": "Susuri Lebuh Armenian menuju taman kecil. Muzium terletak di nombor 120, bersebelahan Rumah Boneka dan Opera Teochew yang berasingan. Jika turut menempah Rumah Boneka di sebelah, gunakan nombor pintu bagi setiap tempat supaya tidak tersilap masuk.",
       "operator": "Pasukan pelawat Muzium Sun Yat Sen Pulau Pinang",
       "route": [
         "Cari nombor 120 di tepi taman kecil.",
-        "Baca pameran tentang tahun 1910 dan teliti laman tengah.",
+        "Baca pameran tentang tahun 1910 dan teliti laman tengah. Selepas membaca garis masa, pandang semula melalui laman tengah dari bilik belakang untuk melihat pembahagian rumah.",
         "Kembali ke Lebuh Armenian dan terus berjalan ke hentian warisan seterusnya."
       ],
-      "tips": "Bilik dan lorong dalam bangunan sempit. Beri ruang kepada pelawat lain dan minta izin sebelum merakam atau mengambil gambar.",
-      "photo": "Dari laluan pejalan kaki di sisi taman, rangkum fasad dan suasana jalan dalam satu bingkai.",
+      "tips": "Bilik dan lorong dalam bangunan sempit. Beri ruang kepada pelawat lain dan minta izin sebelum merakam atau mengambil gambar. Untuk lawatan dalam bahasa Inggeris atau Mandarin, hubungi muzium di +60 16 212 1910. Jika membawa kereta sorong, tanya di kaunter tentang bahagian laluan yang paling sempit.",
+      "photo": "Dari laluan pejalan kaki di sisi taman, rangkum fasad dan suasana jalan dalam satu bingkai. Untuk gambar luar, halakan kamera sepanjang deretan kedai supaya lebar pintu dapat dibandingkan dengan ruang sekeliling.",
       "stay": "Menginap dekat Lebuh Armenian atau Lebuh Acheh untuk berjalan santai antara rumah ini dengan rumah kongsi berdekatan.",
       "faq": [
         [
@@ -463,8 +539,15 @@
         [
           "Adakah muzium boneka termasuk dalam tiket yang sama?",
           "Muzium itu berasingan di nombor 122. Tanya setiap premis tentang kemasukan."
+        ],
+        [
+          "Bolehkah lawatan digabungkan dengan tapak Sun Yat Sen yang lain?",
+          "Tanya tentang Jejak Warisan Sun Yat Sen dan pilih beberapa hentian selepas membaca garis masa di muzium."
         ]
-      ]
+      ],
+      "history": "Pertemuan pada 1910 di alamat ini menghubungkan rancangan Sun Yat Sen untuk kebangkitan di Guangzhou dengan sokongan di Pulau Pinang. Pameran tetap menjejaki jaringan politik itu sebelum Sun menjadi presiden sementara republik China yang baharu.",
+      "architecture": "Fasad di jalan tidak memperlihatkan panjang sebenar rumah. Di tengahnya, laman kecil memecahkan susun atur memanjang dan membenarkan cahaya sampai ke bilik yang jauh dari Lebuh Armenian.",
+      "observation": "Baca garis masa pameran, kemudian kembali ke pintu masuk untuk melihat taman kecil di seberang. Jalan yang tenang dan kisah merentasi negara di dalam rumah memberi dua perspektif ketika melawat."
     },
     "zh": {
       "name": "槟城孙中山博物馆",
@@ -474,15 +557,15 @@
       "highlights": "先看常设展，再到天井里抬头看看光线怎样进入纵深很长的房子。建筑与展览并置，一边是热带港口居民的生活，一边是海外支持者的政治网络。",
       "hours": "槟城旅游目录列明每天 09:00–18:00 开放。需要导览时提前联系，星期日尤其适合先问场次。",
       "fee": "门票及导览费用可直接向馆方查询。",
-      "transport": "沿打铜仔街向街角小公园走，到 120 号。隔壁是独立经营的潮艺馆。",
+      "transport": "沿打铜仔街向街角小公园走，到 120 号。隔壁是独立经营的潮艺馆。若还约了隔壁潮艺馆，导航时分别用两个门牌号，便于找到各自入口。",
       "operator": "槟城孙中山博物馆参观团队",
       "route": [
         "从街角小公园找到 120 号。",
-        "读 1910 年相关展板，再细看房子中央的天井。",
+        "读 1910 年相关展板，再细看房子中央的天井。读完时间线后，从后段房间透过天井往回看，能看清老宅如何分隔。",
         "回到打铜仔街，步行去下一个老城景点。"
       ],
-      "tips": "室内房间和过道较窄，给其他游客留出通行空间。拍照和录像前先征询馆员。",
-      "photo": "在小公园旁的人行道取景，可把门面和街景拍进同一画面。",
+      "tips": "室内房间和过道较窄，给其他游客留出通行空间。拍照和录像前先征询馆员。需要英语或普通话导览可拨 +60 16 212 1910 联系馆方。推婴儿车到访时，可以先在前台问清哪段过道最窄。",
+      "photo": "在小公园旁的人行道取景，可把门面和街景拍进同一画面。拍外景时沿店屋纵列斜取景，可看出入口比整条街景窄得多。",
       "stay": "住在打铜仔街或亚贵街附近，可以慢慢走访这里和周边宗祠。",
       "faq": [
         [
@@ -504,9 +587,17 @@
         [
           "潮艺馆和这里共用门票吗？",
           "潮艺馆在隔壁 122 号，由各馆分别办理入场。"
+        ],
+        [
+          "可以顺路看其他孙中山史迹吗？",
+          "先读完馆内时间线，再向馆方了解孙中山史迹步行路线，从中挑几处续走。"
         ]
-      ]
-    }
+      ],
+      "history": "1910 年在这个门牌发生的聚会，将孙中山筹划广州起义的活动与槟城的海外支持者联系起来。常设展沿着这条线索，讲述他出任中华民国临时大总统之前，在乔治市联络支持者的历史。",
+      "architecture": "单看临街立面，很难看出房子向后延伸了多远。中间的小天井打断了狭长的房屋布局，让离打铜仔街较远的房间也能得到日光。",
+      "observation": "先沿展览时间线读一遍，再走回门口看看对面的小公园。街道的一面安静平常，老屋内讲的却是一段跨越国界的历史。"
+    },
+    "operatorSource": "https://mypenang.gov.my/view_directory.php?id=ODZaKytQZlFDK2lzaVdkaWE5KzFIUT09"
   },
   {
     "slug": "penang-state-museum",
@@ -520,15 +611,15 @@
       "highlights": "Look for the school-themed displays as you move through the galleries. Read the labels for the objects that catch your eye before moving to the next room. This works better than trying to see every case on a short visit.",
       "hours": "09:00–17:00. Closed Fridays and specified public holidays such as Hari Raya Aidilfitri, Hari Raya Aidiladha and Chinese New Year.",
       "fee": "Admission is charged. Check the museum counter for the category that applies to you.",
-      "transport": "Use the Lebuh Farquhar entrance at number 1. On foot from the Esplanade, walk inland past St George’s Church.",
+      "transport": "Use the Lebuh Farquhar entrance at number 1. On foot from the Esplanade, walk inland past St George’s Church. From the old town’s Street of Harmony, head toward the Lebuh Farquhar end near St George’s Church and use the museum’s street entrance.",
       "operator": "Penang State Museum Board",
       "route": [
         "Start by asking for the gallery layout.",
-        "Compare the old-school displays with the wider Penang history exhibits.",
+        "Compare the old-school displays with the wider Penang history exhibits. Choose the school-themed rooms at the beginning if you are short of time and leave the wider history galleries for a longer visit.",
         "Finish by looking at the facade from the public pavement along Lebuh Farquhar."
       ],
-      "tips": "The museum board also lists sites on Jalan Macalister. Use the Farquhar Street address when planning this visit.",
-      "photo": "From the pavement, photograph the old school’s frontage with room to show the entrance and upper windows.",
+      "tips": "The museum board also lists sites on Jalan Macalister. Use the Farquhar Street address when planning this visit. The Farquhar Street museum contact number is +60 4 228 0096. Combine this indoor visit with the Esplanade after the sun drops or between showers.",
+      "photo": "From the pavement, photograph the old school’s frontage with room to show the entrance and upper windows. Keep the upper windows in view and hold the camera level if you want the repeated bays to read clearly.",
       "stay": "Stay near Lebuh Farquhar or Love Lane to combine the museum with churches and shophouses on foot.",
       "faq": [
         [
@@ -550,8 +641,15 @@
         [
           "How long should I allow?",
           "Plan about an hour for a first visit and longer if you want to read across the galleries."
+        ],
+        [
+          "How can I avoid going to the wrong site?",
+          "Check for Lebuh Farquhar and number 1 on your route. The museum board’s Jalan Macalister address serves other galleries."
         ]
-      ]
+      ],
+      "history": "Penang Free School occupied the building before moving to its newer premises in 1928. Hutchings School followed, and the state museum took over the building in the 1960s. The board formally reopened the restored museum on 23 July 2026.",
+      "architecture": "Start with the window bays of the former school when looking at the facade. The layout of separate rooms helps set the rhythm inside, where the building’s school history is interpreted alongside displays on the state.",
+      "observation": "When visiting with children, pick out one familiar feature in the old school displays and then look for an unfamiliar object in another gallery. Put the two side by side in your conversation to compare school life and wider changes in Penang."
     },
     "ms": {
       "name": "Muzium Negeri Pulau Pinang",
@@ -561,15 +659,15 @@
       "highlights": "Cari pameran bertema sekolah semasa bergerak antara galeri. Baca label objek yang menarik perhatian sebelum beralih ke bilik seterusnya. Dengan masa terhad, cara ini memberi lebih ruang untuk memahami koleksi.",
       "hours": "9.00 pagi–5.00 petang. Tutup pada hari Jumaat dan cuti umum tertentu seperti Hari Raya Aidilfitri, Hari Raya Aidiladha dan Tahun Baharu Cina.",
       "fee": "Tiket masuk dikenakan. Tanya di kaunter untuk kadar kategori yang berkenaan.",
-      "transport": "Gunakan pintu masuk Lebuh Farquhar di nombor 1. Dari Padang Kota Lama, berjalan ke arah darat melepasi Gereja St George.",
+      "transport": "Gunakan pintu masuk Lebuh Farquhar di nombor 1. Dari Padang Kota Lama, berjalan ke arah darat melepasi Gereja St George. Dari Jalan Harmoni, menuju ke hujung Lebuh Farquhar berhampiran Gereja St George dan gunakan pintu masuk muzium di jalan itu.",
       "operator": "Lembaga Muzium Negeri Pulau Pinang",
       "route": [
         "Mulakan dengan meminta pelan galeri.",
-        "Bandingkan pameran sekolah lama dengan koleksi sejarah negeri.",
+        "Bandingkan pameran sekolah lama dengan koleksi sejarah negeri. Jika masa terhad, dahulukan bilik bertema sekolah dan simpan galeri sejarah negeri untuk lawatan yang lebih panjang.",
         "Akhiri dengan melihat fasad dari laluan pejalan kaki Lebuh Farquhar."
       ],
-      "tips": "Lembaga turut menyenaraikan lokasi di Jalan Macalister. Gunakan alamat Lebuh Farquhar untuk lawatan ini.",
-      "photo": "Dari laluan awam, rakam fasad sekolah lama dengan pintu dan tingkap tingkat atas dalam bingkai.",
+      "tips": "Lembaga turut menyenaraikan lokasi di Jalan Macalister. Gunakan alamat Lebuh Farquhar untuk lawatan ini. Nombor telefon muzium Lebuh Farquhar ialah +60 4 228 0096. Gabungkan lawatan dalam bangunan ini dengan Padang Kota Lama ketika cuaca redup atau selepas hujan berhenti.",
+      "photo": "Dari laluan awam, rakam fasad sekolah lama dengan pintu dan tingkap tingkat atas dalam bingkai. Masukkan tingkap tingkat atas dan pastikan kamera mendatar supaya jajaran tingkap kelihatan jelas.",
       "stay": "Menginap dekat Lebuh Farquhar atau Lorong Love untuk menggabungkan muzium, gereja dan deretan rumah kedai dengan berjalan kaki.",
       "faq": [
         [
@@ -591,8 +689,15 @@
         [
           "Berapa lama perlu dirancang?",
           "Sediakan kira-kira sejam untuk kunjungan pertama dan lebih lama jika mahu membaca pameran di semua galeri."
+        ],
+        [
+          "Bagaimana hendak mengelakkan tersalah tempat?",
+          "Semak bahawa laluan menunjukkan Lebuh Farquhar dan nombor 1. Alamat lembaga di Jalan Macalister digunakan untuk galeri lain."
         ]
-      ]
+      ],
+      "history": "Penang Free School pernah menggunakan bangunan ini sebelum berpindah pada 1928. Sekolah Hutchings menyusul dan muzium negeri mengambil alih bangunan pada 1960-an. Lembaga merasmikan pembukaan semula muzium yang dipulihara pada 23 Julai 2026.",
+      "architecture": "Lihat jajaran tingkap sekolah lama pada fasad sebelum masuk. Susun atur bilik berasingan turut membentuk rentak lawatan di dalam, apabila kisah sekolah disampaikan bersama pameran sejarah negeri.",
+      "observation": "Bersama anak kecil, pilih satu benda yang dikenali dalam pameran sekolah dan satu objek yang belum pernah dilihat di galeri lain. Gunakan kedua-dua objek untuk berbual tentang kehidupan di sekolah dan perubahan di Pulau Pinang."
     },
     "zh": {
       "name": "槟城州立博物馆",
@@ -602,15 +707,15 @@
       "highlights": "逛展厅时可以先找学校主题展，挑感兴趣的物件读完展签再换下一间。行程紧凑时，精选几组展品比急着看遍每个展柜更容易理解展览。",
       "hours": "09:00–17:00。星期五及开斋节、哈芝节、农历新年等指定公共假日闭馆。",
       "fee": "参观需购票，适用的票种和票价可在馆方柜台查看。",
-      "transport": "从华盖街 1 号入口进馆。从旧关仔角步行时，经过圣乔治教堂后继续向内陆走。",
+      "transport": "从华盖街 1 号入口进馆。从旧关仔角步行时，经过圣乔治教堂后继续向内陆走。从老城和谐街出发，朝圣乔治教堂旁的华盖街一端走，从该街的博物馆入口入馆。",
       "operator": "槟城州立博物馆委员会",
       "route": [
         "入馆先问展厅布局。",
-        "看旧学校主题展，再去对照槟城历史展品。",
+        "看旧学校主题展，再去对照槟城历史展品。时间紧可先看学校主题展，把更全面的槟城历史展留给较长的一次参观。",
         "离开后站在华盖街人行道上看旧校舍立面。"
       ],
-      "tips": "馆方在中路另有展馆，这一站导航请用华盖街馆址。",
-      "photo": "从人行道拍校舍正面，给入口与楼上窗户都留出空间。",
+      "tips": "馆方在中路另有展馆，这一站导航请用华盖街馆址。华盖街馆址联系电话为 +60 4 228 0096。可以先看室内展，太阳低一些或雨停后再去旧关仔角散步。",
+      "photo": "从人行道拍校舍正面，给入口与楼上窗户都留出空间。在画面里保留楼上窗户，镜头尽量保持水平，方便表现重复的开窗节奏。",
       "stay": "住在华盖街或爱情巷附近，参观博物馆之后还可以步行去看教堂和老店屋。",
       "faq": [
         [
@@ -632,9 +737,17 @@
         [
           "建议预留多久？",
           "首次参观可留约一小时，想仔细读多个展厅的展品介绍可留更久。"
+        ],
+        [
+          "怎么避免导航去错馆？",
+          "核对终点为华盖街 1 号。博物馆委员会在中路另有展馆。"
         ]
-      ]
-    }
+      ],
+      "history": "槟城大英义学曾在这座楼里办学，1928 年迁入新校舍。其后是哈清学校使用这座建筑，州立博物馆于 20 世纪 60 年代进驻。修复后，馆方在 2026 年 7 月 23 日举行重新开放仪式。",
+      "architecture": "进门前沿旧校舍立面看一看重复排列的窗户。进入旧校舍后，分隔开的房间决定了看展的节奏，馆方也借这些空间把学校历史串进州史展览。",
+      "observation": "带孩子看展，可先在学校主题展里挑一件孩子熟悉的东西，再去另一间找一件陌生物件。把两件放到一起讨论，既能聊旧日的校园，也能讲到槟城更广泛的变化。"
+    },
+    "operatorSource": "https://penangmuseum.gov.my/contact-us/"
   },
   {
     "slug": "wonderfood-museum",
@@ -648,15 +761,15 @@
       "highlights": "Compare the noodle, rice and dessert displays, then read the labels to learn how similar-looking dishes differ. Make a short list of dishes to try after the visit.",
       "hours": "Daily 09:00–18:00, including public holidays.",
       "fee": "Malaysian adults RM20 and foreign adults RM30. Discounted child, student, senior and disability categories are listed by the museum.",
-      "transport": "From the Lebuh Pantai–Lebuh Gereja junction, follow Lebuh Pantai to number 49 beside CIMB Bank.",
+      "transport": "From the Lebuh Pantai–Lebuh Gereja junction, follow Lebuh Pantai to number 49 beside CIMB Bank. If coming from the ferry or Clan Jetties, allow a few minutes for crossings as you walk inland to Lebuh Pantai.",
       "operator": "Wonderfood Museum Penang visitor team",
       "route": [
         "Start with the displays of everyday Malaysian dishes.",
-        "Use the interactive oversized models and read about the ingredient combinations.",
+        "Use the interactive oversized models and read about the ingredient combinations. Pick a food category and compare the model, ingredients and label rather than moving straight to the next portrait spot.",
         "Leave with a dish in mind and explore hawker food nearby."
       ],
-      "tips": "Keep eating and drinking for the food stop afterward. Start early if you want time to photograph the displays at your own pace.",
-      "photo": "Stand far enough back to place a person and a giant dish in the same frame, keeping the aisle clear.",
+      "tips": "Keep eating and drinking for the food stop afterward. Start early if you want time to photograph the displays at your own pace. Take MyKad or another applicable document if buying a reduced ticket. Book online if you want to settle admission before deciding where to eat nearby.",
+      "photo": "Stand far enough back to place a person and a giant dish in the same frame, keeping the aisle clear. Pick an angle that keeps the museum label for the featured dish visible if you want to remember its name later.",
       "stay": "Stay around Lebuh Pantai or Lebuh Chulia to combine the museum with short walks to food stalls in the old town.",
       "faq": [
         [
@@ -678,8 +791,15 @@
         [
           "What can I combine with this visit on a rainy day?",
           "The Pinang Peranakan Mansion on nearby Lebuh Gereja gives you a second indoor stop."
+        ],
+        [
+          "Can I use the visit to plan lunch?",
+          "Yes. Pick two unfamiliar dishes in the museum, check what they contain, then look for their names on nearby menus."
         ]
-      ]
+      ],
+      "history": "The museum opened in 2015, when specialised museums were emerging around central George Town. Its subject is the food culture people already encounter on Beach Street and nearby, from hawker dishes to sweets and drinks.",
+      "architecture": "Look at the street-facing exterior before going inside. The 1940s Art Deco premises on this commercial street now use their indoor exhibition rooms for oversized dishes; some models are set out specifically for a portrait that plays with their scale.",
+      "observation": "Try choosing one family of dishes, such as noodles, and compare toppings and broth from plate to plate. Once outside, use the display names to read hawker menus more confidently."
     },
     "ms": {
       "name": "Muzium Wonderfood Pulau Pinang",
@@ -689,15 +809,15 @@
       "highlights": "Bandingkan pameran mi, nasi dan pencuci mulut, kemudian baca label untuk memahami perbezaan hidangan yang kelihatan serupa. Catat hidangan yang ingin dicuba selepas lawatan.",
       "hours": "Setiap hari 9.00 pagi–6.00 petang, termasuk cuti umum.",
       "fee": "Dewasa warganegara Malaysia RM20 dan dewasa bukan warganegara RM30. Muzium menyenaraikan kadar diskaun untuk kanak-kanak, pelajar, warga emas dan orang kurang upaya.",
-      "transport": "Dari simpang Lebuh Pantai dengan Lebuh Gereja, ikuti Lebuh Pantai hingga nombor 49 di sebelah CIMB Bank.",
+      "transport": "Dari simpang Lebuh Pantai dengan Lebuh Gereja, ikuti Lebuh Pantai hingga nombor 49 di sebelah CIMB Bank. Jika datang dari terminal feri atau Jeti Rumah Kongsi, sediakan masa untuk menyeberang semasa menuju ke Lebuh Pantai.",
       "operator": "Pasukan pelawat Muzium Wonderfood Pulau Pinang",
       "route": [
         "Mulakan dengan pameran hidangan harian Malaysia.",
-        "Lihat model gergasi interaktif dan baca tentang gabungan ramuan.",
+        "Lihat model gergasi interaktif dan baca tentang gabungan ramuan. Pilih satu jenis makanan dan bandingkan model, ramuan dan label sebelum beralih ke tempat bergambar yang seterusnya.",
         "Pilih hidangan untuk dicuba di gerai sekitar selepas keluar."
       ],
-      "tips": "Simpan makan dan minum untuk hentian selepas muzium. Datang awal jika mahu mengatur masa sendiri untuk bergambar.",
-      "photo": "Undur sedikit supaya seorang pelawat dan hidangan gergasi muat dalam bingkai sambil membiarkan lorong lapang.",
+      "tips": "Simpan makan dan minum untuk hentian selepas muzium. Datang awal jika mahu mengatur masa sendiri untuk bergambar. Bawa MyKad atau dokumen berkaitan jika membeli tiket konsesi. Tempah dalam talian jika mahu menyelesaikan urusan masuk sebelum memilih tempat makan.",
+      "photo": "Undur sedikit supaya seorang pelawat dan hidangan gergasi muat dalam bingkai sambil membiarkan lorong lapang. Pilih sudut yang mengekalkan label hidangan dalam gambar jika anda mahu mengingati namanya kemudian.",
       "stay": "Menginap sekitar Lebuh Pantai atau Lebuh Chulia untuk menggabungkan muzium dengan perjalanan singkat ke gerai bandar lama.",
       "faq": [
         [
@@ -719,8 +839,15 @@
         [
           "Hentian apakah sesuai digabungkan ketika hujan?",
           "Rumah Agam Peranakan Pinang di Lebuh Gereja ialah satu lagi hentian dalam bangunan berdekatan."
+        ],
+        [
+          "Bolehkah lawatan membantu memilih makan tengah hari?",
+          "Ya. Pilih dua hidangan yang belum dikenali, semak ramuannya dan cari nama itu dalam menu berhampiran."
         ]
-      ]
+      ],
+      "history": "Muzium dibuka pada 2015, ketika muzium khusus mula berkembang di pusat George Town. Temanya ialah budaya makanan yang hidup di Lebuh Pantai dan sekitarnya, daripada hidangan penjaja hingga manisan dan minuman.",
+      "architecture": "Lihat muka bangunan dari jalan sebelum masuk. Premis Art Deco 1940-an di jalan perdagangan ini kini menempatkan model hidangan besar. Ada model yang disusun untuk bergambar dan membandingkan saiz.",
+      "observation": "Pilih satu kumpulan hidangan seperti mi, kemudian bandingkan lauk tabur dan kuah daripada satu pinggan ke pinggan lain. Selepas keluar, cuba gunakan nama dalam pameran untuk membaca menu penjaja."
     },
     "zh": {
       "name": "槟城食物狂想馆",
@@ -730,15 +857,15 @@
       "highlights": "先对照面食、米饭和甜点，再读展签，看起来相似的菜色往往有不同做法。离开前挑一两道有兴趣的，逛完找摊档试试。",
       "hours": "每天 09:00–18:00，公共假日照常开放。",
       "fee": "马来西亚成人 RM20，外国成人 RM30。儿童、学生、长者及残障人士的优惠类别见馆方说明。",
-      "transport": "从土库街与义兴街交界沿土库街走，到联昌银行旁的 49 号。",
+      "transport": "从土库街与义兴街交界沿土库街走，到联昌银行旁的 49 号。从渡轮码头或姓氏桥过来，要向内陆走到土库街，预留过街时间。",
       "operator": "槟城食物狂想馆运营团队",
       "route": [
         "从马来西亚日常菜肴展区开始。",
-        "看互动巨型模型，再从展签比较配料搭配。",
+        "看互动巨型模型，再从展签比较配料搭配。挑一类料理，同时对照模型、配料和展签，再去下一个合照点。",
         "选一道想吃的菜，离馆后到附近找摊档。"
       ],
-      "tips": "把吃喝留给逛完后的美食站。想从容拍照，可以早点到馆。",
-      "photo": "拍巨型料理时稍往后站，把人物和模型放进同一画面，并留出过道。",
+      "tips": "把吃喝留给逛完后的美食站。想从容拍照，可以早点到馆。购买优惠票时带好 MyKad 或相应凭证。想先定入馆再安排吃饭，可以先线上购票。",
+      "photo": "拍巨型料理时稍往后站，把人物和模型放进同一画面，并留出过道。想记住菜名，可以选一个能拍到展签的角度。",
       "stay": "住在土库街或牛干冬附近，可以步行安排博物馆和老城摊档。",
       "faq": [
         [
@@ -760,9 +887,17 @@
         [
           "下雨天还能搭配什么景点？",
           "附近义兴街的槟城侨生博物馆也是室内参观点。"
+        ],
+        [
+          "参观完可以顺便决定吃什么午饭吗？",
+          "可以。在馆里挑两道没吃过的，看看配料，再去附近摊档的菜单上找名字。"
         ]
-      ]
-    }
+      ],
+      "history": "这家博物馆于 2015 年开业，当时乔治市中心陆续出现专门介绍某一主题的博物馆。它把土库街及周边原本就有的饮食文化放进展厅，从街边摊贩的菜肴讲到甜点和饮品。",
+      "architecture": "进门前先看面向街道的立面。这幢 20 世纪 40 年代的装饰艺术风格建筑坐落于老商业街，室内转作巨型食物模型的展厅，也留出能拍出人与食物尺寸反差的布景。",
+      "observation": "可以挑一类食物细看，比如沿着几种面食对照配菜和汤底。逛完把展签上的菜名记下来，去摊档时更容易读菜单。"
+    },
+    "operatorSource": "https://wonderfoodmuseum.com.my/"
   },
   {
     "slug": "penang-3d-trick-art-museum",
@@ -776,15 +911,15 @@
       "highlights": "Compare what you see in person with the phone preview. In the Wonderland scene, perspective makes people of similar height look like a giant and a miniature figure.",
       "hours": "Daily 09:00–18:00, with last admission at 17:00, according to the tourism directory.",
       "fee": "The museum lists adult tickets at RM18 with MyKad and RM28 without, and ages 4–12 at RM12 with MyKad and RM18 without.",
-      "transport": "Use 10 Lebuh Penang as your destination. From Lebuh Pantai, turn into Lebuh Penang and look for the museum frontage.",
-      "operator": "Penang 3D Trick Art Museum visitor team",
+      "transport": "Use 10 Lebuh Penang as your destination. From Lebuh Pantai, turn into Lebuh Penang and look for the museum frontage. From Little India, use the Lebuh Penang street number and the Trick Art signage to distinguish it from other illusion museums in the city.",
+      "operator": "Fantastic 3D Art Sdn. Bhd., as identified on the museum frontage",
       "route": [
         "Start with a local scene and find the shooting angle.",
-        "Try a perspective room with two people in different positions.",
+        "Try a perspective room with two people in different positions. Swap actor and photographer roles to see how each person’s position changes what the camera records.",
         "Review your favourite images before leaving so you can retake any that need a small adjustment."
       ],
-      "tips": "Charge your camera or phone, allow space for other groups and follow staff instructions on where to stand.",
-      "photo": "For the clan-jetty illusion, frame the scene from the recommended angle so its painted edges align.",
+      "tips": "Charge your camera or phone, allow space for other groups and follow staff instructions on where to stand. Bring a phone or camera with storage available. Call +60 4 263 1628 before buying if you need more detail about steps between scenes.",
+      "photo": "For the clan-jetty illusion, frame the scene from the recommended angle so its painted edges align. Try one normal lens setting before using portrait mode or cropping, since the painted edges need to line up with the entire composition.",
       "stay": "Stay near Lebuh Penang or Little India for an easy walk between this museum, lunch and the old-town waterfront.",
       "faq": [
         [
@@ -806,8 +941,15 @@
         [
           "What if a picture looks flat?",
           "Return to the indicated camera position and move the person slightly until the scene lines up in the preview."
+        ],
+        [
+          "Which exhibits work for one visitor?",
+          "Start with a scene signed for one participant. Ask a staff member to take the shot you want from the marker."
         ]
-      ]
+      ],
+      "history": "Archival photographs show the museum open on Lebuh Penang by 2015. The museum developed two contrasting strands of imagery, one drawn from local life and one from modern popular subjects. The clan jetties and old trolleybus give visitors two ways into Penang’s street history.",
+      "architecture": "Look for the upstairs arched windows and pilasters of the converted building. Inside, some scenes use flat paintings that only appear to project outwards from the camera mark; others use objects and staged rooms to make visitors part of the composition.",
+      "observation": "Try the scene featuring an old Penang trolleybus. Take one photograph from the marked point and a second from a different angle so you can compare the finished illusion with what creates it."
     },
     "ms": {
       "name": "Muzium Seni Tipu 3D Pulau Pinang",
@@ -817,15 +959,15 @@
       "highlights": "Bandingkan apa yang kelihatan di depan mata dengan imej pada skrin telefon. Dalam adegan Wonderland, perspektif boleh menjadikan dua orang yang sama tinggi kelihatan seperti gergasi dan orang kecil.",
       "hours": "Setiap hari 9.00 pagi–6.00 petang, kemasukan terakhir 5.00 petang menurut direktori pelancongan.",
       "fee": "Tiket dewasa RM18 dengan MyKad dan RM28 tanpa MyKad. Umur 4–12 tahun RM12 dengan MyKad dan RM18 tanpa MyKad.",
-      "transport": "Tetapkan 10 Lebuh Penang sebagai destinasi. Dari Lebuh Pantai, belok ke Lebuh Penang dan cari papan muzium.",
-      "operator": "Pasukan pelawat Muzium Seni Tipu 3D Pulau Pinang",
+      "transport": "Tetapkan 10 Lebuh Penang sebagai destinasi. Dari Lebuh Pantai, belok ke Lebuh Penang dan cari papan muzium. Dari Little India, gunakan nombor premis Lebuh Penang dan papan tanda Trick Art untuk membezakannya daripada muzium ilusi lain.",
+      "operator": "Fantastic 3D Art Sdn. Bhd., seperti tertera pada muka bangunan muzium",
       "route": [
         "Mulakan dengan latar tempatan dan cari sudut rakaman.",
-        "Cuba bilik perspektif dengan dua orang pada kedudukan berlainan.",
+        "Cuba bilik perspektif dengan dua orang pada kedudukan berlainan. Tukar peranan antara pelakon dan jurugambar untuk melihat bagaimana kedudukan setiap orang mengubah gambar.",
         "Semak gambar kegemaran sebelum keluar supaya boleh mengambilnya semula jika perlu."
       ],
-      "tips": "Cas telefon atau kamera, beri ruang kepada kumpulan lain dan ikuti arahan petugas tentang kedudukan bergambar.",
-      "photo": "Untuk ilusi jeti rumah kongsi, rakam dari sudut yang ditunjukkan supaya garisan lukisan kelihatan bersambung.",
+      "tips": "Cas telefon atau kamera, beri ruang kepada kumpulan lain dan ikuti arahan petugas tentang kedudukan bergambar. Bawa telefon atau kamera yang masih mempunyai ruang simpanan. Hubungi +60 4 263 1628 sebelum membeli tiket jika perlu mengetahui laluan bertangga antara ruang.",
+      "photo": "Untuk ilusi jeti rumah kongsi, rakam dari sudut yang ditunjukkan supaya garisan lukisan kelihatan bersambung. Cuba tetapan lensa biasa sebelum menggunakan mod potret atau memotong gambar supaya tepi lukisan dapat dipadankan dengan seluruh komposisi.",
       "stay": "Menginap dekat Lebuh Penang atau Little India untuk berjalan antara muzium, tempat makan dan pesisir bandar lama.",
       "faq": [
         [
@@ -847,8 +989,15 @@
         [
           "Bagaimana jika gambar nampak rata?",
           "Kembali ke kedudukan kamera yang ditunjukkan dan gerakkan orang di dalam gambar sedikit sehingga adegan selari pada skrin."
+        ],
+        [
+          "Adegan mana sesuai untuk seorang pelawat?",
+          "Mulakan dengan adegan bertanda untuk seorang peserta dan minta petugas mengambil gambar dari tempat yang ditanda."
         ]
-      ]
+      ],
+      "history": "Foto arkib menunjukkan muzium sudah dibuka di Lebuh Penang pada 2015. Muzium mengetengahkan dua kumpulan imej, satu daripada kehidupan tempatan dan satu daripada budaya popular moden. Jeti rumah kongsi dan bas troli lama memperkenalkan dua sisi sejarah jalan Pulau Pinang.",
+      "architecture": "Cari tingkap melengkung di tingkat atas dan tiang lekap pada bangunan yang disesuaikan ini. Di dalam, ada lukisan rata yang kelihatan timbul hanya dari tanda kedudukan kamera, manakala adegan lain menggunakan objek dan bilik yang disusun seperti pentas.",
+      "observation": "Cuba adegan bas troli lama Pulau Pinang. Ambil satu gambar dari titik yang ditanda dan satu lagi dari sudut berlainan untuk melihat perbezaan antara ilusi dengan cara ia terhasil."
     },
     "zh": {
       "name": "槟城 3D 幻觉立体美术馆",
@@ -858,15 +1007,15 @@
       "highlights": "把肉眼看到的效果与手机预览作比较。在奇境场景，两位身高接近的人站好位置，镜头里就能拉开巨人与小人的反差。",
       "hours": "槟城旅游目录列明每天 09:00–18:00 开放，17:00 停止入场。",
       "fee": "馆方列出成人票持 MyKad RM18、无 MyKad RM28。4–12 岁儿童持 MyKad RM12、无 MyKad RM18。",
-      "transport": "导航到槟榔街 10 号。从土库街转入槟榔街，沿街找美术馆门面。",
-      "operator": "槟城 3D 幻觉立体美术馆运营团队",
+      "transport": "导航到槟榔街 10 号。从土库街转入槟榔街，沿街找美术馆门面。从小印度过来，核对槟榔街门牌和 Trick Art 招牌，可与市内其他错觉馆区分。",
+      "operator": "Fantastic 3D Art Sdn. Bhd.，馆舍门头标示的经营方",
       "route": [
         "先选一处本地场景，找准拍摄角度。",
-        "到透视房间，让两个人站不同位置比较效果。",
+        "到透视房间，让两个人站不同位置比较效果。可以交换入镜者与摄影者的角色，比较每个人站位对成像的影响。",
         "离馆前回看喜欢的照片，没对准的画面可以重拍。"
       ],
-      "tips": "提前给相机或手机充电，给其他游客留出过道，并按工作人员指示站位。",
-      "photo": "拍姓氏桥错觉画时，从提示位置取景，让画里的结构在画面上对齐。",
+      "tips": "提前给相机或手机充电，给其他游客留出过道，并按工作人员指示站位。给手机或相机留出存储空间。想弄清展区之间有哪些台阶，可在购票前致电 +60 4 263 1628。",
+      "photo": "拍姓氏桥错觉画时，从提示位置取景，让画里的结构在画面上对齐。先用手机普通镜头完整取景，再试人像模式或裁切，让画景边线充分对齐。",
       "stay": "住在槟榔街或小印度附近，博物馆、午饭和老城海滨都能步行串联。",
       "faq": [
         [
@@ -888,9 +1037,17 @@
         [
           "拍出来没有立体感怎么办？",
           "回到指定相机位置，微调人物站位，直到预览画面里的线条对齐。"
+        ],
+        [
+          "独自来时先选哪个布景？",
+          "从注明适合一人的场景开始，可请馆员站在标记机位帮忙拍。"
         ]
-      ]
-    }
+      ],
+      "history": "旧照片显示，这家馆在 2015 年已经于槟榔街营业。馆内并列两类布景，一类取材于槟城生活，另一类走现代流行题材。姓氏桥和老式无轨电车两个场景，可以用来认识槟城的旧街巷。",
+      "architecture": "从街上看改作展馆的老楼，留意楼上拱窗和立面壁柱。进门后，有些平面画从标记好的机位拍才显得向外凸出，有些则依靠实物和布置好的房间把游客纳入画面。",
+      "observation": "试试老式无轨电车场景。先在指定点拍一张，再换个角度拍一张，对照两张照片就能看出立体错觉怎样形成。"
+    },
+    "operatorSource": "https://1.bp.blogspot.com/-bquqqUzlmPU/VeUnixVzTuI/AAAAAAAATJw/2hAivebu79U/s1600/Photo%2B01.JPG"
   },
   {
     "slug": "batik-painting-museum",
@@ -904,15 +1061,15 @@
       "highlights": "Look closely at the edges of coloured areas. Wax keeps dye from reaching selected areas, so the boundaries and layered colours help explain the technique. Compare two works for differences in brushwork, outlines and fine crackle patterns.",
       "hours": "Tuesday–Saturday 10:00–18:00. Closed Sunday, Monday and public holidays as listed in the tourism map.",
       "fee": "Ask the museum for current admission and any group rates before arranging a group visit.",
-      "transport": "Approach along Lebuh Armenian from Lebuh Pantai and look for number 19. This is an indoor stop near the eastern end of the street.",
-      "operator": "Batik Painting Museum Penang visitor team",
+      "transport": "Approach along Lebuh Armenian from Lebuh Pantai and look for number 19. This is an indoor stop near the eastern end of the street. From the Clan Jetties, cross to the inland side of Pengkalan Weld at a designated crossing before walking toward Lebuh Armenian.",
+      "operator": "Batik Painting Museum Penang, founded by Dr Tan Chong Guan",
       "route": [
         "Start with the introductory works and identify the wax-resist lines.",
-        "Compare subject matter and colour across artists.",
+        "Compare subject matter and colour across artists. Move from an earlier work to a later one and look for changes in composition as well as colour.",
         "Return outside to see how the museum fits into the row of shophouses."
       ],
-      "tips": "Be prepared to spend time reading labels. Ask staff about photography before using your camera in the galleries.",
-      "photo": "Use the public pavement outside the entrance for a view of the museum within the shophouse row.",
+      "tips": "Be prepared to spend time reading labels. Ask staff about photography before using your camera in the galleries. Keep public holidays in mind when planning around the gallery. Ask before the visit if you need information about steps or space for a group.",
+      "photo": "Use the public pavement outside the entrance for a view of the museum within the shophouse row. If indoor photos are permitted, take a gallery-wide view and keep glare off the artwork instead of using flash.",
       "stay": "Stay near Armenian Street or Lebuh Pantai if you want to compare art and craft stops on the same walking circuit.",
       "faq": [
         [
@@ -934,8 +1091,15 @@
         [
           "What is nearby for a second stop?",
           "Cheah Kongsi is also on Lebuh Armenian, close enough for a separate courtyard visit."
+        ],
+        [
+          "What makes batik painting different from a stamped pattern?",
+          "Look for how artists place wax-resist lines and dyed areas to build an individual picture rather than repeating a motif across the cloth."
         ]
-      ]
+      ],
+      "history": "Founder Dr Tan Chong Guan introduced the museum to Penang Heritage Trust visitors in 2013. The collection traces the work of artists such as Chuah Thean Teng, who developed batik as a painting medium in Malaysia from the 1950s.",
+      "architecture": "On the gallery floor, look past the paintings to the long shape of the former shophouse. White display walls, floor tiles and exposed timber beams show how an old street building has been reused for art.",
+      "observation": "Compare a figurative scene with a more stylised work. Notice when a strong outline defines the subject and when softer colour or a fine crackle texture carries the composition instead."
     },
     "ms": {
       "name": "Muzium Lukisan Batik Pulau Pinang",
@@ -945,15 +1109,15 @@
       "highlights": "Perhatikan sempadan antara bidang warna. Lilin menghalang pewarna daripada memasuki bahagian tertentu, jadi sempadan dan lapisan warna membantu menerangkan teknik itu. Bandingkan dua karya untuk melihat perbezaan sapuan, garis luar dan retakan halus.",
       "hours": "Selasa–Sabtu, 10.00 pagi–6.00 petang. Tutup pada Ahad, Isnin dan cuti umum seperti disenaraikan pada peta pelancongan.",
       "fee": "Tanya pihak muzium tentang tiket masuk dan kadar rombongan sebelum mengatur kunjungan berkumpulan.",
-      "transport": "Masuk ke Lebuh Armenian dari Lebuh Pantai dan cari nombor 19. Muzium dalam bangunan ini terletak dekat hujung timur jalan.",
-      "operator": "Pasukan pelawat Muzium Lukisan Batik Pulau Pinang",
+      "transport": "Masuk ke Lebuh Armenian dari Lebuh Pantai dan cari nombor 19. Muzium dalam bangunan ini terletak dekat hujung timur jalan. Dari Jeti Rumah Kongsi, lintasi Pengkalan Weld di tempat yang ditetapkan sebelum berjalan menuju Lebuh Armenian.",
+      "operator": "Muzium Lukisan Batik Pulau Pinang, diasaskan oleh Dr Tan Chong Guan",
       "route": [
         "Lihat karya pengenalan dan cari garisan yang dibentuk oleh lilin.",
-        "Bandingkan subjek dan warna antara pelukis.",
+        "Bandingkan subjek dan warna antara pelukis. Bergerak daripada karya awal ke karya yang lebih baharu dan perhatikan perubahan komposisi serta warna.",
         "Kembali ke jalan untuk melihat kedudukan muzium dalam deretan rumah kedai."
       ],
-      "tips": "Luangkan masa membaca label. Tanya petugas sebelum menggunakan kamera di galeri.",
-      "photo": "Ambil gambar dari laluan awam di luar pintu supaya muzium kelihatan bersama deretan rumah kedai.",
+      "tips": "Luangkan masa membaca label. Tanya petugas sebelum menggunakan kamera di galeri. Ambil kira cuti umum ketika merancang lawatan ke galeri. Tanya terlebih dahulu jika perlu maklumat tentang tangga atau ruang untuk rombongan.",
+      "photo": "Ambil gambar dari laluan awam di luar pintu supaya muzium kelihatan bersama deretan rumah kedai. Jika fotografi dalam galeri dibenarkan, ambil gambar ruang keseluruhan dan jauhi silau pada karya tanpa menggunakan denyar.",
       "stay": "Menginap dekat Lebuh Armenian atau Lebuh Pantai untuk membandingkan hentian seni dan kraf dalam satu laluan berjalan.",
       "faq": [
         [
@@ -975,8 +1139,15 @@
         [
           "Di manakah hentian kedua yang dekat?",
           "Cheah Kongsi juga berada di Lebuh Armenian dan boleh dikunjungi secara berasingan untuk melihat lamannya."
+        ],
+        [
+          "Apakah beza lukisan batik dengan corak yang dicap?",
+          "Lihat cara pelukis menyusun garisan lilin dan kawasan berwarna untuk membina satu gambar yang tersendiri dan bukannya mengulang motif pada kain."
         ]
-      ]
+      ],
+      "history": "Pengasas Dr Tan Chong Guan memperkenalkan muzium kepada pelawat Persatuan Warisan Pulau Pinang pada 2013. Koleksinya menjejaki karya pelukis seperti Chuah Thean Teng yang mengembangkan batik sebagai medium lukisan di Malaysia sejak 1950-an.",
+      "architecture": "Di ruang galeri, perhatikan bentuk memanjang bekas rumah kedai di sebalik lukisan. Dinding pameran putih, jubin lantai dan gelegar kayu terbuka menunjukkan bagaimana bangunan lama digunakan semula untuk seni.",
+      "observation": "Bandingkan adegan berfigura dengan karya yang lebih bergaya. Lihat bila garis tegas membentuk subjek dan bila warna lembut atau tekstur retak halus menyusun komposisinya."
     },
     "zh": {
       "name": "槟城蜡染画博物馆",
@@ -986,15 +1157,15 @@
       "highlights": "靠近观察色块边缘。上蜡的区域挡住染料，因此轮廓和叠色里藏着工艺线索。选两件作品对照，看看笔触、边界和细裂纹有什么不同。",
       "hours": "星期二至星期六 10:00–18:00。旅游地图注明星期日、星期一及公共假日闭馆。",
       "fee": "团体到访前可向馆方询问当天门票和团体票种。",
-      "transport": "从土库街进入打铜仔街，到靠东端的 19 号。这是一处室内展馆。",
-      "operator": "槟城蜡染画博物馆参观团队",
+      "transport": "从土库街进入打铜仔街，到靠东端的 19 号。这是一处室内展馆。从姓氏桥过来，可在指定地点过海墘街，走向内陆一侧后再往打铜仔街。",
+      "operator": "槟城蜡染画博物馆，由 Dr Tan Chong Guan 创办",
       "route": [
         "读完引介后，从几幅作品入手找蜡留下的边线。",
-        "对照不同画家使用的题材和颜色。",
+        "对照不同画家使用的题材和颜色。从较早的一幅作品看到较晚的一幅，对照构图和色彩的变化。",
         "回到街上，看看博物馆嵌在整排老店屋中的位置。"
       ],
-      "tips": "预留阅读展签的时间。在展厅使用相机前先询问馆员。",
-      "photo": "站在入口外的公共人行道，可以把博物馆和成排的老店屋一起拍下来。",
+      "tips": "预留阅读展签的时间。在展厅使用相机前先询问馆员。排参观日期时记得避开公共假日。有楼梯通行或团队活动需求时，提前问馆内空间和动线。",
+      "photo": "站在入口外的公共人行道，可以把博物馆和成排的老店屋一起拍下来。若馆内允许拍照，可用不打闪光的全景表现展厅，同时避开画面反光。",
       "stay": "住在打铜仔街或土库街附近，可把艺术展览和工艺店串进同一条步行路线。",
       "faq": [
         [
@@ -1016,9 +1187,17 @@
         [
           "下一站去哪儿比较顺路？",
           "谢氏宗祠亦在打铜仔街，可另作一站看看宗祠庭院。"
+        ],
+        [
+          "蜡染画和盖印的布纹有什么区别？",
+          "找找画家如何用蜡线和染色区域组成一幅独立画面，再和按一定规律重复的布纹比较。"
         ]
-      ]
-    }
+      ],
+      "history": "创办人Dr Tan Chong Guan于 2013 年接待过槟城古迹信托会的参访团。馆藏追溯蔡天定等艺术家的创作，展示蜡染从 20 世纪 50 年代起在马来西亚如何发展为绘画媒介。",
+      "architecture": "看画时也可以环顾展厅，留意旧店屋狭长的平面。白色展墙、地砖和露出的木梁同处一室，能看见老建筑转作艺术空间的痕迹。",
+      "observation": "挑一幅有人物的作品，再找一幅较为写意的作品。看看有的画靠利落轮廓突出主题，有的则由柔和的色面和细小裂纹组织画面。"
+    },
+    "operatorSource": "https://pht.org.my/batik-painting-museum/"
   },
   {
     "slug": "teochew-puppet-opera-house",
@@ -1028,19 +1207,19 @@
       "name": "Teochew Puppet and Opera House",
       "area": "122 Lebuh Armenian, George Town",
       "tagline": "Meet the characters and craft behind Teochew performances",
-      "intro": "The house next to the Sun Yat Sen Museum presents Teochew glove puppetry and opera through costumes, stage props and instruments. Stand close enough to compare how a puppet and a full-size costume communicate a character’s role.",
-      "highlights": "The exhibits give you a way to recognise the craft when it appears at a temple festival, from headdresses and embroidery to the ways a performer moves a puppet by hand. Ask about a demonstration when planning your visit.",
+      "intro": "The house next to the Sun Yat Sen Museum presents Teochew iron-rod puppetry and opera through costumes, stage props and instruments. Stand close enough to compare how a puppet and a full-size costume communicate a character’s role.",
+      "highlights": "The exhibits give you a way to recognise the craft when it appears at a temple festival, from headdresses and embroidery to the ways a performer moves a puppet with slim rods. Ask about a demonstration when planning your visit.",
       "hours": "Thursday–Tuesday 09:00–17:00. Closed Wednesdays, according to the tourism directory.",
       "fee": "Contact the venue for gallery admission and any separately priced performance or workshop.",
-      "transport": "Walk toward the pocket park on Lebuh Armenian and look for number 122 and the sign reading 潮藝館.",
-      "operator": "Teochew Puppet and Opera House visitor team",
+      "transport": "Walk toward the pocket park on Lebuh Armenian and look for number 122 and the sign reading 潮藝館. The nearby pocket park makes a useful meeting point if your group arrives separately. Check for the 122 door before entering.",
+      "operator": "Teochew Puppet and Opera House, the arts and education organiser based at Mor Hun Villa",
       "route": [
         "Locate the museum doorway at 122 Lebuh Armenian.",
-        "Compare the glove puppets with full-sized costume and prop displays.",
+        "Compare the iron-rod puppets with full-sized costume and prop displays. Find a puppet’s control rods first, then look at the operatic garment that goes with a comparable stage role.",
         "Ask about upcoming demonstrations before returning to the street."
       ],
-      "tips": "Check demonstration dates before arranging your day around a performance. Ask permission before photographing inside.",
-      "photo": "At the entrance, use the shophouse frontage and the 潮藝館 sign to identify the site in a photo.",
+      "tips": "Check demonstration dates before arranging your day around a performance. Ask permission before photographing inside. If a demonstration matters to your visit, ring +60 11 1315 8477 for the time and whether to book. Gallery hours and performance times are separate.",
+      "photo": "At the entrance, use the shophouse frontage and the 潮藝館 sign to identify the site in a photo. Include the painted or tiled panels below the sign for a closer detail where the pavement allows.",
       "stay": "Stay near Lebuh Armenian or Lebuh Acheh to combine this visit with local heritage houses and food stops on foot.",
       "faq": [
         [
@@ -1048,8 +1227,8 @@
           "The exhibits are the usual visit. Demonstrations or performances depend on the schedule, so contact the venue first."
         ],
         [
-          "What is a glove puppet?",
-          "The performer puts a hand inside the puppet to control its head and arms."
+          "How does an iron-rod puppet move?",
+          "A performer uses thin rods attached to the figure so its gestures can be seen from the audience."
         ],
         [
           "How long should I plan?",
@@ -1062,26 +1241,33 @@
         [
           "What should I show a child first?",
           "Compare a puppet’s headpiece with a costume worn by a performer, then ask which details tell you about the character."
+        ],
+        [
+          "Can I see puppets and opera costumes on the same visit?",
+          "Yes. Use one character type as a comparison and look at how its clothing changes between a small puppet and a live performer."
         ]
-      ]
+      ],
+      "history": "The Teochew Puppet and Opera House was established in 2014. It is based at Mor Hun Villa, a clubhouse made available to the local Teochew community after businessman Lim Lian Teng acquired the property in 1930.",
+      "architecture": "Find the Mor Hun Villa sign and the older shophouse details around its entrance as you arrive. The indoor displays use the clubhouse rooms to bring costumes, instruments, props and puppets into the same visit.",
+      "observation": "Teochew iron-rod puppetry uses slender rods to animate the figure. Look at the puppets’ limbs and their connection points, then compare the puppets’ costumes with garments used by live opera performers."
     },
     "ms": {
       "name": "Rumah Boneka dan Opera Teochew",
       "area": "122 Lebuh Armenian, George Town",
       "tagline": "Kenali watak dan pertukangan di sebalik persembahan Teochew",
-      "intro": "Rumah di sebelah Muzium Sun Yat Sen memperkenalkan boneka sarung tangan dan opera Teochew melalui kostum, peralatan pentas serta alat muzik. Perhatikan bagaimana boneka dan kostum bersaiz sebenar menggambarkan peranan sesuatu watak.",
-      "highlights": "Pameran membantu anda mengenali seni ini apabila melihatnya di pesta kuil, daripada hiasan kepala dan sulaman hingga gerak tangan pemain boneka. Tanya tentang demonstrasi ketika merancang lawatan.",
+      "intro": "Rumah di sebelah Muzium Sun Yat Sen memperkenalkan boneka rod besi dan opera Teochew melalui kostum, peralatan pentas serta alat muzik. Perhatikan bagaimana boneka dan kostum bersaiz sebenar menggambarkan peranan sesuatu watak.",
+      "highlights": "Pameran membantu anda mengenali seni ini apabila melihatnya di pesta kuil, daripada hiasan kepala dan sulaman hingga gerak rod di tangan pemain boneka. Tanya tentang demonstrasi ketika merancang lawatan.",
       "hours": "Khamis–Selasa, 9.00 pagi–5.00 petang. Tutup pada Rabu menurut direktori pelancongan.",
       "fee": "Hubungi pengendali untuk tiket galeri serta persembahan atau bengkel yang berharga berasingan.",
-      "transport": "Berjalan ke arah taman kecil di Lebuh Armenian dan cari nombor 122 serta papan tanda 潮藝館.",
-      "operator": "Pasukan pelawat Rumah Boneka dan Opera Teochew",
+      "transport": "Berjalan ke arah taman kecil di Lebuh Armenian dan cari nombor 122 serta papan tanda 潮藝館. Taman kecil berhampiran sesuai untuk bertemu jika ahli rombongan tiba berasingan. Cari pintu nombor 122 sebelum masuk.",
+      "operator": "Rumah Boneka dan Opera Teochew, penganjur seni dan pendidikan yang berpusat di Mor Hun Villa",
       "route": [
         "Cari pintu muzium di 122 Lebuh Armenian.",
-        "Bandingkan boneka sarung tangan dengan kostum dan peralatan bersaiz sebenar.",
+        "Bandingkan boneka rod besi dengan kostum dan peralatan bersaiz sebenar. Cari rod kawalan boneka dahulu, kemudian lihat pakaian opera watak yang sebanding.",
         "Tanya tentang demonstrasi akan datang sebelum kembali ke jalan."
       ],
-      "tips": "Semak jadual demonstrasi sebelum merancang hari berdasarkan persembahan. Minta izin sebelum mengambil gambar di dalam.",
-      "photo": "Di pintu masuk, rakam fasad rumah kedai bersama papan tanda 潮藝館 supaya lokasinya jelas.",
+      "tips": "Semak jadual demonstrasi sebelum merancang hari berdasarkan persembahan. Minta izin sebelum mengambil gambar di dalam. Jika mahu melihat demonstrasi, hubungi +60 11 1315 8477 untuk waktu dan tempahan. Waktu galeri dan persembahan berasingan.",
+      "photo": "Di pintu masuk, rakam fasad rumah kedai bersama papan tanda 潮藝館 supaya lokasinya jelas. Masukkan panel bercat atau berjubin di bawah papan tanda untuk gambar dekat jika laluan pejalan kaki mengizinkan.",
       "stay": "Menginap dekat Lebuh Armenian atau Lebuh Acheh untuk mengunjungi rumah warisan dan tempat makan sekitarnya dengan berjalan kaki.",
       "faq": [
         [
@@ -1089,8 +1275,8 @@
           "Lawatan biasa meliputi pameran. Hubungi pengendali kerana demonstrasi atau persembahan mengikut jadual."
         ],
         [
-          "Apakah boneka sarung tangan?",
-          "Pemain memasukkan tangan ke dalam boneka untuk menggerakkan kepala dan lengannya."
+          "Bagaimanakah boneka rod besi bergerak?",
+          "Pemain menggerakkan rod halus yang disambung pada boneka supaya gerak-gerinya dapat dilihat penonton."
         ],
         [
           "Berapa lama perlu dirancang?",
@@ -1103,26 +1289,33 @@
         [
           "Apa yang sesuai ditunjukkan kepada kanak-kanak dahulu?",
           "Bandingkan hiasan kepala boneka dengan kostum pelakon, kemudian tanya perincian mana yang menerangkan watak itu."
+        ],
+        [
+          "Bolehkah melihat boneka dan kostum opera dalam lawatan yang sama?",
+          "Boleh. Pilih satu jenis watak dan bandingkan bagaimana pakaiannya berubah antara boneka kecil dengan pelakon di pentas."
         ]
-      ]
+      ],
+      "history": "Rumah Boneka dan Opera Teochew ditubuhkan pada 2014. Ia berpusat di Mor Hun Villa, rumah kelab masyarakat Teochew yang disediakan selepas ahli perniagaan Lim Lian Teng memperoleh bangunan itu pada 1930.",
+      "architecture": "Cari papan tanda Mor Hun Villa dan perincian rumah kedai lama di sekitar pintu masuk. Ruang rumah kelab kini menghimpunkan kostum, alat muzik, peralatan pentas dan boneka dalam satu lawatan.",
+      "observation": "Boneka Teochew digerakkan menggunakan rod besi halus. Perhatikan anggota boneka dan sambungan rod, kemudian bandingkan pakaian boneka dengan kostum yang dipakai pelakon opera."
     },
     "zh": {
       "name": "潮艺馆（潮州木偶与戏曲馆）",
       "area": "乔治市打铜仔街（Lebuh Armenian）122 号",
-      "tagline": "从掌中木偶到戏服，看潮州戏怎样演",
-      "intro": "孙中山博物馆隔壁这座老屋，用戏服、道具和乐器介绍潮州戏及掌中木偶。把木偶和真人穿的戏服放在一起比较，会发现它们都用醒目的细节表现角色身份。",
-      "highlights": "从头饰和刺绣到表演者用手操纵木偶的动作，展品让人在庙会遇到演出时更容易看懂。想看现场演示，可以提前向馆方询问场次。",
+      "tagline": "从铁枝木偶到戏服，看潮州戏怎样演",
+      "intro": "孙中山博物馆隔壁这座老屋，用戏服、道具和乐器介绍潮州戏及铁枝木偶。把木偶和真人穿的戏服放在一起比较，会发现它们都用醒目的细节表现角色身份。",
+      "highlights": "从头饰和刺绣到表演者用细铁杆操纵木偶的动作，展品让人在庙会遇到演出时更容易看懂。想看现场演示，可以提前向馆方询问场次。",
       "hours": "槟城旅游目录列明星期四至下星期二，09:00–17:00 开放，星期三闭馆。",
       "fee": "入馆票及另行售票的演出或工坊，向馆方咨询。",
-      "transport": "沿打铜仔街往街角小公园走，找 122 号及写有「潮艺馆」的招牌。",
-      "operator": "潮艺馆参观团队",
+      "transport": "沿打铜仔街往街角小公园走，找 122 号及写有「潮艺馆」的招牌。同行者分开抵达时可先在附近的小公园集合。入场前核对 122 号。",
+      "operator": "潮艺馆，以慕韩别墅为基地的演艺传承与教育机构",
       "route": [
         "找到打铜仔街 122 号入口。",
-        "对照掌中木偶、真人戏服和舞台道具。",
+        "对照铁枝木偶、真人戏服和舞台道具。先找一件木偶的操纵铁枝，再去看相似行当的真人戏服。",
         "离开前问问馆员近期是否有演示场次。"
       ],
-      "tips": "若专程看演出，出发前先对好场次。馆内拍摄前问馆方。",
-      "photo": "在入口处把老店屋立面与「潮艺馆」招牌拍进同一画面。",
+      "tips": "若专程看演出，出发前先对好场次。馆内拍摄前问馆方。专程看演示可拨 +60 11 1315 8477，问清时间和预约办法。展厅开放时间与演出场次分别安排。",
+      "photo": "在入口处把老店屋立面与「潮艺馆」招牌拍进同一画面。人行道有空间时，可以靠近拍招牌下方的彩绘或花砖细节。",
       "stay": "住在打铜仔街或亚贵街附近，便于步行串联老宅、潮艺馆和小吃。",
       "faq": [
         [
@@ -1130,8 +1323,8 @@
           "普通到访以展览为主。演示和演出按场次安排，可先联系馆方。"
         ],
         [
-          "什么是掌中木偶？",
-          "表演者将手伸入偶身来控制木偶的头和手臂。"
+          "铁枝木偶是怎样活动的？",
+          "表演者操纵连在偶身的细杆，让台下观众看见木偶的动作。"
         ],
         [
           "要留多久？",
@@ -1144,9 +1337,17 @@
         [
           "陪孩子先看什么？",
           "先把木偶头饰和真人戏服对照，请孩子从细节里猜一猜人物身份。"
+        ],
+        [
+          "一次参观能看到木偶和真人戏服吗？",
+          "可以。挑一种相似的角色，对照小木偶和舞台演员的服饰处理。"
         ]
-      ]
-    }
+      ],
+      "history": "潮艺馆成立于 2014 年，设于慕韩别墅。1930 年，潮商林连登购入现址，此后将建筑提供给槟城潮人社群作为慕韩别墅的会所。",
+      "architecture": "到门口可以找「慕韩别墅」招牌，顺带看看入口周边的旧店屋细节。展览沿用会所房间，把服装、乐器、舞台道具和木偶放在同一条参观动线上。",
+      "observation": "潮州铁枝木偶由细长铁枝操控。留意木偶四肢与铁枝的连接位置，再把偶身衣饰与真人潮剧演员穿的戏服比较。"
+    },
+    "operatorSource": "https://teochewpuppet.com/moved-to-life-2026/about/?lang=en"
   },
   {
     "slug": "ghost-museum",
@@ -1160,15 +1361,15 @@
       "highlights": "The museum gives you a compact introduction to characters that appear in local stories. Their staged lighting and sets make it a very different experience from the ceramics, archives and historic interiors elsewhere in the heritage district.",
       "hours": "Daily 10:00–19:00 according to Penang’s tourism map.",
       "fee": "Paid admission. Contact the venue on +60 4 261 2352 or ask at the counter for age-based rates.",
-      "transport": "Navigate to 57 Lebuh Melayu. If walking from Lebuh Armenian, head south toward Lebuh Acheh, then continue to Lebuh Melayu.",
-      "operator": "Ghost Museum Penang visitor team",
+      "transport": "Navigate to 57 Lebuh Melayu. If walking from Lebuh Armenian, head south toward Lebuh Acheh, then continue to Lebuh Melayu. From Lebuh Pantai, follow the inland side streets to Lebuh Melayu and check number 57, particularly if your map offers several similarly named attractions.",
+      "operator": "Ghost Museum Penang, a privately operated museum",
       "route": [
         "Read the introduction before entering the themed displays.",
-        "Compare the Pontianak, Toyol and Orang Minyak accounts in the exhibits.",
+        "Compare the Pontianak, Toyol and Orang Minyak accounts in the exhibits. Read at least one story label before stepping into its staged setting so you can connect the props to the folklore.",
         "Return to the street and choose a quieter heritage stop or a food break."
       ],
-      "tips": "Dark scenes and horror imagery can unsettle younger visitors. Ask staff about the route if anyone in your group is sensitive to those effects.",
-      "photo": "At a permitted set, use an existing light source for a portrait and keep the route clear.",
+      "tips": "Dark scenes and horror imagery can unsettle younger visitors. Ask staff about the route if anyone in your group is sensitive to those effects. Leave this stop flexible if travelling with someone who is unsure about dark rooms. When you arrive, ask the desk about the sequence of rooms and where to wait outside if needed.",
+      "photo": "At a permitted set, use an existing light source for a portrait and keep the route clear. A still portrait in an adequately lit spot is easier to capture than a moving pose in the darkest displays.",
       "stay": "Pick accommodation near Lebuh Melayu or the adjoining heritage streets for a short indoor stop between longer walks.",
       "faq": [
         [
@@ -1190,8 +1391,15 @@
         [
           "Which street should I enter in a ride-hailing app?",
           "Use 57 Lebuh Melayu in George Town to reach the right door."
+        ],
+        [
+          "Can part of our group skip this stop?",
+          "Yes. Agree on a later meeting point on Lebuh Melayu or plan a street and food stop while the rest of the group goes inside."
         ]
-      ]
+      ],
+      "history": "The privately run Ghost Museum opened in 2015, in the same period as other themed museums that broadened George Town’s visitor mix. It chose local legends as its subject and presents them through staged scenes and explanatory displays.",
+      "architecture": "Before entering, look at the narrow shophouse frontage under the sign on Lebuh Melayu. Inside, room-scale sets and low lighting change as visitors move from story to story.",
+      "observation": "Pick one figure and read its label before looking at the set. Then compare it with another figure’s setting to see how lighting, costume and props differentiate one local story from another."
     },
     "ms": {
       "name": "Muzium Hantu Pulau Pinang",
@@ -1201,15 +1409,15 @@
       "highlights": "Muzium memperkenalkan watak yang sering muncul dalam cerita tempatan. Pencahayaan dan latar pentas memberi suasana yang berbeza daripada seramik, arkib dan ruang sejarah di sekitar kawasan warisan.",
       "hours": "Setiap hari 10.00 pagi–7.00 petang menurut peta pelancongan Pulau Pinang.",
       "fee": "Kemasukan berbayar. Hubungi muzium di +60 4 261 2352 atau tanya kadar mengikut umur di kaunter.",
-      "transport": "Tetapkan destinasi 57 Lebuh Melayu. Dari Lebuh Armenian, berjalan ke selatan melalui Lebuh Acheh, kemudian terus ke Lebuh Melayu.",
-      "operator": "Pasukan pelawat Muzium Hantu Pulau Pinang",
+      "transport": "Tetapkan destinasi 57 Lebuh Melayu. Dari Lebuh Armenian, berjalan ke selatan melalui Lebuh Acheh, kemudian terus ke Lebuh Melayu. Dari Lebuh Pantai, ikut jalan ke arah darat hingga Lebuh Melayu dan semak nombor 57, terutama jika peta menyenaraikan beberapa tarikan bernama hampir sama.",
+      "operator": "Muzium Hantu Pulau Pinang, muzium kendalian swasta",
       "route": [
         "Baca pengenalan sebelum masuk ke ruang bertema.",
-        "Bandingkan kisah Pontianak, Toyol dan Orang Minyak dalam pameran.",
+        "Bandingkan kisah Pontianak, Toyol dan Orang Minyak dalam pameran. Baca sekurang-kurangnya satu label cerita sebelum masuk ke latar supaya peralatan pentas dapat dikaitkan dengan cerita rakyat.",
         "Kembali ke jalan untuk singgah makan atau mengunjungi tapak warisan yang lebih tenang."
       ],
-      "tips": "Latar gelap dan imej seram boleh membuat anak kecil kurang selesa. Tanya petugas tentang laluan jika ada ahli kumpulan yang sensitif.",
-      "photo": "Di set yang membenarkan foto, manfaatkan cahaya sedia ada untuk potret dan pastikan lorong tidak dihalang.",
+      "tips": "Latar gelap dan imej seram boleh membuat anak kecil kurang selesa. Tanya petugas tentang laluan jika ada ahli kumpulan yang sensitif. Jadikan hentian ini fleksibel jika ada teman yang kurang selesa dengan bilik gelap. Tanya petugas tentang urutan ruang dan tempat menunggu di luar jika perlu.",
+      "photo": "Di set yang membenarkan foto, manfaatkan cahaya sedia ada untuk potret dan pastikan lorong tidak dihalang. Potret pegun di tempat yang cukup cahaya lebih mudah dirakam daripada aksi bergerak dalam ruang paling gelap.",
       "stay": "Menginap di sekitar Lebuh Melayu atau jalan warisan bersebelahan untuk menyelitkan lawatan dalam bangunan antara perjalanan berjalan kaki yang lebih panjang.",
       "faq": [
         [
@@ -1231,8 +1439,15 @@
         [
           "Apakah alamat untuk aplikasi e-panggilan?",
           "Gunakan 57 Lebuh Melayu, George Town, untuk sampai ke pintu yang betul."
+        ],
+        [
+          "Bolehkah sebahagian rombongan melangkau hentian ini?",
+          "Boleh. Aturkan tempat bertemu di Lebuh Melayu atau rancang singgah makan sementara yang lain masuk."
         ]
-      ]
+      ],
+      "history": "Muzium Hantu ialah muzium swasta yang dibuka pada 2015, ketika muzium bertema mula menambah pilihan lawatan di George Town. Muzium menumpukan legenda tempatan melalui latar pentas dan pameran penerangan.",
+      "architecture": "Sebelum masuk, lihat muka rumah kedai yang sempit di bawah papan tanda Lebuh Melayu. Di dalam, latar bersaiz bilik dan pencahayaan rendah berubah apabila pelawat bergerak dari satu kisah ke kisah seterusnya.",
+      "observation": "Pilih satu watak dan baca labelnya sebelum melihat latar. Kemudian bandingkan dengan watak lain untuk melihat bagaimana cahaya, pakaian dan peralatan pentas membezakan dua cerita tempatan."
     },
     "zh": {
       "name": "槟城鬼怪博物馆",
@@ -1242,15 +1457,15 @@
       "highlights": "这里适合快速认识本地传说中的人物。灯光和舞台式布景，与老城区其他场馆里的瓷器、档案和老屋陈设有很不一样的参观感受。",
       "hours": "槟城旅游地图列明每天 10:00–19:00 开放。",
       "fee": "入场收费。可拨打 +60 4 261 2352 或到柜台查各年龄票种。",
-      "transport": "导航到马来街 57 号。从打铜仔街步行，可向南经亚贵街继续走到马来街。",
-      "operator": "槟城鬼怪博物馆运营团队",
+      "transport": "导航到马来街 57 号。从打铜仔街步行，可向南经亚贵街继续走到马来街。从土库街走向内陆一侧再转马来街，尤其当地图出现几个相似馆名时，核对门牌 57 号。",
+      "operator": "槟城鬼怪博物馆，私人运营博物馆",
       "route": [
         "入场先读引介，再进主题展区。",
-        "对照展览中女妖、养小鬼及油人的不同说法。",
+        "对照展览中女妖、养小鬼及油人的不同说法。先读至少一段故事展签，再走进对应布景，便于把道具和传说联系起来。",
         "回到街上，安排较安静的古迹参观或吃点东西。"
       ],
-      "tips": "暗光与恐怖布景可能让年龄小的孩子不舒服。同行有人对这类场景敏感时，可先问工作人员参观路线。",
-      "photo": "在允许拍摄的布景旁，利用原有灯光拍人像，给其他游客留出过道。",
+      "tips": "暗光与恐怖布景可能让年龄小的孩子不舒服。同行有人对这类场景敏感时，可先问工作人员参观路线。同行有人对暗室敏感，可把这一站留作机动安排。抵达后先问前台各房间的顺序，以及需要时可在哪儿等候。",
+      "photo": "在允许拍摄的布景旁，利用原有灯光拍人像，给其他游客留出过道。选光线稍足的位置拍静止人像，比在最暗的展区抓拍好控制。",
       "stay": "住在马来街或附近老街，可在两段步行游览之间安排这个室内景点。",
       "faq": [
         [
@@ -1272,8 +1487,16 @@
         [
           "叫车时填什么地址？",
           "填乔治市马来街 57 号，到馆门口下车。"
+        ],
+        [
+          "同行有人不想进馆，可以分开走吗？",
+          "可以。约好稍后在马来街集合，等候的人也可以先在附近逛街或找小吃。"
         ]
-      ]
-    }
+      ],
+      "history": "这家私人博物馆于 2015 年开业，与乔治市一批新兴主题馆同期出现，为老城区增加不同类型的室内游览点。馆方把当地传说编成布景，并配展签讲述人物来历。",
+      "architecture": "入场前看一下马来街招牌下较窄的老店屋门面。建筑内的展区以房间布景和低照度灯光划分，走过一道门，讲述的鬼怪和氛围就会改变。",
+      "observation": "挑一个人物先读展签再看布景，然后同另一位人物的场景比较。灯光、服饰和道具各自怎样变化，能帮助分清原本不熟悉的故事。"
+    },
+    "operatorSource": "https://mail.planningmalaysia.org/index.php/pmj/article/download/798/599/1496#page=169"
   }
 ]

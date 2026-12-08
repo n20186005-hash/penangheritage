@@ -98,9 +98,9 @@ export const content: PageContent = {
     title2: 'where to?',
     body: 'Use George Town as a starting point. These nearby attractions are easy to combine depending on your energy and the weather.',
     items: [
-      { title: 'Fort Cornwallis', text: 'A coastal fort for understanding the colonial beginnings of Penang.' },
-      { title: 'Clan Jetties', text: 'A stilt-house community with views across the Straits of Malacca.' },
-      { title: 'Little India', text: 'Spices, textiles, music and temples on a vibrant street.' }
+      { slug: 'fort-cornwallis', title: 'Fort Cornwallis', text: 'A coastal fort for understanding the colonial beginnings of Penang.' },
+      { slug: 'clan-jetties', title: 'Clan Jetties', text: 'A stilt-house community with views across the Straits of Malacca.' },
+      { slug: 'little-india', title: 'Little India', text: 'Spices, textiles, music and temples on a vibrant street.' }
     ],
     note: 'If time allows, combine with the Penang hill foothills or Batu Ferringhi beach for a full-day trip.'
   },

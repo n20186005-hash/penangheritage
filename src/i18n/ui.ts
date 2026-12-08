@@ -18,7 +18,7 @@ export interface HistoryItem { title: string; text: string }
 export interface RouteCard { title: string; tag: string; text: string; image: string }
 export interface PracticalItem { title: string; html: string }
 export interface FaqItem { q: string; a: string }
-export interface NearbyItem { title: string; text: string }
+export interface NearbyItem { slug: string; title: string; text: string }
 
 export interface PageContent {
   meta: {

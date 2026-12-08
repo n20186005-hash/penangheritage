@@ -98,9 +98,9 @@ export const content: PageContent = {
     title2: '去哪儿？',
     body: '以乔治市为起点。以下周边景点可按精力与天气灵活搭配。',
     items: [
-      { title: '康华丽斯堡', text: '滨海古堡，了解槟城殖民历史的起点。' },
-      { title: '姓氏桥', text: '水上民居社群，望马六甲海峡。' },
-      { title: '小印度', text: '香料、布料、音乐与庙宇交织的活力街巷。' }
+      { slug: 'fort-cornwallis', title: '康华丽斯堡', text: '滨海古堡，了解槟城殖民历史的起点。' },
+      { slug: 'clan-jetties', title: '姓氏桥', text: '水上民居社群，望马六甲海峡。' },
+      { slug: 'little-india', title: '小印度', text: '香料、布料、音乐与庙宇交织的活力街巷。' }
     ],
     note: '时间允许的话，可搭配槟城山脚或峇都丁宜海滩，凑成一整天的行程。'
   },

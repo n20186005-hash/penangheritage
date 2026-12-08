@@ -98,9 +98,9 @@ export const content: PageContent = {
     title2: 'ke mana?',
     body: 'Gunakan George Town sebagai titik mula. Tarikan berdekatan ini mudah digabungkan mengikut tenaga dan cuaca.',
     items: [
-      { title: 'Fort Cornwallis', text: 'Kubu pesisir untuk memahami permulaan kolonial Pulau Pinang.' },
-      { title: 'Clan Jetties', text: 'Komuniti rumah air dengan pemandangan Selat Melaka.' },
-      { title: 'Little India', text: 'Rempah, tekstil, muzik dan kuil di jalan yang meriah.' }
+      { slug: 'fort-cornwallis', title: 'Fort Cornwallis', text: 'Kubu pesisir untuk memahami permulaan kolonial Pulau Pinang.' },
+      { slug: 'clan-jetties', title: 'Clan Jetties', text: 'Komuniti rumah air dengan pemandangan Selat Melaka.' },
+      { slug: 'little-india', title: 'Little India', text: 'Rempah, tekstil, muzik dan kuil di jalan yang meriah.' }
     ],
     note: 'Jika masa mengizinkan, gabungkan dengan kaki bukit Penang atau pantai Batu Ferringhi untuk perjalanan sehari penuh.'
   },

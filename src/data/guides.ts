@@ -3,6 +3,7 @@ import culture from './guide-culture.json';
 import museums from './guide-museums.json';
 import streets from './guide-streets.json';
 import photos from './guide-photos.json';
+import extraPhotos from './guide-photo-extras.json';
 
 interface LocalGuide {
   name: string;
@@ -10,6 +11,9 @@ interface LocalGuide {
   tagline: string;
   intro: string;
   highlights: string;
+  history: string;
+  architecture: string;
+  observation: string;
   hours: string;
   fee: string;
   transport: string;
@@ -25,6 +29,7 @@ interface GuidePhoto {
   src: string;
   source: string;
   credit?: string;
+  caption?: Record<Lang, string>;
 }
 
 export type Guide = Record<Lang, LocalGuide> & {
@@ -32,12 +37,16 @@ export type Guide = Record<Lang, LocalGuide> & {
   mapName: string;
   source: string;
   rating?: { value: number; count: number; date: string; url: string };
+  operatorSource?: string;
+  heritageSource?: string;
   image?: GuidePhoto;
+  extraPhotos?: GuidePhoto[];
 };
 
 const imageBySlug: Record<string, GuidePhoto> = photos;
+const extrasBySlug: Record<string, GuidePhoto[]> = extraPhotos;
 export const guideGroups: Guide[][] = [culture, museums, streets].map((group: Guide[]) =>
-  group.map((guide) => ({ ...guide, image: imageBySlug[guide.slug] }))
+  group.map((guide) => ({ ...guide, image: imageBySlug[guide.slug], extraPhotos: extrasBySlug[guide.slug] }))
 );
 export const guides = guideGroups.flat();
 
@@ -47,4 +56,8 @@ export function guidePath(lang: Lang, slug?: string) {
 
 export function guideMap(guide: Guide) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.mapName)}`;
+}
+
+export function guideDirections(guide: Guide) {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(guide.mapName)}&dir_action=navigate`;
 }

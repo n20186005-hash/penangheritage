@@ -1,4 +1,5 @@
 ---
+import { guidePath } from '../data/guides';
 import { languages, languagesList, defaultLang, pathForLang, type Lang, type PageContent } from '../i18n/ui';
 
 interface Props {
@@ -59,7 +60,7 @@ const touristJson = guide ? (guide.attraction ? {
   hasMap: mapsUrl,
   publicAccess: true,
   touristType: ['Culture', 'Sightseeing'],
-  includesAttraction: content.nearby.items.map((x) => ({ '@type': 'TouristAttraction', name: x.title, description: x.text }))
+  includesAttraction: content.nearby.items.map((x) => ({ '@type': 'TouristAttraction', name: x.title, description: x.text, url: `${siteUrl}${guidePath(lang, x.slug)}` }))
 };
 const faqJson = guide && !guide.attraction ? null : {
   '@context': 'https://schema.org',
