@@ -50,6 +50,7 @@ interface GuideRating {
 export type Guide = Record<Lang, LocalGuide> & {
   slug: string;
   mapName: string;
+  mapPlaceId?: string;
   source: string;
   rating?: GuideRating;
   operatorSource?: string;
@@ -71,13 +72,13 @@ export function guidePath(lang: Lang, slug?: string) {
 }
 
 export function guideMap(guide: Guide) {
-  return guide.rating?.directGoogleMaps
-    ? guide.rating.url
-    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.mapName)}`;
+  if (guide.rating?.directGoogleMaps) return guide.rating.url;
+  const exactPlace = guide.mapPlaceId ? `&query_place_id=${encodeURIComponent(guide.mapPlaceId)}` : '';
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.mapName)}${exactPlace}`;
 }
 
 export function guideDirections(guide: Guide) {
-  const placeId = guide.rating?.placeId;
+  const placeId = guide.rating?.placeId ?? guide.mapPlaceId;
   const exactPlace = placeId ? `&destination_place_id=${encodeURIComponent(placeId)}` : '';
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(guide.mapName)}${exactPlace}&dir_action=navigate`;
 }

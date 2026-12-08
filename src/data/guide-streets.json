@@ -1,6 +1,7 @@
 [
   {
     "slug": "esplanade",
+    "mapPlaceId": "ChIJpwSxS4_DSjARF_Hnkg2uEAk",
     "mapName": "Esplanade Padang Kota Lama George Town Penang",
     "source": "https://mypenang.gov.my/uploads/downloads/Penang-Tourist-Map-ENG_.pdf#page=1",
     "en": {
@@ -886,6 +887,7 @@
   },
   {
     "slug": "armenian-street",
+    "mapPlaceId": "ChIJ6WlhIJLDSjARDhFROLx9zqQ",
     "mapName": "Armenian Street Lebuh Armenian George Town Penang",
     "source": "https://mypenang.gov.my/view_directory.php?id=THVMRHBRb2V2ODlQc3hRTEkvalB4QT09",
     "en": {
