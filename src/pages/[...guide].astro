@@ -1,0 +1,198 @@
+---
+import '../styles.css';
+import Head from '../components/Head.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { guideGroups, guideMap, guidePath, guides, type Guide } from '../data/guides';
+import { content as en } from '../i18n/en';
+import { content as ms } from '../i18n/ms';
+import { content as zh } from '../i18n/zh';
+import { guideLabels } from '../i18n/guides';
+import { languages, languagesList, pathForLang, type Lang } from '../i18n/ui';
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) =>
+    [undefined, ...guides].map((guide) => ({
+      params: { guide: guidePath(lang, guide?.slug).slice(1, -1) },
+      props: { lang, guide }
+    }))
+  );
+}
+
+interface Props {
+  lang: Lang;
+  guide?: Guide;
+}
+
+const { lang, guide } = Astro.props;
+const content = { ms, en, zh }[lang];
+const labels = guideLabels[lang];
+const place = guide?.[lang];
+const name = place?.name ?? labels.index;
+const description = place ? place.tagline : labels.indexIntro;
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || '';
+const map = guide && guideMap(guide);
+const rating = guide?.rating;
+const pathFor = (locale: Lang) => guidePath(locale, guide?.slug);
+const related = guideGroups
+  .find((group) => group.some((item) => item.slug === guide?.slug))
+  ?.filter((item) => item.slug !== guide?.slug)
+  .slice(0, 3) ?? [];
+const details = place ? [
+  [labels.area, place.area],
+  [labels.hours, place.hours],
+  [labels.fee, place.fee],
+  [labels.transport, place.transport]
+] : [];
+const sections = place ? [
+  [labels.highlights, place.highlights],
+  [labels.tips, place.tips],
+  [labels.photo, place.photo],
+  [labels.stay, place.stay]
+] : [];
+const number = new Intl.NumberFormat(languages[lang].htmlLang);
+---
+<Head content={content} lang={lang} siteUrl={siteUrl} pathname={pathFor(lang)} guide={{
+  name, description, siteName: labels.home, pathFor, image: guide?.image?.src,
+  attraction: place && guide && map ? { address: place.area, map, faq: place.faq } : undefined
+}}>
+<body>
+  <header class="topbar guide-topbar">
+    <a class="brand" href={pathForLang(lang)}>
+      <span class="brand-mark">GT</span>
+      <span>{content.header.brandTop}<br/><b>{content.header.brandBottom}</b></span>
+    </a>
+    <div class="topbar-right">
+      {guide && <a class="guide-index-link" href={guidePath(lang)}>{labels.index}</a>}
+      <nav class="lang-switch" aria-label="Language · Bahasa · 语言">
+        {languagesList.map((locale) => <a href={pathFor(locale)} lang={languages[locale].htmlLang} class:list={{ active: locale === lang }} aria-current={locale === lang ? 'page' : undefined}>{languages[locale].short}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main class="guide">
+    {place && guide ? (
+      <Fragment>
+        <section class:list={['hero', 'guide-hero', { 'guide-hero-text': !guide.image }]}>
+          <div class="hero-copy">
+            <p class="eyebrow">{place.area}</p>
+            <h1>{name}</h1>
+            <p class="lede">{place.tagline}</p>
+            <p>{place.hours}</p>
+            {rating && <p><a href={rating.url}>{number.format(rating.value)} / 5 · {number.format(rating.count)} · Google Maps</a> · <time datetime={rating.date}>{rating.date}</time></p>}
+            <div class="hero-actions"><a class="button dark" href={map}>{labels.map} ↗</a></div>
+          </div>
+          {guide.image && (
+            <figure class="hero-image">
+              <img src={guide.image.src} alt={name} decoding="async" fetchpriority="high" />
+              <figcaption class="photo-stamp"><a href={guide.image.source}>{guide.image.credit ?? labels.photoSource} ↗</a></figcaption>
+            </figure>
+          )}
+        </section>
+        <section class="section guide-section">
+          <div class="guide-columns">
+            <div>
+              <h2>{labels.about}</h2>
+              <p class="big-copy">{place.intro}</p>
+              {place.operator && <p><strong>{labels.operator}</strong> · {place.operator}</p>}
+              {sections.map(([heading, copy]) => <section class="guide-topic"><h3>{heading}</h3><p>{copy}</p></section>)}
+            </div>
+            <div>
+              <h2>{labels.essentials}</h2>
+              <table class="guide-table">
+                <tbody>{details.map(([heading, copy]) => <tr><th scope="row">{heading}</th><td>{copy}</td></tr>)}</tbody>
+              </table>
+              <a class="text-link" href={guide.source}>{labels.source} ↗</a>
+              <section class="guide-topic">
+                <h3>{labels.route}</h3>
+                <ol>{place.route.map((step) => <li>{step}</li>)}</ol>
+              </section>
+              <section class="guide-topic">
+                <h3>{labels.reviews}</h3>
+                <a class="text-link" href={rating?.url ?? map}>{labels.readReviews} ↗</a>
+              </section>
+            </div>
+          </div>
+        </section>
+        <section class="section guide-section guide-directions">
+          <h2>{labels.directions}</h2>
+          <p>{place.area} · {labels.region}</p>
+          <a class="button light" href={map}>{labels.map} ↗</a>
+        </section>
+        <section class="section history guide-section">
+          <h2>{labels.faq}</h2>
+          <div class="info-list guide-faq">
+            {place.faq.map(([question, answer]) => (
+              <details>
+                <summary>{question}<b aria-hidden="true">＋</b></summary>
+                <div class="detail-content"><p>{answer}</p></div>
+              </details>
+            ))}
+          </div>
+        </section>
+        <section class="section guide-section">
+          <h2>{labels.related}</h2>
+          <ul class="guide-related">{related.map((item) => <li><a class="text-link" href={guidePath(lang, item.slug)}>{item[lang].name} ↗</a></li>)}</ul>
+          <a class="button outline" href={guidePath(lang)}>{labels.all} ↗</a>
+        </section>
+      </Fragment>
+    ) : (
+      <section class="section guide-section guide-index">
+        <p class="eyebrow">{labels.region}</p>
+        <h1>{name}</h1>
+        <p class="lede">{description}</p>
+        {guideGroups.map((group, index) => (
+          <section class="guide-topic">
+            <h2>{labels.groups[index]}</h2>
+            <div class="cards guide-cards">
+              {group.map((item) => (
+                <article class="place-card">
+                  <a href={guidePath(lang, item.slug)}>
+                    {item.image && <div class="card-image"><img src={item.image.src} alt="" loading="lazy" decoding="async" /></div>}
+                    <h3>{item[lang].name}</h3>
+                  </a>
+                  <p>{item[lang].tagline}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
+      </section>
+    )}
+  </main>
+  <div class="guide-footer-link"><a class="text-link" href={`${pathForLang(lang)}#legal`}>{labels.cookies}</a></div>
+  <SiteFooter content={content} />
+</body>
+</Head>
+
+<style>
+  .guide-topbar .topbar-right { gap: clamp(8px, 3vw, 26px); }
+  .guide-topbar .lang-switch { gap: 4px; }
+  .guide-index-link { font-size: .78rem; }
+  .guide h1 { font-size: clamp(2.5rem, 6vw, 5.75rem); overflow-wrap: anywhere; }
+  .guide-hero { min-height: min(650px, calc(100vh - 76px)); }
+  .guide-hero figure { margin: 0; }
+  .guide-hero img { position: absolute; inset: 0; }
+  .guide-hero .photo-stamp { background: rgba(21,44,53,.85); padding: .45rem .65rem; }
+  .guide-hero-text { display: block; min-height: auto; }
+  .guide-hero .hero-actions { margin: 24px 0 0; }
+  .guide-section { padding-block: clamp(3rem, 7vw, 6rem); }
+  .guide-section h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
+  .guide-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 7vw, 5rem); }
+  .guide-topic { margin-top: 2.25rem; }
+  .guide-topic h3 { font-size: 1.55rem; }
+  .guide-topic li + li { margin-top: .7rem; }
+  .guide-table { width: 100%; margin-top: 1.25rem; border-collapse: collapse; }
+  .guide-table th, .guide-table td { border-top: 1px solid var(--line); padding: .75rem .75rem .75rem 0; text-align: start; vertical-align: top; }
+  .guide-table th { width: 33%; }
+  .guide-directions { background: var(--indigo); color: var(--paper); }
+  .guide-faq { margin-top: 1.25rem; max-width: 55rem; }
+  .guide-cards { margin-top: 1.5rem; }
+  .guide-cards h3 { font-size: 1.6rem; }
+  .guide-cards .card-image { height: auto; aspect-ratio: 4 / 3; }
+  .guide-cards a:hover h3, .photo-stamp a:hover { text-decoration: underline; }
+  .guide-related { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; padding: 0; margin-bottom: 1.5rem; }
+  .guide-footer-link { padding: 0 5vw 1rem; }
+  @media (max-width: 700px) {
+    .guide-columns { grid-template-columns: minmax(0, 1fr); }
+    .guide-hero .hero-image { min-height: 260px; }
+  }
+</style>

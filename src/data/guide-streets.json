@@ -1,0 +1,1392 @@
+[
+  {
+    "slug": "esplanade",
+    "mapName": "Esplanade Padang Kota Lama George Town Penang",
+    "source": "https://mypenang.gov.my/uploads/downloads/Penang-Tourist-Map-ENG_.pdf#page=1",
+    "en": {
+      "name": "Esplanade (Padang Kota Lama)",
+      "area": "Jalan Tun Syed Sheh Barakbah, George Town, Penang",
+      "tagline": "A seafront walk between the old parade field and the fort",
+      "intro": "Start by the open field for a view of the civic buildings, then head to the seawall for a walk along the harbour. This is a good opening stop before the narrower streets of the heritage core.",
+      "highlights": "The field once accommodated cricket and recreation clubs. Today the lawn, seawall and adjacent Fort Cornwallis let you see how recreation, civic life and harbour defence shared one stretch of coast.",
+      "hours": "Go during daylight for the best views. Follow signs for closures during public events.",
+      "fee": "Free to stroll along the public promenade.",
+      "transport": "From Jalan Masjid Kapitan Keling, continue towards Lebuh Light and follow the edge of the field towards the sea. Ask a driver to drop you at Padang Kota Lama.",
+      "operator": "Penang Island City Council (MBPP), which funded the seawall improvements",
+      "route": [
+        "Start by the field on Jalan Padang Kota Lama.",
+        "Walk the upper promenade and pause for the harbour view.",
+        "Continue to the outer walls of Fort Cornwallis."
+      ],
+      "tips": "Bring water and a hat. Stay on the upper promenade if the sea is rough and follow barriers.",
+      "photo": "From the lawn-side pavement, frame the civic buildings with a band of green foreground. Turn towards the seawall for a separate harbour shot.",
+      "stay": "Stay near Lebuh Light or Lebuh Bishop for easy access on foot.",
+      "faq": [
+        [
+          "Is the promenade inside the fort?",
+          "No. The public waterfront and the fort have separate access."
+        ],
+        [
+          "Is it a good midday stop?",
+          "The lawn and seawall are exposed, so early morning or late afternoon is more comfortable."
+        ],
+        [
+          "Can I cover it with a stroller?",
+          "Use the upper promenade and sidewalk and avoid steps down to the water."
+        ],
+        [
+          "Where do I continue on foot?",
+          "Fort Cornwallis is next to the field. For the waterfront settlements, continue towards Pengkalan Weld."
+        ],
+        [
+          "Is there a place for a food break?",
+          "Look for the hawker food court by the Esplanade."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Esplanade (Padang Kota Lama)",
+      "area": "Jalan Tun Syed Sheh Barakbah, George Town, Pulau Pinang",
+      "tagline": "Bersiar di tepi laut antara padang lama dan kota",
+      "intro": "Mulakan di tepi padang untuk melihat bangunan sivik, kemudian ke tembok laut untuk menikmati pemandangan pelabuhan. Singgah di sini sebelum memasuki jalan sempit di teras warisan.",
+      "highlights": "Kelab kriket dan rekreasi pernah menggunakan padang ini. Kini padang, tembok laut dan Kota Cornwallis menunjukkan bagaimana kegiatan riadah, pentadbiran bandar dan pertahanan pelabuhan berkongsi pesisir yang sama.",
+      "hours": "Datang pada waktu siang untuk menikmati pemandangan. Patuhi papan tanda ketika ada acara awam.",
+      "fee": "Percuma untuk bersiar di laluan awam tepi laut.",
+      "transport": "Dari Jalan Masjid Kapitan Keling, terus ke Lebuh Light dan ikut pinggir padang menuju laut. Minta pemandu menurunkan anda di Padang Kota Lama.",
+      "operator": "Majlis Bandaraya Pulau Pinang (MBPP), pembiaya kerja naik taraf tembok laut",
+      "route": [
+        "Mulakan di tepi padang di Jalan Padang Kota Lama.",
+        "Susuri laluan atas dan berhenti untuk menikmati pemandangan pelabuhan.",
+        "Teruskan ke tembok luar Kota Cornwallis."
+      ],
+      "tips": "Bawa air dan topi. Gunakan laluan atas apabila laut bergelora dan patuhi penghadang.",
+      "photo": "Dari kaki lima tepi padang, rakam bangunan sivik dengan rumput di latar depan. Ambil gambar pelabuhan yang berasingan dari tembok laut.",
+      "stay": "Pilih penginapan sekitar Lebuh Light atau Lebuh Bishop untuk datang dengan berjalan kaki.",
+      "faq": [
+        [
+          "Adakah laluan tepi laut di dalam kota?",
+          "Tidak. Persiaran awam dan kota mempunyai laluan masuk berasingan."
+        ],
+        [
+          "Sesuai datang tengah hari?",
+          "Padang dan tembok laut terdedah kepada matahari. Awal pagi atau lewat petang lebih selesa."
+        ],
+        [
+          "Boleh bawa kereta sorong bayi?",
+          "Gunakan laluan atas dan kaki lima. Elakkan tangga ke tepi air."
+        ],
+        [
+          "Ke mana selepas ini?",
+          "Kota Cornwallis terletak di sebelah padang. Untuk melihat penempatan pesisir, teruskan ke Pengkalan Weld."
+        ],
+        [
+          "Di mana boleh berhenti makan?",
+          "Cari medan selera penjaja di tepi Esplanade."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "旧关仔角海滨（Padang Kota Lama）",
+      "area": "槟城乔治市 Jalan Tun Syed Sheh Barakbah",
+      "tagline": "沿着旧草场与古堡之间的海滨散步",
+      "intro": "先在开阔的草场边看市政建筑，再沿海堤眺望港口。这里适合作为步行起点，之后再走入遗产核心区较窄的街巷。",
+      "highlights": "这片草场曾由板球和康乐俱乐部使用。如今，草地、海堤和相邻的康华利斯堡连成一线，呈现市民休闲、地方行政和港口防卫曾如何共用同一段海岸。",
+      "hours": "白天视野最好。遇公共活动时按现场标识通行。",
+      "fee": "沿公共海滨步道散步免费。",
+      "transport": "从 Jalan Masjid Kapitan Keling 步行至莱特街，沿草场边向海边走。搭车可设下车点为 Padang Kota Lama。",
+      "operator": "槟岛市政厅（MBPP），海堤改善工程的出资单位",
+      "route": [
+        "从 Jalan Padang Kota Lama 的草场边出发。",
+        "沿海堤上层步道走，在视野开阔处看港口。",
+        "接着走到康华利斯堡的外墙。"
+      ],
+      "tips": "带水和遮阳帽。风浪大时走上层步道，并遵守围栏提示。",
+      "photo": "从草场边人行道拍市政建筑，把一带草地纳入前景。拍完再转向海堤取港口远景。",
+      "stay": "住在莱特街或主教街附近，到海滨可以步行。",
+      "faq": [
+        [
+          "海滨步道在古堡里面吗？",
+          "不在。公共海滨和古堡分别进入。"
+        ],
+        [
+          "中午适合来吗？",
+          "草场与海堤遮荫少，清早或傍晚更舒适。"
+        ],
+        [
+          "可以推婴儿车吗？",
+          "走上层步道和人行道，避开下到水边的台阶。"
+        ],
+        [
+          "下一站走哪里？",
+          "康华利斯堡就在草场旁。看水上聚落则往姓氏桥所在的 Pengkalan Weld 走。"
+        ],
+        [
+          "附近可以吃东西吗？",
+          "海滨旁有小贩美食中心。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "queen-victoria-memorial-clock-tower",
+    "mapName": "Queen Victoria Memorial Clock Tower George Town Penang",
+    "source": "https://www.mypenang.gov.my/view_directory.php?id=SGhPSGJJNm1HdDduWmg1MmlKSlZoUT09",
+    "en": {
+      "name": "Queen Victoria Memorial Clock Tower",
+      "area": "Lebuh Light, George Town, Penang",
+      "tagline": "A diamond-jubilee landmark at the harbour junction",
+      "intro": "Find the pale clock tower where Lebuh Light meets the harbour roads. A brief pavement stop works well between Fort Cornwallis and the approach to Swettenham Pier.",
+      "highlights": "Local merchant Cheah Chen Eok commissioned the tower to mark Queen Victoria’s Diamond Jubilee. Its 60-foot height represents 60 years of her reign. Look up from the plinth to the clock faces and domed roof.",
+      "hours": "View the exterior from the public pavement in daylight.",
+      "fee": "Free exterior viewing.",
+      "transport": "Walk east along Lebuh Light from the Esplanade. Stay on the pavement at the roundabout.",
+      "route": [
+        "Approach along Lebuh Light from the fort.",
+        "Pause on the pavement for a full-height view of the tower.",
+        "Continue on the public sidewalk towards Pengkalan Weld."
+      ],
+      "tips": "Traffic circulates around the tower. Keep well back from the road and use marked crossings.",
+      "photo": "Shoot vertically from the pavement to include the base, clock face and dome in the same frame.",
+      "stay": "For a short walk to the clock tower, stay near Lebuh Light or Lebuh Pantai.",
+      "faq": [
+        [
+          "Can I climb the tower?",
+          "Plan this as an exterior viewing stop from the pavement."
+        ],
+        [
+          "Why is it 60 feet high?",
+          "The height commemorates 60 years of Queen Victoria’s reign."
+        ],
+        [
+          "How long should I allow?",
+          "Ten minutes is enough for a look and photos if continuing along the waterfront."
+        ],
+        [
+          "Is this the same stop as Fort Cornwallis?",
+          "They stand near one another, but the tower is at the Lebuh Light junction outside the fort."
+        ],
+        [
+          "Can I get a photo without entering the roundabout?",
+          "Yes. Frame the full tower from the roadside pavement."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Menara Jam Peringatan Ratu Victoria",
+      "area": "Lebuh Light, George Town, Pulau Pinang",
+      "tagline": "Mercu tanda jubli intan di simpang pelabuhan",
+      "intro": "Cari menara jam berwarna cerah di pertemuan Lebuh Light dengan jalan ke pelabuhan. Persinggahan ringkas di kaki lima ini sesuai di antara Kota Cornwallis dan jalan masuk ke Jeti Swettenham.",
+      "highlights": "Saudagar tempatan Cheah Chen Eok menempah pembinaan menara sempena Jubli Intan Ratu Victoria. Ketinggian 60 kaki melambangkan 60 tahun pemerintahannya. Pandang dari tapak menara hingga ke muka jam dan kubah.",
+      "hours": "Lihat bahagian luar dari kaki lima awam pada waktu siang.",
+      "fee": "Percuma untuk melihat bahagian luar.",
+      "transport": "Berjalan ke timur di Lebuh Light dari Esplanade. Kekal di kaki lima ketika tiba di bulatan.",
+      "route": [
+        "Hampiri menara melalui Lebuh Light dari arah kota.",
+        "Berhenti di kaki lima untuk melihat keseluruhan menara.",
+        "Teruskan di kaki lima awam ke arah Pengkalan Weld."
+      ],
+      "tips": "Kenderaan mengelilingi menara. Jauhkan diri dari laluan kenderaan dan gunakan lintasan bertanda.",
+      "photo": "Ambil gambar menegak dari kaki lima agar tapak, muka jam dan kubah masuk ke dalam bingkai.",
+      "stay": "Pilih penginapan sekitar Lebuh Light atau Lebuh Pantai untuk berjalan ke menara jam.",
+      "faq": [
+        [
+          "Boleh naik ke atas menara?",
+          "Rancang untuk melihat bahagian luar dari kaki lima."
+        ],
+        [
+          "Kenapa tingginya 60 kaki?",
+          "Ketinggian itu memperingati 60 tahun pemerintahan Ratu Victoria."
+        ],
+        [
+          "Berapa lama perlu diperuntukkan?",
+          "Sepuluh minit memadai untuk melihat menara dan mengambil gambar sebelum meneruskan perjalanan di pesisir."
+        ],
+        [
+          "Adakah ini persinggahan yang sama dengan Kota Cornwallis?",
+          "Kedua-duanya berdekatan, tetapi menara terletak di simpang Lebuh Light di luar kota."
+        ],
+        [
+          "Boleh bergambar tanpa memasuki bulatan?",
+          "Boleh. Bingkaikan seluruh menara dari kaki lima tepi jalan."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "维多利亚女王纪念钟楼",
+      "area": "槟城乔治市莱特街（Lebuh Light）",
+      "tagline": "港口路口的维多利亚女王钻禧纪念地标",
+      "intro": "浅色钟楼就在莱特街与港口道路相接的路口。从康华利斯堡前往瑞天咸码头途中，可在人行道上短暂停留。",
+      "highlights": "槟城商人谢增煜为纪念维多利亚女王钻禧而出资兴建钟楼。楼高60英尺，对应女王在位60年。从基座抬头，可依次看钟面和圆顶。",
+      "hours": "白天从公共人行道观看外观。",
+      "fee": "外观参观免费。",
+      "transport": "从旧关仔角海滨沿莱特街向东走，到环岛后留在人行道上。",
+      "route": [
+        "从古堡方向沿莱特街走近钟楼。",
+        "在人行道上停下，观察钟楼全貌。",
+        "沿公共人行道往 Pengkalan Weld 方向继续走。"
+      ],
+      "tips": "钟楼周围有环岛车流。站在人行道内侧，过马路走有标线的路口。",
+      "photo": "在人行道上竖拍，把基座、钟面和圆顶一并收入画面。",
+      "stay": "住在莱特街或土库街（Lebuh Pantai）附近，步行到钟楼方便。",
+      "faq": [
+        [
+          "可以登钟楼吗？",
+          "把这里安排为人行道上的外观参观点。"
+        ],
+        [
+          "钟楼为什么高60英尺？",
+          "这个高度纪念维多利亚女王在位60年。"
+        ],
+        [
+          "要预留多少时间？",
+          "继续走海滨路线前，留10分钟看钟楼和拍照即可。"
+        ],
+        [
+          "钟楼和康华利斯堡是同一个景点吗？",
+          "两处靠得很近，钟楼在古堡外的莱特街路口。"
+        ],
+        [
+          "不走进环岛能拍全景吗？",
+          "可以，从路边人行道取竖构图即可。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "penang-town-hall",
+    "mapName": "George Town Town Hall Penang Jalan Padang Kota Lama",
+    "source": "https://mypenang.gov.my/uploads/downloads/Penang-Tourist-Map-ENG_.pdf#page=1",
+    "en": {
+      "name": "Penang Town Hall",
+      "area": "Jalan Padang Kota Lama, George Town, Penang",
+      "tagline": "The 1880 civic hall facing the Esplanade lawn",
+      "intro": "Look for the Town Hall beside City Hall on the west side of the Esplanade. Start across the street, where you can read the older hall’s veranda and entrance as a single facade.",
+      "highlights": "Opened in 1880 for weddings and social functions, Town Hall also housed municipal offices until 1903. It returned to civic use following restoration in 2005. The arches and shaded veranda reflect the building’s role as a public gathering place.",
+      "hours": "Plan on exterior viewing. Attend interior events only when publicly advertised.",
+      "fee": "Free to view from the public pavement.",
+      "transport": "Walk to the west edge of Padang Kota Lama from Lebuh Light. The hall fronts the lawn side of Jalan Padang Kota Lama.",
+      "route": [
+        "Begin on the field-side pavement opposite Town Hall.",
+        "Compare the old hall’s facade with City Hall next door.",
+        "Walk north to the seafront for a longer view back across the lawn."
+      ],
+      "tips": "Avoid blocking doorways when an event is in progress. Cross only at a safe point.",
+      "photo": "Stand by the lawn for a wide view of the veranda and central entrance.",
+      "stay": "Stay near Lebuh Light or Muntri Street to include Town Hall on a morning heritage walk.",
+      "faq": [
+        [
+          "How do I tell Town Hall and City Hall apart?",
+          "Town Hall is the earlier social and assembly venue. City Hall, next door, houses the council."
+        ],
+        [
+          "Can I enter the hall?",
+          "Plan for an exterior visit unless you are attending an advertised public event."
+        ],
+        [
+          "What should I look for?",
+          "Follow the upper veranda and rows of arches across the facade."
+        ],
+        [
+          "How long is the stop?",
+          "Allow ten to fifteen minutes if you are looking at both halls."
+        ],
+        [
+          "Is there a place to see both facades?",
+          "The pavement across the road beside the Esplanade field gives you room to step back."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Dewan Bandaran Pulau Pinang",
+      "area": "Jalan Padang Kota Lama, George Town, Pulau Pinang",
+      "tagline": "Dewan sivik tahun 1880 menghadap padang Esplanade",
+      "intro": "Cari Dewan Bandaran di sebelah Dewan Bandaraya, di barat Esplanade. Mulakan dari seberang jalan untuk melihat serambi dan pintu masuk dewan lama dalam satu pandangan.",
+      "highlights": "Dibuka pada 1880 untuk majlis perkahwinan dan acara sosial, Dewan Bandaran turut menempatkan pejabat perbandaran sehingga 1903. Bangunan ini kembali digunakan untuk majlis sivik selepas dipulihkan pada 2005. Gerbang dan serambi teduh mengingatkan kita bahawa dewan ini tempat orang berhimpun.",
+      "hours": "Rancang melihat bahagian luar. Masuk untuk acara yang diumumkan terbuka kepada orang ramai.",
+      "fee": "Percuma dari kaki lima awam.",
+      "transport": "Berjalan ke pinggir barat Padang Kota Lama dari Lebuh Light. Dewan menghadap padang dari Jalan Padang Kota Lama.",
+      "route": [
+        "Mulakan di kaki lima tepi padang, bertentangan dengan Dewan Bandaran.",
+        "Bandingkan muka bangunan dengan Dewan Bandaraya di sebelah.",
+        "Berjalan ke utara menuju pesisir, kemudian pandang semula merentasi padang."
+      ],
+      "tips": "Jangan halang pintu ketika ada acara. Lintas jalan di tempat yang selamat.",
+      "photo": "Berdiri di tepi padang untuk memasukkan serambi dan pintu masuk utama dalam satu gambar.",
+      "stay": "Pilih penginapan sekitar Lebuh Light atau Lebuh Muntri untuk memasukkan dewan dalam laluan warisan waktu pagi.",
+      "faq": [
+        [
+          "Bagaimana membezakan dua dewan ini?",
+          "Dewan Bandaran lebih awal dibina untuk acara sosial dan perhimpunan. Dewan Bandaraya di sebelah menempatkan majlis bandaraya."
+        ],
+        [
+          "Boleh masuk ke dewan?",
+          "Rancang untuk melihat bahagian luar kecuali anda menghadiri acara awam yang diumumkan."
+        ],
+        [
+          "Apakah perincian yang patut dilihat?",
+          "Lihat serambi tingkat atas dan deretan gerbang pada muka bangunan."
+        ],
+        [
+          "Berapa lama perlu berhenti?",
+          "Peruntukkan sepuluh hingga lima belas minit jika melihat kedua-dua dewan."
+        ],
+        [
+          "Di mana boleh melihat kedua-dua muka bangunan?",
+          "Kaki lima di seberang jalan di tepi padang memberi ruang untuk berundur."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "槟城大会堂（Town Hall）",
+      "area": "槟城乔治市 Jalan Padang Kota Lama",
+      "tagline": "面朝旧关仔角草场的1880年公共礼堂",
+      "intro": "大会堂在旧关仔角海滨西侧，与市政厅相邻。先从草场一侧隔街观察，可以一眼看完整座较早建成的礼堂，包括回廊和入口。",
+      "highlights": "大会堂于1880年启用，供婚礼等社交活动使用，也曾是市政办公场所，直至1903年。2005年修复后又用于市民活动。外墙拱券和有遮荫的回廊，至今仍能看出这里原本是供人聚会的场所。",
+      "hours": "安排外观参观。参加已对外公布的公众活动时，再按公告进场。",
+      "fee": "在公共人行道观看外观免费。",
+      "transport": "从莱特街步行至旧关仔角草场西侧。大会堂就在面朝草场的 Jalan Padang Kota Lama 一侧。",
+      "route": [
+        "从大会堂正对面的草场侧人行道开始。",
+        "将老礼堂的立面和隔壁市政厅对照着看。",
+        "向北走到海滨，再越过草场回望两座建筑。"
+      ],
+      "tips": "办活动时保持大门和通道畅通，过街请选择安全路段。",
+      "photo": "在草场侧稍稍退后，拍进回廊和中央入口。",
+      "stay": "住在莱特街或 Muntri 街附近，可把大会堂安排进清晨的古迹步行路线。",
+      "faq": [
+        [
+          "大会堂和市政厅怎么区分？",
+          "大会堂建成较早，供聚会和社交活动使用。隔壁的市政厅是市政机构办公地点。"
+        ],
+        [
+          "可以入内吗？",
+          "日常留在外面看，参加已公布的公众活动再按安排入场。"
+        ],
+        [
+          "外观要看什么？",
+          "沿立面看上层回廊和一连串拱券。"
+        ],
+        [
+          "这站需要多久？",
+          "如果两座楼一起看，留10至15分钟。"
+        ],
+        [
+          "哪里能同时看到两座楼？",
+          "草场边的对街人行道有足够空间退后取景。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "penang-city-hall",
+    "mapName": "City Hall Penang George Town Jalan Padang Kota Lama",
+    "source": "https://www.mypenang.gov.my/view_directory.php?id=aDkzcnhIRXVzbWl6eXVNN28wR2R1UT09",
+    "en": {
+      "name": "Penang City Hall",
+      "area": "Jalan Padang Kota Lama, George Town, Penang",
+      "tagline": "A working city council building overlooking the Esplanade",
+      "intro": "Walk up to the white-fronted City Hall from the Esplanade field. It is part of George Town’s harbour-facing civic district and still serves the city council.",
+      "highlights": "City Hall was completed in 1903 and occupied by the municipal council the following year. Its bright facade and upper balcony are best seen from across the road. Compare the building with the earlier Town Hall next door to see how the civic precinct grew.",
+      "hours": "View the exterior from the street during daylight.",
+      "fee": "Free to view the exterior from the public pavement.",
+      "transport": "From the seawall, walk towards the west side of the lawn to reach Jalan Padang Kota Lama.",
+      "operator": "Penang Island City Council (MBPP)",
+      "route": [
+        "First view City Hall from the field-side pavement.",
+        "Walk a short way along the same pavement to see its facade at an angle.",
+        "Continue north towards the Esplanade seawall or south towards Lebuh Light."
+      ],
+      "tips": "Keep office entrances clear and avoid stepping into the road for photos.",
+      "photo": "Use the lawn as foreground and leave enough space above the roofline, or frame the facade obliquely to show the depth of the building.",
+      "stay": "Stay near Lebuh Bishop or Lebuh Light for a quick walk to the civic precinct.",
+      "faq": [
+        [
+          "Is this a museum?",
+          "It is a working municipal building. The street offers the visitor view."
+        ],
+        [
+          "What is the difference between City Hall and Town Hall?",
+          "City Hall houses municipal administration. The older Town Hall next door was built as a social venue."
+        ],
+        [
+          "Where is the best view of the facade?",
+          "Use the field-side pavement across Jalan Padang Kota Lama."
+        ],
+        [
+          "Is the seafront nearby?",
+          "Yes. Cross the lawn-side area towards the north for the seawall promenade."
+        ],
+        [
+          "How much time do I need?",
+          "Allow ten minutes for the facade or longer if you are continuing around Padang Kota Lama."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Dewan Bandaraya Pulau Pinang",
+      "area": "Jalan Padang Kota Lama, George Town, Pulau Pinang",
+      "tagline": "Pejabat majlis bandaraya yang menghadap Esplanade",
+      "intro": "Berjalan dari padang Esplanade ke Dewan Bandaraya yang bermuka putih. Bangunan ini sebahagian daripada kawasan sivik George Town yang menghadap pelabuhan dan masih digunakan oleh majlis bandaraya.",
+      "highlights": "Dewan Bandaraya siap pada 1903 dan diduduki majlis perbandaran pada tahun berikutnya. Muka bangunan yang cerah dan balkoni atas paling jelas dari seberang jalan. Bandingkan dengan Dewan Bandaran yang lebih lama di sebelah untuk melihat perkembangan kawasan sivik ini.",
+      "hours": "Lihat bahagian luar dari jalan pada waktu siang.",
+      "fee": "Percuma untuk melihat bahagian luar dari kaki lima awam.",
+      "transport": "Dari tembok laut, berjalan ke sisi barat padang untuk sampai ke Jalan Padang Kota Lama.",
+      "operator": "Majlis Bandaraya Pulau Pinang (MBPP)",
+      "route": [
+        "Lihat Dewan Bandaraya dari kaki lima tepi padang.",
+        "Berjalan sedikit di kaki lima yang sama untuk melihat muka bangunan dari sudut serong.",
+        "Teruskan ke utara menuju tembok laut Esplanade atau ke selatan menuju Lebuh Light."
+      ],
+      "tips": "Biarkan pintu pejabat lapang dan jangan masuk ke jalan untuk bergambar.",
+      "photo": "Gunakan padang di latar depan dan beri ruang di atas bumbung, atau ambil gambar menyerong untuk menunjukkan kedalaman bangunan.",
+      "stay": "Pilih penginapan di sekitar Lebuh Bishop atau Lebuh Light supaya mudah berjalan ke kawasan sivik.",
+      "faq": [
+        [
+          "Adakah bangunan ini muzium?",
+          "Bangunan ini masih digunakan untuk pentadbiran. Pengunjung melihatnya dari jalan."
+        ],
+        [
+          "Apakah beza Dewan Bandaraya dengan Dewan Bandaran?",
+          "Dewan Bandaraya menempatkan pentadbiran bandar. Dewan Bandaran yang lebih lama di sebelah dibina sebagai tempat acara sosial."
+        ],
+        [
+          "Di mana pandangan terbaik muka bangunan?",
+          "Gunakan kaki lima di seberang Jalan Padang Kota Lama, di tepi padang."
+        ],
+        [
+          "Adakah pesisir berdekatan?",
+          "Ya. Berjalan di tepi padang ke utara untuk sampai ke persiaran tembok laut."
+        ],
+        [
+          "Berapa lama perlu diperuntukkan?",
+          "Luangkan sepuluh minit untuk melihat muka bangunan atau lebih lama jika turut mengelilingi Padang Kota Lama."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "槟岛市政厅（City Hall）",
+      "area": "槟城乔治市 Jalan Padang Kota Lama",
+      "tagline": "面朝旧关仔角草场的市政办公楼",
+      "intro": "从旧关仔角草场走向白色立面的市政厅。这座建筑位于乔治市面向港口的市政区，至今仍由市政机构使用。",
+      "highlights": "市政厅1903年竣工，次年由当时的市议会进驻。明亮的立面和上层阳台，从马路对面看最清楚。与旁边建成更早的大会堂对照，可以看出这片市政建筑群的演变。",
+      "hours": "白天从街上看建筑外观。",
+      "fee": "在公共人行道观看外观免费。",
+      "transport": "从海堤往草场西侧走，即到 Jalan Padang Kota Lama。",
+      "operator": "槟岛市政厅（MBPP）",
+      "route": [
+        "从草场一侧的人行道正面看市政厅。",
+        "沿同一条人行道走一小段，换个斜角观察立面。",
+        "向北续走至海堤，或向南返回莱特街。"
+      ],
+      "tips": "不要挡住办公入口，也不要站到车道上拍照。",
+      "photo": "用草场作前景，屋顶以上留一点空间；想拍出楼体纵深，可以斜向构图。",
+      "stay": "住在主教街或莱特街附近，步行来市政区方便。",
+      "faq": [
+        [
+          "这里是博物馆吗？",
+          "这里仍是市政办公楼，游客从街上观看。"
+        ],
+        [
+          "市政厅和大会堂有什么不同？",
+          "市政厅用于市政行政办公。旁边较早的大会堂原为社交活动场所。"
+        ],
+        [
+          "在哪里能看全外立面？",
+          "到 Jalan Padang Kota Lama 对面，站在草场旁的人行道。"
+        ],
+        [
+          "附近有海滨步道吗？",
+          "有，沿草场边向北即可到海堤步道。"
+        ],
+        [
+          "需要留多少时间？",
+          "看立面留10分钟，打算绕草场散步可以再多留一些。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "clan-jetties",
+    "mapName": "Clan Jetties Pengkalan Weld George Town Penang",
+    "source": "https://mypenang.gov.my/view_directory.php?id=ZW5mTlJKcWR2RXZ5eDkyS29yOVRWdz09",
+    "en": {
+      "name": "Clan Jetties",
+      "area": "Pengkalan Weld, George Town, Penang",
+      "tagline": "Wooden walkways through a living waterfront community",
+      "intro": "Start at Chew Jetty on Pengkalan Weld. Follow the public walkway past stilt houses and pause where the roofs open onto the harbour.",
+      "highlights": "The jetties housed Chinese waterfront families associated with early port and fishing work. Wooden paths connect homes above the water and show how settlement grew along the working harbour.",
+      "hours": "Penang Global Tourism lists daily 11:00–21:00. Follow the signs at each jetty entrance and visit in daylight.",
+      "fee": "Walkways open to visitors are free to enter. Shops charge separately.",
+      "transport": "From Lebuh Armenian, walk towards the water and turn south along Pengkalan Weld. Use the separate Chew Jetty entrance.",
+      "operator": "Residential communities of the individual jetties",
+      "route": [
+        "Find the Chew Jetty entrance from Pengkalan Weld.",
+        "Follow the public boardwalk and pause only where there is room to step aside.",
+        "Return to Pengkalan Weld before making for a different jetty entrance."
+      ],
+      "tips": "Keep voices low, avoid private porches and ask before photographing residents. Walk carefully when boards are wet.",
+      "photo": "Frame a line of stilt roofs along the walkway from a wider public section. Stay well clear of the edge.",
+      "stay": "Stay near Lebuh Victoria or the Pengkalan Weld waterfront to reach the jetties on foot.",
+      "faq": [
+        [
+          "Are the jetties all connected?",
+          "Enter each from Pengkalan Weld. Use the street to move between them."
+        ],
+        [
+          "Which jetty should I try first?",
+          "Chew Jetty is a straightforward starting point. Follow its visitor signs."
+        ],
+        [
+          "Can I go inside the houses?",
+          "Enter only businesses clearly open to visitors. Homes and porches are private."
+        ],
+        [
+          "Is the boardwalk suitable for a wheelchair?",
+          "Inspect the entrance and route first. Narrow sections and uneven boards can limit access."
+        ],
+        [
+          "What time is best for photos?",
+          "Choose daylight and keep the route clear for residents. Avoid flash into homes."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Jeti Klan",
+      "area": "Pengkalan Weld, George Town, Pulau Pinang",
+      "tagline": "Laluan kayu melalui komuniti pesisir yang masih dihuni",
+      "intro": "Mulakan di Jeti Chew di Pengkalan Weld. Ikut pelantar awam melepasi rumah bertiang dan berhenti di tempat yang terbuka menghadap pelabuhan.",
+      "highlights": "Jeti ini menempatkan keluarga Cina pesisir yang pernah bekerja dalam kegiatan pelabuhan dan perikanan. Laluan kayu menghubungkan rumah di atas air dan menunjukkan bagaimana penempatan berkembang di pelabuhan.",
+      "hours": "Pelancongan Global Pulau Pinang menyenaraikan 11:00–21:00 setiap hari. Patuhi papan tanda di pintu masuk setiap jeti dan datang ketika siang.",
+      "fee": "Laluan yang dibuka kepada pelawat boleh dimasuki secara percuma. Bayaran kedai berasingan.",
+      "transport": "Dari Lebuh Armenian, berjalan ke arah laut lalu belok ke selatan di Pengkalan Weld. Gunakan pintu masuk khusus Jeti Chew.",
+      "operator": "Komuniti penduduk di setiap jeti",
+      "route": [
+        "Cari pintu masuk Jeti Chew dari Pengkalan Weld.",
+        "Susuri pelantar awam dan berhenti hanya di bahagian yang cukup lebar.",
+        "Kembali ke Pengkalan Weld sebelum menuju pintu masuk jeti lain."
+      ],
+      "tips": "Perlahankan suara, elakkan anjung persendirian dan minta izin sebelum mengambil gambar penduduk. Berhati-hati apabila papan basah.",
+      "photo": "Bingkaikan deretan bumbung rumah bertiang dari bahagian pelantar awam yang lebih lebar. Jauhi tepinya.",
+      "stay": "Menginap berhampiran Lebuh Victoria atau pesisir Pengkalan Weld untuk berjalan ke jeti.",
+      "faq": [
+        [
+          "Adakah semua jeti bersambung?",
+          "Masuk melalui pintu setiap jeti di Pengkalan Weld. Gunakan jalan utama untuk bergerak antara jeti."
+        ],
+        [
+          "Jeti mana sesuai dilawati dahulu?",
+          "Jeti Chew mudah dijadikan titik mula. Ikut papan tanda pelawat."
+        ],
+        [
+          "Boleh masuk ke rumah?",
+          "Masuk hanya ke kedai yang jelas dibuka kepada pengunjung. Rumah dan anjung ialah ruang persendirian."
+        ],
+        [
+          "Sesuai untuk kerusi roda?",
+          "Periksa pintu masuk dan laluan dahulu. Bahagian sempit dan papan tidak rata boleh mengehadkan akses."
+        ],
+        [
+          "Waktu mana sesuai untuk bergambar?",
+          "Pilih waktu siang dan beri laluan kepada penduduk. Elakkan denyar menghala ke dalam rumah."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "姓氏桥",
+      "area": "槟城乔治市海墘路（Pengkalan Weld）",
+      "tagline": "走上木栈道，看看依港而居的水上聚落",
+      "intro": "从海墘路的姓周桥入口进来，沿公共栈道经过高脚屋，在屋顶线打开、能望见港口的地方稍停。",
+      "highlights": "这里曾住着参与码头和渔业工作的华人家庭。木栈道串联水上住家，让人看见聚落如何沿着作业中的港口发展。",
+      "hours": "槟城环球旅游机构列出每日11:00–21:00。各桥按入口告示通行，建议白天到访。",
+      "fee": "对游客开放的栈道免费，店铺消费另计。",
+      "transport": "从亚美尼亚街向海边步行，到海墘路后向南走，再从姓周桥独立入口进入。",
+      "operator": "各桥居民社区",
+      "route": [
+        "从海墘路找到姓周桥入口。",
+        "沿公共栈道前行，只在能让行的宽处停留。",
+        "想接着看另一座桥，先返回海墘路再走对应入口。"
+      ],
+      "tips": "说话放轻，别进入私人门廊，拍居民前先征得同意。木板湿时放慢脚步。",
+      "photo": "从较宽的公共栈道拍一排高脚屋屋顶，站在远离边缘的位置。",
+      "stay": "住在维多利亚街或海墘路附近，可以步行来看姓氏桥。",
+      "faq": [
+        [
+          "各座姓氏桥之间连通吗？",
+          "按各桥在海墘路上的入口进入，桥与桥之间沿街走。"
+        ],
+        [
+          "先看哪座桥合适？",
+          "从姓周桥开始比较方便，走时留意游客指示。"
+        ],
+        [
+          "能走进高脚屋吗？",
+          "只进入明确对游客开放的商铺，住家和门廊是私人空间。"
+        ],
+        [
+          "能坐轮椅上桥吗？",
+          "先看入口和路面。部分栈道较窄，木板也有高低落差。"
+        ],
+        [
+          "什么时间拍照合适？",
+          "白天来拍，给住户留出通道，也别把闪光灯对着屋内。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "armenian-street",
+    "mapName": "Armenian Street Lebuh Armenian George Town Penang",
+    "source": "https://mypenang.gov.my/view_directory.php?id=THVMRHBRb2V2ODlQc3hRTEkvalB4QT09",
+    "en": {
+      "name": "Armenian Street",
+      "area": "Lebuh Armenian, George Town, Penang",
+      "tagline": "Street art, clan houses and shophouse fronts on one short walk",
+      "intro": "Begin at the Lebuh Cannon junction and walk downhill towards Lebuh Victoria. Between photos, look up from shop signs to the upper storeys of the old shophouses.",
+      "highlights": "Ernest Zacharevic’s children-on-a-bicycle mural uses a real bicycle against a painted wall. Iron-rod street art and the nearby clan buildings tell other stories about the same neighbourhood.",
+      "hours": "Walk the public street in daylight. Shops and clan-house museums keep separate hours.",
+      "fee": "Free to view outdoor street art. Indoor attractions charge separately where applicable.",
+      "transport": "On foot from Jalan Masjid Kapitan Keling, enter Lebuh Armenian and head towards Lebuh Cannon. Continue towards the waterfront if visiting the jetties next.",
+      "route": [
+        "Start at Lebuh Cannon and spot the shophouse upper floors.",
+        "Find the bicycle mural and look for iron-rod street art nearby.",
+        "Continue towards Lebuh Victoria or visit Cheah Kongsi as a separate stop."
+      ],
+      "tips": "Keep lanes and shop entrances clear. Queue to one side at popular walls and give vehicles room to pass.",
+      "photo": "Use a close, straight frame for the bicycle mural, then try a wider street view that includes the shophouse roofs.",
+      "stay": "Stay near Lebuh Armenian, Lebuh Acheh or Lebuh Chulia to reach the street before the busiest part of the day.",
+      "faq": [
+        [
+          "Do I need a ticket for the street art?",
+          "No. The outdoor pieces are visible from the street."
+        ],
+        [
+          "How much time should I set aside?",
+          "Allow 45–60 minutes for street art, shophouses and side lanes."
+        ],
+        [
+          "Can I fit it in with the clan jetties?",
+          "Yes. Walk east towards Lebuh Victoria and continue to Pengkalan Weld."
+        ],
+        [
+          "What if there is a long queue for the bicycle mural?",
+          "Photograph the street and the iron-rod sculptures first, then return."
+        ],
+        [
+          "Are the clan houses on the route open as part of the street?",
+          "They are separate visits. Check their own admission and opening details."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Lebuh Armenian",
+      "area": "Lebuh Armenian, George Town, Pulau Pinang",
+      "tagline": "Seni jalanan, rumah kongsi dan rumah kedai dalam satu laluan pendek",
+      "intro": "Mulakan di persimpangan Lebuh Cannon dan berjalan menuruni jalan ke arah Lebuh Victoria. Sambil bergambar, pandang melepasi papan tanda kedai ke tingkat atas rumah kedai lama.",
+      "highlights": "Mural kanak-kanak berbasikal karya Ernest Zacharevic menggabungkan basikal sebenar dengan lukisan di dinding. Seni batang besi dan rumah kongsi berdekatan menceritakan sudut lain kejiranan ini.",
+      "hours": "Berjalan di jalan awam pada waktu siang. Kedai dan muzium rumah kongsi mempunyai waktu tersendiri.",
+      "fee": "Percuma melihat seni di luar. Bayaran tempat lawatan dalaman berasingan jika dikenakan.",
+      "transport": "Dari Jalan Masjid Kapitan Keling, masuk ke Lebuh Armenian dan menuju Lebuh Cannon. Teruskan ke pesisir jika jeti ialah persinggahan seterusnya.",
+      "route": [
+        "Mulakan di Lebuh Cannon dan perhatikan tingkat atas rumah kedai.",
+        "Cari mural basikal dan seni batang besi berdekatan.",
+        "Terus ke arah Lebuh Victoria atau singgah berasingan di Cheah Kongsi."
+      ],
+      "tips": "Jangan halang lorong dan pintu kedai. Beratur di tepi mural popular dan beri laluan kepada kenderaan.",
+      "photo": "Ambil gambar mural basikal secara dekat dan lurus, kemudian ambil pandangan jalan yang lebih luas termasuk bumbung rumah kedai.",
+      "stay": "Menginap dekat Lebuh Armenian, Lebuh Acheh atau Lebuh Chulia untuk tiba sebelum waktu paling sibuk.",
+      "faq": [
+        [
+          "Perlu tiket untuk seni jalanan?",
+          "Tidak. Karya luar boleh dilihat dari jalan."
+        ],
+        [
+          "Berapa lama perlu diperuntukkan?",
+          "Luangkan 45–60 minit untuk seni jalanan, rumah kedai dan lorong sampingan."
+        ],
+        [
+          "Boleh digabungkan dengan Jeti Klan?",
+          "Boleh. Berjalan ke timur menuju Lebuh Victoria dan teruskan ke Pengkalan Weld."
+        ],
+        [
+          "Bagaimana jika giliran di mural basikal panjang?",
+          "Ambil gambar jalan dan arca batang besi dahulu, kemudian kembali."
+        ],
+        [
+          "Adakah lawatan rumah kongsi termasuk dalam laluan jalan?",
+          "Lawatan itu berasingan. Semak kemasukan dan waktu operasi masing-masing."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "亚美尼亚街（本头公巷）",
+      "area": "槟城乔治市亚美尼亚街（Lebuh Armenian）",
+      "tagline": "一段短路串起壁画、会馆和老店屋",
+      "intro": "从 Lebuh Cannon 路口向维多利亚街走。拍照间隙，把目光从招牌移到老店屋二楼，看看上方的窗与屋檐。",
+      "highlights": "欧内斯特·扎哈列维奇的骑车孩童壁画把真实脚踏车与墙上绘画拼在一起。街边铁线雕塑和附近的宗祠，则讲述这片街区的其他往事。",
+      "hours": "白天走公共街道，店铺和宗祠展馆各有营业时间。",
+      "fee": "室外街头艺术免费观赏。需购票的室内景点单独收费。",
+      "transport": "从 Jalan Masjid Kapitan Keling 步行进入亚美尼亚街，先往 Lebuh Cannon 方向走。下一站去姓氏桥时，再继续向海边走。",
+      "route": [
+        "从 Lebuh Cannon 出发，观察老店屋的上层。",
+        "找到脚踏车壁画，再找附近的铁线雕塑。",
+        "向维多利亚街继续走，或另留时间参观谢氏宗祠。"
+      ],
+      "tips": "不要挡住小巷和店门。热门壁画旁靠一边排队，给车辆留出空间。",
+      "photo": "先近距离正拍壁画和脚踏车，再用宽一些的构图拍下沿街屋顶。",
+      "stay": "住在亚美尼亚街、亚齐街或吉宁仔街一带，方便在人最多前步行抵达。",
+      "faq": [
+        [
+          "看壁画要买票吗？",
+          "室外作品可以直接从街上看，不用买票。"
+        ],
+        [
+          "要留多少时间？",
+          "看街头艺术、店屋和附近小巷，建议留45至60分钟。"
+        ],
+        [
+          "能和姓氏桥一起走吗？",
+          "可以，先向东到维多利亚街，再走到海墘路。"
+        ],
+        [
+          "脚踏车壁画排队很长怎么办？",
+          "先看沿街店屋和铁线雕塑，回程再拍。"
+        ],
+        [
+          "这条街上的宗祠可以一起参观吗？",
+          "宗祠分开参观，出发前看各自开放和购票信息。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "little-india",
+    "mapName": "Little India Lebuh Pasar George Town Penang Malaysia",
+    "source": "https://www.mypenang.gov.my/uploads/downloads/0_170714_1650275027_gtwhi_map_web_pdf.pdf#page=2",
+    "en": {
+      "name": "Little India",
+      "area": "Lebuh Pasar and Lebuh Queen, George Town, Penang",
+      "tagline": "Spice merchants and textile shops around Market Street",
+      "intro": "Begin on Lebuh Pasar and work your way to Lebuh Queen. This is a compact shopping quarter where the street itself tells the story through spice shops, fabric displays and restaurants.",
+      "highlights": "Lebuh Pasar’s spice merchants are part of Penang’s trading heritage. Notice how fragrant spice displays, fabric shops and shophouse entrances sit side by side in a working commercial neighbourhood.",
+      "hours": "The streets are public. Come in daytime for shopping and consult individual business hours.",
+      "fee": "Free to explore the public streets. Food and goods are sold separately.",
+      "transport": "Walk from Lebuh Chulia into Lebuh Queen or begin at the Lebuh Pasar crossing off Jalan Masjid Kapitan Keling.",
+      "route": [
+        "Start with the spice merchants on Lebuh Pasar.",
+        "Turn onto Lebuh Queen and browse the shopfronts.",
+        "Pause for food, then continue to Lebuh Chulia or the nearby temple."
+      ],
+      "tips": "Keep the five-foot ways clear for shoppers. Ask before photographing stalls and read markings on packaged food if you have dietary requirements.",
+      "photo": "Look down Lebuh Pasar from a sidewalk corner for a row of signboards, then frame spice displays with the seller’s permission.",
+      "stay": "Stay near Lebuh Chulia or Lebuh Pantai for a short walk to the quarter.",
+      "faq": [
+        [
+          "Which street should I put in Maps?",
+          "Use Little India at Lebuh Pasar, George Town, Penang."
+        ],
+        [
+          "Is this a separate ticketed attraction?",
+          "The quarter is a network of public streets. Shops set their own prices."
+        ],
+        [
+          "Can I visit a temple on the same walk?",
+          "Sri Mahamariamman Temple is on Lebuh Queen. Check its hours and dress requirements separately."
+        ],
+        [
+          "What can I look for besides food?",
+          "Browse textile shops and spice merchants along the Market Street blocks."
+        ],
+        [
+          "Can I take pictures inside shops?",
+          "Ask the shopkeeper before photographing goods or staff."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Little India",
+      "area": "Lebuh Pasar dan Lebuh Queen, George Town, Pulau Pinang",
+      "tagline": "Kedai rempah dan kain di sekitar Lebuh Pasar",
+      "intro": "Mulakan di Lebuh Pasar dan berjalan ke Lebuh Queen. Kawasan niaga ini mudah diterokai sambil melihat kedai rempah, pameran kain dan restoran di sepanjang jalan.",
+      "highlights": "Peniaga rempah di Lebuh Pasar sebahagian daripada warisan perdagangan Pulau Pinang. Perhatikan susunan rempah, kedai kain dan pintu rumah kedai yang bersebelahan dalam kawasan niaga yang masih aktif.",
+      "hours": "Jalan ini terbuka kepada orang ramai. Datang pada waktu siang untuk membeli-belah dan semak waktu setiap kedai.",
+      "fee": "Percuma berjalan di jalan awam. Harga makanan dan barangan berasingan.",
+      "transport": "Berjalan dari Lebuh Chulia ke Lebuh Queen atau masuk ke Lebuh Pasar dari simpang di Jalan Masjid Kapitan Keling.",
+      "route": [
+        "Mulakan dengan kedai rempah di Lebuh Pasar.",
+        "Belok ke Lebuh Queen dan lihat deretan kedai.",
+        "Berhenti makan, kemudian terus ke Lebuh Chulia atau kuil berhampiran."
+      ],
+      "tips": "Biarkan kaki lima lapang. Minta izin sebelum mengambil gambar gerai dan baca label makanan berbungkus jika ada keperluan pemakanan.",
+      "photo": "Pandang sepanjang Lebuh Pasar dari sudut kaki lima untuk merakam deretan papan tanda. Minta izin peniaga sebelum merakam pameran rempah.",
+      "stay": "Pilih penginapan di Lebuh Chulia atau Lebuh Pantai untuk berjalan ke sini dengan mudah.",
+      "faq": [
+        [
+          "Jalan mana patut dicari di Maps?",
+          "Gunakan Little India di Lebuh Pasar, George Town, Pulau Pinang."
+        ],
+        [
+          "Adakah tempat ini mengenakan tiket?",
+          "Kawasan ini terdiri daripada jalan awam. Kedai menetapkan harga masing-masing."
+        ],
+        [
+          "Boleh singgah ke kuil dalam laluan yang sama?",
+          "Kuil Sri Mahamariamman terletak di Lebuh Queen. Semak waktu dan keperluan pakaian secara berasingan."
+        ],
+        [
+          "Selain makanan, apa lagi boleh dilihat?",
+          "Lihat kedai kain dan peniaga rempah di sekitar Lebuh Pasar."
+        ],
+        [
+          "Boleh bergambar di dalam kedai?",
+          "Tanya pemilik kedai dahulu sebelum mengambil gambar barangan atau kakitangan."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "小印度",
+      "area": "槟城乔治市巴刹街（Lebuh Pasar）和皇后街（Lebuh Queen）",
+      "tagline": "逛巴刹街一带的香料铺和布料店",
+      "intro": "从巴刹街走到皇后街。这片商业街区范围不大，沿途的香料铺、布料陈列和餐馆就是主要看点。",
+      "highlights": "巴刹街上的香料商延续着槟城贸易传统。选一段慢慢逛，可以看到香料陈列、布料铺和老店屋大门并排出现，街区现在依旧服务日常购物。",
+      "hours": "街道对公众开放。逛店放在白天，各商铺按自己的营业时间接客。",
+      "fee": "走公共街道免费，用餐和购物另付。",
+      "transport": "从吉宁仔街转入皇后街，或从 Jalan Masjid Kapitan Keling 的路口进入巴刹街。",
+      "route": [
+        "从巴刹街的香料铺开始看起。",
+        "转进皇后街，慢慢逛沿街店面。",
+        "吃点东西，再走向吉宁仔街或附近的寺庙。"
+      ],
+      "tips": "别占用店前骑楼通道。拍摊档先问店家，有饮食限制时读清包装标签。",
+      "photo": "在巴刹街的人行道拐角沿街拍招牌。想拍香料近景，先问商家。",
+      "stay": "住在吉宁仔街或土库街附近，步行游览最方便。",
+      "faq": [
+        [
+          "地图上该搜什么？",
+          "搜索乔治市巴刹街的 Little India。"
+        ],
+        [
+          "这片街区需要门票吗？",
+          "街区由公共街道组成，店内消费按店家定价。"
+        ],
+        [
+          "可以顺道参观印度庙吗？",
+          "斯里玛哈玛丽安曼兴都庙就在皇后街，参观前查看开放时间和着装要求。"
+        ],
+        [
+          "除了吃饭还能逛什么？",
+          "可看巴刹街一带的香料铺与布料店。"
+        ],
+        [
+          "可以在店内拍照吗？",
+          "拍商品或店员之前，先问店家。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "chowrasta-market",
+    "mapName": "Chowrasta Market Pasar Chowrasta George Town Penang",
+    "source": "https://mypenang.gov.my/view_directory.php?id=amRoa3REM0h5TFMzY2RhVzgwTjIyQT09",
+    "en": {
+      "name": "Chowrasta Market",
+      "area": "Jalan Chowrasta, George Town, Penang",
+      "tagline": "A morning market for fresh produce and Penang pantry goods",
+      "intro": "Go early and start at the market building, then follow Jalan Chowrasta to see the trading streets around it. It fits between breakfast and a walk through the old shopping district.",
+      "highlights": "Chowrasta is a neighbourhood market as well as a food-shopping stop for visitors. Browse fresh ingredients and look for the preserved fruits that make a manageable take-home purchase.",
+      "hours": "Penang Global Tourism lists daily 07:00–12:00. Aim for the earlier part of the morning for food and produce.",
+      "fee": "No admission charge. Purchases are priced by each vendor.",
+      "transport": "From Jalan Penang, turn into Jalan Chowrasta and enter on foot. Avoid choosing a pickup point in the busy market entrance.",
+      "route": [
+        "Begin inside the market with the fresh food stalls.",
+        "Step out along Jalan Chowrasta and browse the surrounding shops.",
+        "Return to Jalan Penang for breakfast or continue towards Lebuh Campbell."
+      ],
+      "tips": "Bring a small bag and small change. Move to the side before stopping in a narrow aisle.",
+      "photo": "Frame the entrance and legible market sign from the sidewalk. Ask first before making a close-up of a stall.",
+      "stay": "Stay around Jalan Penang or Lebuh Campbell to reach Chowrasta before breakfast.",
+      "faq": [
+        [
+          "What is the listed opening time?",
+          "Penang Global Tourism lists 07:00–12:00 daily."
+        ],
+        [
+          "What is easy to take home?",
+          "Look for labelled preserved fruit or packaged pantry goods, subject to your travel rules."
+        ],
+        [
+          "Is Campbell Street Market the same place?",
+          "They are separate markets. Chowrasta is by Jalan Penang and Jalan Chowrasta."
+        ],
+        [
+          "Is it better before breakfast or after lunch?",
+          "Visit before or around breakfast because the published schedule ends at noon."
+        ],
+        [
+          "Is photography allowed?",
+          "Photograph the exterior from the sidewalk and ask vendors before taking close-ups."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Pasar Chowrasta",
+      "area": "Jalan Chowrasta, George Town, Pulau Pinang",
+      "tagline": "Pasar pagi untuk hasil segar dan barangan dapur Pulau Pinang",
+      "intro": "Datang awal dan mulakan di bangunan pasar, kemudian susuri Jalan Chowrasta untuk melihat deretan kedai sekitarnya. Masukkan persinggahan ini dalam rancangan sarapan dan berjalan di kawasan niaga lama.",
+      "highlights": "Chowrasta ialah pasar kejiranan dan tempat pelawat membeli makanan. Lihat bahan segar dan cari jeruk buah, yang mudah dibawa pulang.",
+      "hours": "Pelancongan Global Pulau Pinang menyenaraikan 07:00–12:00 setiap hari. Datang lebih awal untuk makanan dan hasil segar.",
+      "fee": "Tiada bayaran masuk. Setiap peniaga menetapkan harga sendiri.",
+      "transport": "Dari Jalan Penang, belok ke Jalan Chowrasta dan masuk dengan berjalan kaki. Pilih tempat menunggu kenderaan di luar kesibukan pintu pasar.",
+      "route": [
+        "Mulakan dengan gerai barangan segar di dalam pasar.",
+        "Keluar ke Jalan Chowrasta untuk melihat kedai di sekitarnya.",
+        "Kembali ke Jalan Penang untuk bersarapan atau teruskan ke Lebuh Campbell."
+      ],
+      "tips": "Bawa beg kecil dan wang kecil. Berhenti di tepi apabila laluan sempit.",
+      "photo": "Rakam pintu masuk bersama papan tanda pasar dari kaki lima. Minta izin sebelum merakam gerai dari dekat.",
+      "stay": "Menginap sekitar Jalan Penang atau Lebuh Campbell untuk tiba sebelum sarapan.",
+      "faq": [
+        [
+          "Pukul berapa pasar dibuka?",
+          "Pelancongan Global Pulau Pinang menyenaraikan 07:00–12:00 setiap hari."
+        ],
+        [
+          "Apa yang mudah dibawa pulang?",
+          "Cari jeruk buah berlabel atau barangan berbungkus, tertakluk pada peraturan perjalanan."
+        ],
+        [
+          "Adakah Pasar Lebuh Campbell tempat yang sama?",
+          "Kedua-duanya pasar berasingan. Chowrasta terletak berhampiran Jalan Penang dan Jalan Chowrasta."
+        ],
+        [
+          "Datang sebelum sarapan atau selepas makan tengah hari?",
+          "Datang sebelum atau sekitar waktu sarapan kerana jadual yang diterbitkan tamat pada tengah hari."
+        ],
+        [
+          "Boleh mengambil gambar?",
+          "Rakam bahagian luar dari kaki lima dan minta izin peniaga untuk gambar dekat."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "吉灵万山（Chowrasta Market）",
+      "area": "槟城乔治市 Jalan Chowrasta",
+      "tagline": "买生鲜与槟城干粮的街坊早市",
+      "intro": "早点从市场楼逛起，再沿 Jalan Chowrasta 看周围商铺。可把市场安排在早餐和老商业街步行之间。",
+      "highlights": "这里既是居民日常买菜的市场，也是游客选购食材的一站。先看生鲜，再找一找方便带走的腌渍果品。",
+      "hours": "槟城环球旅游机构列出每日07:00–12:00。想看更多生鲜档位，尽量早一点到。",
+      "fee": "市场免费进入，货品由商家各自定价。",
+      "transport": "从槟榔律转入 Jalan Chowrasta，步行进入市场。叫车时把上车点选在入口人流以外。",
+      "route": [
+        "先逛市场内的生鲜摊位。",
+        "走到 Jalan Chowrasta，看市场外的街边店。",
+        "返回槟榔律吃早餐，或继续前往 Lebuh Campbell。"
+      ],
+      "tips": "带个小袋和零钱。在窄过道停下前先靠边。",
+      "photo": "在人行道取景，把大门和市场招牌一起拍清楚。近拍摊位先问摊主。",
+      "stay": "住在槟榔律或 Lebuh Campbell 一带，可在早餐前走到市场。",
+      "faq": [
+        [
+          "市场几点开？",
+          "槟城环球旅游机构列出每日07:00–12:00。"
+        ],
+        [
+          "什么适合带回家？",
+          "可选有标签的腌渍果品或包装干粮，并留意行程的携带规定。"
+        ],
+        [
+          "和 Campbell Street Market 是同一个市场吗？",
+          "两个市场分开。吉灵万山在槟榔律和 Jalan Chowrasta 一带。"
+        ],
+        [
+          "早餐前来还是午饭后？",
+          "早餐前后都可以。公布的营业时间到中午结束。"
+        ],
+        [
+          "市场可以拍照吗？",
+          "外观可从人行道拍，近拍摊位先询问商家。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "campbell-street-market",
+    "mapName": "Campbell Street Market Pasar Lebuh Campbell George Town Penang",
+    "source": "https://www.mypenang.gov.my/uploads/downloads/Penang-Tourist-Map-V01Feb19.pdf#page=1",
+    "en": {
+      "name": "Campbell Street Market",
+      "area": "Lebuh Campbell, George Town, Penang",
+      "tagline": "A historic neighbourhood market on an old shopping street",
+      "intro": "Start at the market facade and step inside when stalls are trading. The stop is best paired with a look at the old shophouses along Lebuh Campbell.",
+      "highlights": "The market building dates to 1900, making it one of George Town’s older markets. Notice the contrast between the market entrance and the narrower retail frontages that surround it.",
+      "hours": "Visit in the morning to find traders at work. Individual stalls keep their own hours.",
+      "fee": "Free to enter during trading hours. Goods are priced separately.",
+      "transport": "From Chowrasta, walk to Lebuh Campbell and follow the street to the Campbell Street Market entrance. Check the standalone market pin.",
+      "route": [
+        "Look at the market frontage from the sidewalk.",
+        "Go inside for a short browse while stalls are open.",
+        "Leave by Lebuh Campbell and look up at the neighbouring shophouse fronts."
+      ],
+      "tips": "Leave space for customers with baskets and for vendors receiving stock. Take photos away from the entrance.",
+      "photo": "Frame the entrance from a safe point across the street, then look for a perspective along the shopfronts.",
+      "stay": "Stay near Lebuh Campbell or Lebuh Chulia to fit this stop into an early shopping-street walk.",
+      "faq": [
+        [
+          "When was the building constructed?",
+          "Penang Global Tourism’s city map dates the market to 1900."
+        ],
+        [
+          "How is it different from Chowrasta?",
+          "It is a separate, smaller neighbourhood market on Lebuh Campbell."
+        ],
+        [
+          "What time should I come?",
+          "Come in the morning when market trading is the focus of the street."
+        ],
+        [
+          "Is it worth stopping if the stalls have closed?",
+          "Yes, for a brief look at the facade as part of a shophouse walk."
+        ],
+        [
+          "Can I combine both markets on foot?",
+          "Yes. Walk between Lebuh Campbell and Jalan Chowrasta, using the two different map pins."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Pasar Lebuh Campbell",
+      "area": "Lebuh Campbell, George Town, Pulau Pinang",
+      "tagline": "Pasar kejiranan bersejarah di jalan niaga lama",
+      "intro": "Mulakan di hadapan bangunan pasar dan masuk ketika gerai beroperasi. Padankan persinggahan ini dengan melihat rumah kedai lama di Lebuh Campbell.",
+      "highlights": "Bangunan pasar dibina pada 1900 dan merupakan antara pasar lama George Town. Perhatikan beza antara pintu masuk pasar dengan muka kedai yang lebih sempit di sekelilingnya.",
+      "hours": "Datang pada waktu pagi untuk melihat peniaga bekerja. Gerai mempunyai waktu operasi tersendiri.",
+      "fee": "Percuma masuk ketika pasar beroperasi. Harga barangan berasingan.",
+      "transport": "Dari Chowrasta, berjalan ke Lebuh Campbell dan ikut jalan sehingga ke pintu Pasar Lebuh Campbell. Gunakan pin khusus pasar.",
+      "route": [
+        "Lihat muka pasar dari kaki lima.",
+        "Masuk untuk berjalan sebentar ketika gerai dibuka.",
+        "Keluar ke Lebuh Campbell dan pandang muka rumah kedai berdekatan."
+      ],
+      "tips": "Beri ruang kepada pembeli yang membawa bakul dan peniaga yang menerima bekalan. Ambil gambar jauh dari pintu.",
+      "photo": "Rakam pintu masuk dari tempat yang selamat di seberang jalan. Kemudian cari sudut memanjang sepanjang deretan kedai.",
+      "stay": "Pilih penginapan sekitar Lebuh Campbell atau Lebuh Chulia supaya mudah singgah ketika bersiar awal pagi.",
+      "faq": [
+        [
+          "Bilakah bangunan pasar dibina?",
+          "Peta Pelancongan Global Pulau Pinang menyatakan pasar dibina pada 1900."
+        ],
+        [
+          "Apa bezanya dengan Chowrasta?",
+          "Pasar ini lebih kecil dan terletak secara berasingan di Lebuh Campbell."
+        ],
+        [
+          "Bila waktu sesuai untuk datang?",
+          "Datang pada waktu pagi ketika kegiatan pasar sedang berjalan."
+        ],
+        [
+          "Masih berbaloi jika gerai sudah tutup?",
+          "Ya, singgah sebentar melihat muka pasar ketika bersiar melihat rumah kedai."
+        ],
+        [
+          "Boleh berjalan ke kedua-dua pasar?",
+          "Boleh. Berjalan antara Lebuh Campbell dan Jalan Chowrasta serta gunakan dua pin lokasi berasingan."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "新街巴刹（Campbell Street Market）",
+      "area": "槟城乔治市新街（Lebuh Campbell）",
+      "tagline": "老商业街上的百年街坊市场",
+      "intro": "先看市场外立面，摊位开着时再进去逛一小圈。走出市场，还能接着看新街两侧的老店屋。",
+      "highlights": "市场楼建于1900年，是乔治市较早的市场之一。从街上看，市场大门和周围较窄的店面形成鲜明对比。",
+      "hours": "早上更适合看市场交易，各摊位按自己的营业时间经营。",
+      "fee": "营业时免费进入，购物另付。",
+      "transport": "从吉灵万山走到新街，沿街找新街巴刹入口，导航时选对应的独立地图标记。",
+      "route": [
+        "在人行道上先看市场立面。",
+        "趁摊位开着，进去简单逛一圈。",
+        "回到新街，抬头看相邻的老店屋。"
+      ],
+      "tips": "给提篮采购的住户和搬货的摊主留出空间，拍照时别站在出入口。",
+      "photo": "在人行道安全处拍市场大门，再转向街道纵深拍一排店面。",
+      "stay": "住在新街或吉宁仔街附近，可把这里安排进清早的商业街步行路线。",
+      "faq": [
+        [
+          "市场楼哪年建成？",
+          "槟城环球旅游机构的市区地图标注为1900年。"
+        ],
+        [
+          "与吉灵万山有何不同？",
+          "这是位于新街、规模较小的另一座街坊市场。"
+        ],
+        [
+          "什么时间来好？",
+          "建议早上来，看商贩做生意和居民采购。"
+        ],
+        [
+          "摊位收了还值得来吗？",
+          "可以在逛新街店屋时顺路看看市场立面。"
+        ],
+        [
+          "两座市场能步行串起来吗？",
+          "可以，在新街和 Jalan Chowrasta 之间步行，导航用各自的地图标记。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "hin-bus-depot",
+    "mapName": "Hin Bus Depot Jalan Gurdwara George Town Penang",
+    "source": "https://hinbusdepot.com/visitor-guide",
+    "en": {
+      "name": "Hin Bus Depot",
+      "area": "31A Jalan Gurdwara, 10300 George Town, Penang",
+      "tagline": "Contemporary art and makers in a former bus depot",
+      "intro": "Go through the Jalan Gurdwara entrance and begin with the courtyard. Plan your stop around either the exhibition space or the makers’ market for two different views of the same site.",
+      "highlights": "The repurposed depot became an art venue in 2014. Industrial structures, mural walls, exhibitions and independent outlets make the reuse of the old transport site part of the visit.",
+      "hours": "Public areas daily 10:00–22:00. Main exhibition Mon–Fri 12:00–19:00, Sat–Sun 10:00–19:00. Market Fri 12:00–19:00, Sat–Sun 10:00–17:00.",
+      "fee": "General admission is free. Individual purchases and ticketed programmes cost extra.",
+      "transport": "Walk from the KOMTAR area towards Jalan Gurdwara. Use the 31A entrance. The operator lists limited parking on site.",
+      "operator": "Hin Bus Depot",
+      "route": [
+        "Enter from Jalan Gurdwara and look around the courtyard.",
+        "Visit the main exhibition if it is open.",
+        "Browse the stalls on market days, or choose an outlet for a break."
+      ],
+      "tips": "Follow gallery photo rules. The operator asks visitors to leave pets at home.",
+      "photo": "Shoot across the open courtyard to show the old depot structures. Ask before making close-ups of stalls or art on display.",
+      "stay": "Stay around KOMTAR or Jalan Gurdwara to reach the depot on foot.",
+      "faq": [
+        [
+          "Is the market open every day?",
+          "No. The visitor guide lists Friday, Saturday and Sunday market hours."
+        ],
+        [
+          "Can I see the public areas after the exhibition closes?",
+          "Yes. The listed public-area hours extend to 22:00 daily."
+        ],
+        [
+          "Do I need a ticket for general entry?",
+          "General entry is free. Check individual programmes for ticket details."
+        ],
+        [
+          "Can I bring a dog?",
+          "The operator does not permit pets on the premises."
+        ],
+        [
+          "Is there parking on site?",
+          "There are limited spaces. The visitor guide also lists nearby streets and private car parks."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Hin Bus Depot",
+      "area": "31A Jalan Gurdwara, 10300 George Town, Pulau Pinang",
+      "tagline": "Seni kontemporari dan hasil kreatif di bekas depoh bas",
+      "intro": "Masuk dari Jalan Gurdwara dan mulakan di halaman. Rancang sama ada untuk melihat pameran atau mengunjungi pasar hasil kreatif. Setiap satunya memberikan pengalaman yang berbeza di tempat yang sama.",
+      "highlights": "Bekas depoh ini mula digunakan sebagai tempat seni pada 2014. Struktur perindustrian, mural, pameran dan premis bebas menjadikan perubahan fungsi depoh sebahagian daripada pengalaman lawatan.",
+      "hours": "Ruang awam setiap hari 10:00–22:00. Pameran utama Isnin–Jumaat 12:00–19:00, Sabtu–Ahad 10:00–19:00. Pasar Jumaat 12:00–19:00, Sabtu–Ahad 10:00–17:00.",
+      "fee": "Kemasukan umum percuma. Pembelian dan program bertiket berbayar secara berasingan.",
+      "transport": "Berjalan dari sekitar KOMTAR ke Jalan Gurdwara dan gunakan pintu masuk 31A. Pengendali menyediakan parkir terhad.",
+      "operator": "Hin Bus Depot",
+      "route": [
+        "Masuk dari Jalan Gurdwara dan lihat sekeliling halaman.",
+        "Kunjungi pameran utama ketika dibuka.",
+        "Pada hari pasar, lihat gerai yang ada, atau pilih premis untuk berehat."
+      ],
+      "tips": "Patuhi peraturan fotografi galeri. Pengendali tidak membenarkan haiwan peliharaan masuk.",
+      "photo": "Ambil gambar merentasi halaman untuk menunjukkan struktur depoh lama. Minta izin sebelum mengambil gambar dekat gerai atau karya.",
+      "stay": "Menginap sekitar KOMTAR atau Jalan Gurdwara supaya mudah berjalan ke depoh.",
+      "faq": [
+        [
+          "Adakah pasar dibuka setiap hari?",
+          "Tidak. Panduan pelawat menyenaraikan waktu pasar pada Jumaat, Sabtu dan Ahad."
+        ],
+        [
+          "Boleh masuk ke ruang awam selepas pameran tutup?",
+          "Boleh. Waktu ruang awam yang disenaraikan berlanjutan hingga 22:00 setiap hari."
+        ],
+        [
+          "Perlu tiket untuk kemasukan umum?",
+          "Kemasukan umum percuma. Semak butiran tiket untuk program tertentu."
+        ],
+        [
+          "Boleh bawa anjing?",
+          "Pengendali tidak membenarkan haiwan peliharaan berada di premis."
+        ],
+        [
+          "Ada parkir di depoh?",
+          "Ruang terhad. Panduan pelawat turut menyenaraikan jalan dan parkir persendirian berhampiran."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "Hin Bus Depot 兴巴士艺文空间",
+      "area": "槟城乔治市 Jalan Gurdwara 31A号，10300",
+      "tagline": "在旧巴士车库看展、逛创意市集",
+      "intro": "从 Jalan Gurdwara 进门，先走到院子。看主展厅或赶上创作人市集，两种行程能看到同一座旧车库的不同用法。",
+      "highlights": "旧车库在2014年开始用作艺术展场。工业建筑、壁画、展览和独立店铺并存，参观时也能看出原来的交通用地如何改作文化空间。",
+      "hours": "公共区每日10:00–22:00。主展厅周一至周五12:00–19:00，周末10:00–19:00。市集周五12:00–19:00，周末10:00–17:00。",
+      "fee": "一般入场免费。购物和须购票的活动另付。",
+      "transport": "从光大（KOMTAR）一带走向 Jalan Gurdwara，从31A号入口进。场内停车位有限。",
+      "operator": "Hin Bus Depot",
+      "route": [
+        "从 Jalan Gurdwara 进门，先看院子。",
+        "主展厅开放时进去看看当期展览。",
+        "市集当天逛摊位，也可以到场内店铺歇脚。"
+      ],
+      "tips": "按展厅规定拍照。运营方规定宠物不得入场。",
+      "photo": "横过院子取景，拍出旧车库结构。近拍摊位或展品之前先问工作人员。",
+      "stay": "住在光大或 Jalan Gurdwara 一带，步行到这里方便。",
+      "faq": [
+        [
+          "市集每天都有吗？",
+          "没有。访客指南列的是周五、周六和周日。"
+        ],
+        [
+          "闭展后还能进公共区吗？",
+          "可以。公布的公共区开放时间到每日22:00。"
+        ],
+        [
+          "普通入场要买票吗？",
+          "一般入场免费，个别活动查看各自票务说明。"
+        ],
+        [
+          "可以带狗吗？",
+          "运营方规定宠物不能入场。"
+        ],
+        [
+          "场内有停车位吗？",
+          "有少量车位。运营方访客指南列出邻近的路边车位和私人停车场。"
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "penang-botanic-gardens",
+    "mapName": "Penang Botanic Gardens Jalan Kebun Bunga George Town Penang",
+    "source": "https://botanicalgardens.penang.gov.my/index.php/hubungi-kami/peta-lokasi",
+    "en": {
+      "name": "Penang Botanic Gardens",
+      "area": "Jalan Kebun Bunga, 10350 George Town, Penang",
+      "tagline": "Tropical plants and wooded paths below Penang Hill",
+      "intro": "Leave the dense streets of central George Town for a walk through the landscaped garden and wooded slopes. Start with the main paths so you can choose a short loop without committing to a forest trail.",
+      "highlights": "The garden has been part of Penang’s botanical landscape for more than a century. Paths connect planted areas, lawns and forest edges with different levels of shade and effort.",
+      "hours": "Daily 06:30–19:30 according to the Botanic Gardens Department.",
+      "fee": "Free general admission.",
+      "transport": "Use a taxi or ride-hailing service from the historic centre and choose the main garden entrance at Jalan Kebun Bunga as the drop-off.",
+      "operator": "Penang Botanic Gardens Department",
+      "route": [
+        "Enter at Jalan Kebun Bunga and read the route signs.",
+        "Follow the main landscaped paths past the lawns and plant displays.",
+        "Return along a signed route before taking on any longer forest trail."
+      ],
+      "tips": "Do not feed or approach macaques. Keep food packed away and use grippy shoes after rain.",
+      "photo": "Frame the curve of a main path beneath the trees with the greenery behind it. Leave wildlife room and use zoom for close views.",
+      "stay": "Base yourself near central George Town for heritage sights, or near the Jalan Gottlieb area for a shorter trip to the garden.",
+      "faq": [
+        [
+          "What are the hours?",
+          "The department lists 06:30–19:30 daily."
+        ],
+        [
+          "Is admission free?",
+          "Yes, general admission to the garden is free."
+        ],
+        [
+          "Is there wheelchair access?",
+          "The department lists wheelchair access. Choose the main paths and check gradients when planning your route."
+        ],
+        [
+          "Can I feed macaques?",
+          "Keep food packed away and give the animals space."
+        ],
+        [
+          "Can I include the garden in a walk from the old town?",
+          "It is away from the heritage core. Take a ride to Jalan Kebun Bunga and save your walking time for the garden."
+        ]
+      ]
+    },
+    "ms": {
+      "name": "Taman Botani Pulau Pinang",
+      "area": "Jalan Kebun Bunga, 10350 George Town, Pulau Pinang",
+      "tagline": "Tumbuhan tropika dan laluan berhutan di kaki Bukit Bendera",
+      "intro": "Tinggalkan jalan padat di pusat George Town untuk berjalan di taman dan pinggir hutan. Mulakan di laluan utama supaya mudah memilih pusingan pendek tanpa perlu memasuki denai hutan.",
+      "highlights": "Taman ini telah menjadi sebahagian daripada landskap botani Pulau Pinang selama lebih seabad. Laluan menghubungkan kawasan tanaman, padang dan pinggir hutan yang menawarkan tahap teduhan dan kesukaran berbeza.",
+      "hours": "Setiap hari 06:30–19:30 mengikut Jabatan Taman Botani.",
+      "fee": "Kemasukan umum percuma.",
+      "transport": "Naik teksi atau kenderaan e-panggilan dari pusat warisan dan pilih pintu utama di Jalan Kebun Bunga sebagai tempat turun.",
+      "operator": "Jabatan Taman Botani Pulau Pinang",
+      "route": [
+        "Masuk dari Jalan Kebun Bunga dan baca papan tanda laluan.",
+        "Ikut laluan taman utama melepasi padang dan tanaman.",
+        "Kembali melalui laluan bertanda sebelum memilih denai hutan yang lebih panjang."
+      ],
+      "tips": "Jangan beri makan atau dekati kera. Simpan makanan dalam beg dan gunakan kasut yang mencengkam selepas hujan.",
+      "photo": "Rakam lengkung laluan di bawah pokok dengan tumbuhan hijau di belakangnya. Beri ruang kepada haiwan dan gunakan zum untuk gambar dekat.",
+      "stay": "Menginap di pusat George Town untuk melawat kawasan warisan, atau sekitar Jalan Gottlieb untuk perjalanan yang lebih pendek ke taman.",
+      "faq": [
+        [
+          "Apakah waktu operasi?",
+          "Jabatan menyenaraikan 06:30–19:30 setiap hari."
+        ],
+        [
+          "Adakah kemasukan percuma?",
+          "Ya, kemasukan umum ke taman percuma."
+        ],
+        [
+          "Ada akses kerusi roda?",
+          "Jabatan menyenaraikan akses kerusi roda. Pilih laluan utama dan periksa kecerunan semasa merancang."
+        ],
+        [
+          "Boleh beri makan kera?",
+          "Simpan makanan dan beri ruang kepada haiwan."
+        ],
+        [
+          "Boleh berjalan dari bandar lama?",
+          "Taman terletak di luar teras warisan. Naik kenderaan ke Jalan Kebun Bunga dan luangkan masa berjalan di taman."
+        ]
+      ]
+    },
+    "zh": {
+      "name": "槟城植物园",
+      "area": "槟城乔治市 Jalan Kebun Bunga，10350",
+      "tagline": "升旗山脚的热带植物和林荫步道",
+      "intro": "离开乔治市中心街巷，走到植物园的草地和林边。先走主路，想短游可以绕一小圈，体力和时间充足再考虑林间小径。",
+      "highlights": "这座植物园在槟城已有一百多年历史。步道连接栽植区、草地与森林边缘，遮荫和所需体力各有不同。",
+      "hours": "槟城植物园管理部门列出每日06:30–19:30开放。",
+      "fee": "一般入园免费。",
+      "transport": "从历史城区搭出租车或网约车，下车点选 Jalan Kebun Bunga 的植物园主入口。",
+      "operator": "槟城植物园局（Jabatan Taman Botani Pulau Pinang）",
+      "route": [
+        "从 Jalan Kebun Bunga 入园，先看步道指示。",
+        "走园内主路，经过草地和植物展示区。",
+        "从有指示的路折返。准备好时间和体力，再另走较长的林间小径。"
+      ],
+      "tips": "别喂食或靠近猕猴，食物收进包里；刚下过雨时穿防滑鞋。",
+      "photo": "从树荫下拍弯曲的主路，把远处的绿意留作背景。拍动物用变焦，给它们留出空间。",
+      "stay": "主要逛古迹可住乔治市中心，想缩短到植物园的车程可住 Jalan Gottlieb 一带。",
+      "faq": [
+        [
+          "植物园几点开？",
+          "园方列出每日06:30–19:30。"
+        ],
+        [
+          "入园免费吗？",
+          "一般入园免费。"
+        ],
+        [
+          "轮椅方便通行吗？",
+          "园方列有轮椅通行设施，计划路线时可选主路并留意坡度。"
+        ],
+        [
+          "可以喂猕猴吗？",
+          "把食物收好，和动物保持距离。"
+        ],
+        [
+          "可以把这里安排进老城步行路线吗？",
+          "植物园在遗产核心区之外。搭车到 Jalan Kebun Bunga，把步行时间留给园内。"
+        ]
+      ]
+    }
+  }
+]

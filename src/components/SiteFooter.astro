@@ -1,0 +1,13 @@
+---
+import type { PageContent } from '../i18n/ui';
+
+interface Props {
+  content: PageContent;
+}
+const { content } = Astro.props;
+---
+<footer>
+  <div class="footer-brand"><span class="brand-mark">GT</span><span>{content.footer.brand}</span></div>
+  <p>{content.footer.note}</p>
+  <span>{content.footer.copyright}</span>
+</footer>
