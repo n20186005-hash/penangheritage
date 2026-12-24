@@ -147,7 +147,7 @@ export const content: PageContent = {
   },
   footer: {
     brand: 'GEORGE TOWN HERITAGE',
-    note: 'This website is an independent non-profit visitor information project and is not affiliated with any government agency, official organisation or commercial operator.',
+    note: 'This website is an independent visitor information project and is not affiliated with any government agency, official organisation or commercial operator.',
     copyright: '© 2026 George Town Heritage Trails. All rights reserved.',
     legalKicker: '10 / SITE USE',
     legalTitle1: 'Privacy, terms and',

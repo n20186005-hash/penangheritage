@@ -147,7 +147,7 @@ export const content: PageContent = {
   },
   footer: {
     brand: '乔治市遗产漫步',
-    note: '本网站为一个独立的非营利游客信息指南项目，与任何政府机构、官方组织或商业运营方均无隶属关系。',
+    note: '本网站为一个独立的游客信息指南项目，与任何政府机构、官方组织或商业运营方均无隶属关系。',
     copyright: '© 2026 乔治市遗产漫步。保留所有权利。',
     legalKicker: '10 / 使用说明',
     legalTitle1: '隐私、条款与',
