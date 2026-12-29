@@ -4,6 +4,7 @@ import { languages, languagesList, pathForLang, type Lang, type PageContent } fr
 import { guidePath } from '../data/guides';
 import { guideLabels } from '../i18n/guides';
 import SiteFooter from './SiteFooter.astro';
+import HeritageTour from './HeritageTour.astro';
 
 interface Props {
   content: PageContent;
@@ -115,6 +116,7 @@ const mapsEmbed = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3971.99
         <button class="card-save" data-save={item.title}>{content.routes.saveLabel}</button>
       </article>)}
     </div>
+    <HeritageTour lang={lang} />
   </section>
   <section class="practical section" id="praktikal">
     <div class="section-kicker">{content.practical.kicker}</div>

@@ -1,0 +1,95 @@
+---
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tourUrl = 'https://affiliate.klook.com/redirect?aid=150911&aff_adid=1717740&k_site=https%3A%2F%2Fwww.klook.com%2Fen-MY%2Factivity%2F175516-george-town-4-places-of-worship-half-day-private-heritage-walking-tour%2F';
+
+const copy = {
+  ms: {
+    title: 'Pilihan berjalan bersama pemandu',
+    details: 'Lawatan warisan berbayar selama kira-kira tiga jam ini melalui Little India, rumah ibadat dan seni jalanan George Town. Semak bahasa pemandu, akses ke ruang dalaman dan apa yang termasuk dalam pilihan anda di Klook.',
+    action: 'Semak harga lawatan di Klook',
+    disclosure: 'Pautan gabungan. Kami mungkin menerima komisen daripada tempahan yang layak.',
+  },
+  en: {
+    title: 'Prefer to walk with a guide?',
+    details: 'This optional paid heritage walk takes about three hours and covers Little India, places of worship and George Town street art. Check your selected option on Klook for guide language, indoor access and what’s included.',
+    action: 'Check tour prices on Klook',
+    disclosure: 'Affiliate link. We may earn a commission on eligible bookings.',
+  },
+  zh: {
+    title: '想跟着导游走一程？',
+    details: '这项约三小时的付费遗产步行导览途经小印度、宗教场所和乔治市街头艺术点。请在 Klook 核对所选套餐的导览语言、能否入内及包含项目。',
+    action: '在 Klook 查看导览价格',
+    disclosure: '联盟链接。通过此链接完成符合条件的预订，本站可能获得佣金。',
+  },
+}[lang];
+---
+<aside class="heritage-tour" aria-labelledby="heritage-tour-title">
+  <h3 id="heritage-tour-title">{copy.title}</h3>
+  <p>{copy.details}</p>
+  <a class="tour-link" href={tourUrl} rel="sponsored" aria-describedby="heritage-tour-disclosure">
+    {copy.action}
+  </a>
+  <p class="tour-disclosure" id="heritage-tour-disclosure">{copy.disclosure}</p>
+</aside>
+
+<style>
+  .heritage-tour {
+    max-width: 42rem;
+    margin-top: 2rem;
+    padding: 1.25rem 0 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .heritage-tour h3 {
+    font-size: 1.5rem;
+  }
+
+  .heritage-tour p {
+    margin: 0.5rem 0 1rem;
+    overflow-wrap: anywhere;
+  }
+
+  .tour-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: min(100%, 300px);
+    max-width: 100%;
+    min-height: 64px;
+    padding: 0.75rem 1rem;
+    background: var(--indigo);
+    color: var(--paper);
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.3;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .tour-link:hover {
+    background: var(--ink);
+    text-decoration: underline;
+  }
+
+  .tour-link:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 4px;
+  }
+
+  .heritage-tour .tour-disclosure {
+    margin-bottom: 0;
+    font-size: 0.875rem;
+  }
+
+  @media (max-width: 800px) {
+    .tour-link {
+      width: 100%;
+    }
+  }
+</style>

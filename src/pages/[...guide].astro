@@ -2,6 +2,7 @@
 import '../styles.css';
 import Head from '../components/Head.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import HeritageTour from '../components/HeritageTour.astro';
 import { guideDirections, guideGroups, guideMap, guidePath, guides, type Guide } from '../data/guides';
 import { content as en } from '../i18n/en';
 import { content as ms } from '../i18n/ms';
@@ -150,6 +151,7 @@ const number = new Intl.NumberFormat(languages[lang].htmlLang);
             </section>
             <section><h2>{labels.tips}</h2><p>{place.tips}</p><p>{place.cautions}</p></section>
           </div>
+          {guide.slug === 'little-india' && <HeritageTour lang={lang} />}
         </section>
         <section class="section guide-section">
           <div class="guide-columns">
