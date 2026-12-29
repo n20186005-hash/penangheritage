@@ -1,0 +1,108 @@
+---
+import '../../styles.css';
+import SiteFooter from '../../components/SiteFooter.astro';
+import copy from '../../data/george-town-map.json';
+import { content as en } from '../../i18n/en';
+import { content as ms } from '../../i18n/ms';
+import { content as zh } from '../../i18n/zh';
+import { languages, languagesList, pathForLang, type Lang } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return languagesList.map(lang => ({ params: { locale: lang === 'ms' ? undefined : lang }, props: { lang } }));
+}
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const content = { ms, en, zh }[lang];
+const t = copy[lang];
+const pathFor = (l: Lang) => pathForLang(l) + 'george-town-map/';
+const url = (l: Lang) => new URL(pathFor(l), Astro.site).href;
+const lines = [
+  ['#963b27','46,96 65,42 193,55'],
+  ['#216147','197,33 89,88 38,70'],
+  ['#15577b','47,25 196,32 207,70 91,112'],
+  ['#70407c','94,23 123,67 137,112'],
+  ['#855111','206,32 149,47 32,104']
+];
+---
+<!doctype html>
+<html lang={languages[lang].htmlLang}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{t.title}</title>
+  <meta name="description" content={t.description} />
+  <meta property="og:title" content={t.h1} />
+  <meta property="og:description" content={t.description} />
+  <meta property="og:url" content={url(lang)} />
+  <link rel="canonical" href={url(lang)} />
+  {languagesList.map(l => <link rel="alternate" hreflang={languages[l].hreflang} href={url(l)} />)}
+  <link rel="alternate" hreflang="x-default" href={url('ms')} />
+  <link rel="icon" href="/icons/favicon.svg" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href={pathForLang(lang)}>
+      <span class="brand-mark">GT</span>
+      <span>{content.header.brandTop}<br/><b>{content.header.brandBottom}</b></span>
+    </a>
+    <nav class="lang-switch" aria-label="Bahasa · Language · 语言">
+      {languagesList.map(l => <a href={pathFor(l)} lang={languages[l].htmlLang} class:list={{active:l===lang}} aria-current={l===lang?'page':undefined}>{languages[l].short}</a>)}
+    </nav>
+  </header>
+  <main>
+    <h1>{t.h1}</h1>
+    <p class="intro">{t.intro}</p>
+    <p>{t.caption}</p>
+    <nav class="atlas" aria-label={t.title}>
+      {t.routes.map((route,i) => <a href={'#r'+i} style={{'--tone':lines[i][0]}}>
+        <strong>0{i+1} · {route.name}</strong>
+        <svg viewBox="0 0 240 138" width="240" height="138" aria-hidden="true">
+          {i===2 && <path d="M0 9 Q120 2 223 14 L238 65 L94 138 H240 V0 H0Z" fill="#c6dfde"/>}
+          {i===4 && <path d="M0 0 H17 Q35 75 13 138 H0Z" fill="#c6dfde"/>}
+          {i===1 && [0,1,2].map(n=><ellipse cx="70" cy="80" rx={39+n*17} ry={25+n*12} fill="none" stroke="#c1d3b9"/>)}
+          <polyline points={lines[i][1]} fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="7 5"/>
+          {lines[i][1].split(' ').map((point,j) => <g transform={'translate('+point+')'}>
+            <circle r="15" fill="currentColor"/>
+            <text y="6" text-anchor="middle" fill="white" font-size="19" font-weight="bold">{j+1}</text>
+          </g>)}
+        </svg>
+        <ol>{route.stops.map(stop => <li>{stop.name}</li>)}</ol>
+      </a>)}
+    </nav>
+    {t.routes.map((route,i) => <section id={'r'+i} style={{'--tone':lines[i][0]}}>
+      <h2>0{i+1} · {route.name}</h2>
+      <p>{route.lead}</p>
+      <ol>{route.stops.map(stop => <li>
+        {stop.slug ? <a href={pathForLang(lang)+'nearby/'+stop.slug+'/'}>{stop.name}</a> : <b>{stop.name}</b>}
+        <p>{stop.text}</p>
+      </li>)}</ol>
+    </section>)}
+    <section><h2>{t.tips}</h2><p>{t.note}</p></section>
+    <section><h2>{t.faq}</h2>
+      {t.questions.map(([q,a]) => <div><h3>{q}</h3><p>{a}</p></div>)}
+    </section>
+  </main>
+  <SiteFooter content={content} />
+</body>
+</html>
+<style>
+  main{width:min(92%,1160px);margin:4rem auto;overflow-wrap:anywhere}
+  h1{font-size:clamp(2.3rem,5vw,4.6rem);max-width:20ch}
+  .intro{font-size:1.22rem;max-width:65ch}
+  .atlas{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin:2rem 0 4rem}
+  .atlas a{padding:14px;background:#faf6ec;color:var(--tone);border-top:5px solid;font-size:16px}
+  strong{display:block;min-height:3.4em}
+  svg{display:block;width:100%;height:auto}
+  ol{padding-inline-start:1.5em}
+  section{max-width:760px;margin:3rem auto;border-top:2px solid var(--tone,var(--ink));padding-top:1.5rem;scroll-margin-top:110px}
+  h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--tone,var(--ink))}
+  h3{font-size:1.35rem;line-height:1.25;margin-top:2rem}
+  section li p{margin-top:.15rem}
+  section a,section b{display:inline-flex;align-items:center;min-height:48px;color:var(--tone);font-weight:bold}
+  section a{text-decoration:underline;text-underline-offset:4px}
+  a:focus-visible{outline:3px solid #993617;outline-offset:3px}
+  a{scroll-margin-top:100px}
+  .topbar .lang-switch{display:flex;font-size:14px}
+  .lang-switch a{font-size:14px;min-height:48px;display:grid;place-items:center}
+  @media(max-width:550px){.topbar{height:auto;padding:8px 4%;flex-wrap:wrap;position:static}.atlas a,section a{width:100%}.brand{font-size:14px}strong{min-height:0}}
+</style>

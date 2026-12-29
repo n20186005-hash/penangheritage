@@ -1,0 +1,422 @@
+{
+  "ms": {
+    "title": "Peta George Town dan Pulau Pinang",
+    "h1": "Lima laluan dari George Town",
+    "description": "Pilih antara lorong warisan, hutan bukit, pesisir, muzium keluarga dan Balik Pulau. Semak masa berjalan, tiket dan cara pulang.",
+    "intro": "Jika ada dua jam di zon teras UNESCO, pilih ukiran kongsi atau angin laut. Ketika hujan, cuba muzium bersama anak. Asingkan satu hari untuk bukit atau desa di barat daya, kedua-duanya di luar zon warisan.",
+    "caption": "Lakaran dari George Town · Utara di atas · Bukan mengikut skala. Pilih satu warna. Masa perjalanan ialah anggaran dari pusat bandar, termasuk masa rehat dalam jumlah keseluruhan.",
+    "routes": [
+      {
+        "name": "Kongsi dan lorong",
+        "lead": "2–3 jam · Untuk peminat seni bina. Mulakan di Cannon Square dan ikut Lebuh Armenian ke timur. Semak waktu dua kongsi sebelum membeli tiket. Jika ditutup, lihat muka bangunan dari jalan.",
+        "stops": [
+          {
+            "name": "Khoo Kongsi",
+            "text": "Pagi · 40–55 min. Jalan 5–15 min dari pusat bandar ke Cannon Square. Beli tiket untuk melihat ukiran di bawah cucur atap.",
+            "slug": "khoo-kongsi"
+          },
+          {
+            "name": "Lebuh Armenian",
+            "text": "Lewat pagi · 25–35 min. Jalan 3–5 min ke simpang Lebuh Cannon. Laluan awam percuma. Beri ruang di kaki lima.",
+            "slug": "armenian-street"
+          },
+          {
+            "name": "Cheah Kongsi",
+            "text": "Sebelum makan tengah hari · 30–45 min. Jalan 5–10 min ke timur. Semak tiket di pintu sebelum masuk ke halaman.",
+            "slug": "cheah-kongsi"
+          }
+        ]
+      },
+      {
+        "name": "Dari taman ke kanopi",
+        "lead": "6–8 jam · Untuk pencinta alam. Naik kereta ke Air Itam selepas taman. Semak operasi kereta api bukit dan tiket The Habitat secara berasingan. Sediakan 60–100 min untuk turun dan pulang dengan kereta.",
+        "stops": [
+          {
+            "name": "Taman Botani Pulau Pinang",
+            "text": "Awal pagi · 45–60 min. Kereta 20–35 min. Ikut laluan utama percuma dan perhatikan bentuk daun dari tepi denai.",
+            "slug": "penang-botanic-gardens"
+          },
+          {
+            "name": "Bukit Bendera",
+            "text": "Pagi · 30–45 min di puncak. Kereta 25–45 min ke stesen bawah, kemudian 25–60 min untuk beratur dan menaiki tren bertiket. Cari garis pantai dari atas.",
+            "slug": ""
+          },
+          {
+            "name": "The Habitat Penang Hill",
+            "text": "Tengah hari · 90–120 min. Jalan 10–20 min dari stesen atas. Ikut denai bertiket ke laluan kanopi jika dibuka. Jika ribut, tangguhkan lawatan.",
+            "slug": ""
+          }
+        ]
+      },
+      {
+        "name": "Dari padang ke jeti",
+        "lead": "2–3 jam · Untuk jurugambar. Susuri pesisir utara ke timur lalu belok ke selatan di Pengkalan Weld. Tiada tempahan untuk laluan luar. Pulang dengan kereta dalam 10–20 min.",
+        "stops": [
+          {
+            "name": "Padang Kota Lama",
+            "text": "Awal pagi · 20–30 min. Jalan 10–20 min dari pusat bandar. Mulakan di tepi laut dekat Dewan Bandaraya, percuma.",
+            "slug": "esplanade"
+          },
+          {
+            "name": "Kota Cornwallis",
+            "text": "Pagi · 15–25 min. Jalan 5–10 min ke tembok luar, percuma. Jika mahu masuk, semak tiket dan tambah masa.",
+            "slug": "fort-cornwallis"
+          },
+          {
+            "name": "Menara Jam Ratu Victoria",
+            "text": "Pagi · 10–15 min. Jalan 3–6 min ke selatan. Ambil gambar percuma dari kaki lima, jauh dari bulatan.",
+            "slug": "queen-victoria-memorial-clock-tower"
+          },
+          {
+            "name": "Jeti Klan",
+            "text": "Lewat pagi · 25–40 min. Jalan 20–30 min melalui terminal feri. Ikut papan waktu di jeti. Laluan awam tanpa tiket, jangan rakam rumah tanpa izin.",
+            "slug": "clan-jetties"
+          }
+        ]
+      },
+      {
+        "name": "Muzium bersama anak",
+        "lead": "4–5 jam · Bergerak dari utara ke selatan. Semak kemasukan terakhir dan beli tiket satu demi satu. Jika anak letih, terus ke muzium makanan. Kereta balik 10–20 min.",
+        "stops": [
+          {
+            "name": "Muzium 3D Trick Art",
+            "text": "Pagi · 45–60 min. Kereta 10–20 min ke Lebuh Penang. Masuk dengan tiket dan bergilir mengambil gambar ilusi.",
+            "slug": "penang-3d-trick-art-museum"
+          },
+          {
+            "name": "Rumah Agam Peranakan Pinang",
+            "text": "Lewat pagi · 45–60 min. Jalan 5–12 min ke Lebuh Gereja. Tiket berasingan. Cari corak yang sama pada jubin.",
+            "slug": "pinang-peranakan-mansion"
+          },
+          {
+            "name": "Muzium Wonderfood",
+            "text": "Selepas makan · 45–60 min. Jalan 5–10 min ke Lebuh Pantai. Beli tiket dan cari model hidangan tengah hari tadi.",
+            "slug": "wonderfood-museum"
+          }
+        ]
+      },
+      {
+        "name": "Desa Balik Pulau",
+        "lead": "5–7 jam · Untuk peminat makanan dan suasana desa. Atur kereta pergi balik sebelum bertolak. Tiga tempat awam ini tidak perlu ditempah. Sediakan 50–80 min dari pantai ke George Town.",
+        "stops": [
+          {
+            "name": "Pasar Awam Balik Pulau",
+            "text": "Pagi · 45–60 min. Kereta 45–75 min merentasi bukit. Masuk percuma. Cari buah tempatan dan bayar sarapan di gerai.",
+            "slug": ""
+          },
+          {
+            "name": "Bulatan Balik Pulau",
+            "text": "Lewat pagi · 15–25 min. Kereta 5–10 min ke pekan lama. Lihat pancuran lama dari kaki lima tanpa bayaran.",
+            "slug": ""
+          },
+          {
+            "name": "Pantai Malindo",
+            "text": "Selepas makan · 30–45 min. Kereta 15–25 min ke Kuala Sungai Burung melalui kawasan pertanian. Nikmati pantai percuma. Jangan masuk ke ladang persendirian.",
+            "slug": ""
+          }
+        ]
+      }
+    ],
+    "tips": "Sebelum keluar",
+    "note": "Mulakan awal sebelum panas. Semak cuaca dan waktu masuk pada malam sebelumnya. Simpan salinan pasport, visa jika perlu, insurans dan tiket di luar talian. Bawa wang kecil untuk pasar, kad, penyesuai jenis G dan peta luar talian. Tutup bahu dan lutut di tempat ibadat. Kecemasan 999.",
+    "faq": "Soalan lazim",
+    "questions": [
+      [
+        "Hanya dua jam?",
+        "Pilih Khoo Kongsi dan Lebuh Armenian. Sambung ke Cheah Kongsi jika ada masa."
+      ],
+      [
+        "Boleh tanpa kereta?",
+        "Boleh berjalan di bandar. Untuk bukit, tempah kereta ke stesen bawah, bukan ke puncak."
+      ],
+      [
+        "Bagaimana jika hujan lebat?",
+        "Tunggu di dalam muzium sehingga reda. Tangguhkan jeti dan laluan kanopi."
+      ],
+      [
+        "Boleh lihat matahari terbenam di Malindo?",
+        "Boleh jika cuaca baik. Tambah beberapa jam dan sahkan lokasi jemputan sebelum gelap."
+      ]
+    ]
+  },
+  "en": {
+    "title": "George Town and Penang travel map",
+    "h1": "Five routes from George Town",
+    "description": "Choose a heritage walk, hill forest, waterfront, family museums or Balik Pulau. Plan each stop with walking times, tickets and return options.",
+    "intro": "With two hours in the UNESCO core, choose carved clan halls or the waterfront. Save the museums for a wet family morning. Give the forest or the southwest countryside its own day outside the heritage zone.",
+    "caption": "Route sketches from George Town · North up, scales vary. Choose a colour. Travel times are estimates from the centre, with breaks in the totals.",
+    "routes": [
+      {
+        "name": "Clan halls and lanes",
+        "lead": "2–3 hours · Start in Cannon Square for carved beams, then follow Armenian Street east. Check both halls before paying. If a ceremony closes one, compare the façades from the street.",
+        "stops": [
+          {
+            "name": "Khoo Kongsi",
+            "text": "Morning · 40–55 min. Walk 5–15 min from the centre to Cannon Square. Ticketed interior. Look up beneath the eaves.",
+            "slug": "khoo-kongsi"
+          },
+          {
+            "name": "Armenian Street",
+            "text": "Late morning · 25–35 min. Walk 3–5 min to the Cannon Street junction. The public street is free. Keep shop entrances clear.",
+            "slug": "armenian-street"
+          },
+          {
+            "name": "Cheah Kongsi",
+            "text": "Before lunch · 30–45 min. Walk east for 5–10 min. Check admission at the gate before entering the courtyard.",
+            "slug": "cheah-kongsi"
+          }
+        ]
+      },
+      {
+        "name": "Garden to canopy",
+        "lead": "6–8 hours · For nature lovers. Transfer by road to Air Itam after the gardens. Check funicular service and separate Habitat admission before leaving. Allow 60–100 min for the descent and drive back.",
+        "stops": [
+          {
+            "name": "Penang Botanic Gardens",
+            "text": "Early morning · 45–60 min. Drive 20–35 min. Follow the free main paths and compare leaf shapes from the trail.",
+            "slug": "penang-botanic-gardens"
+          },
+          {
+            "name": "Penang Hill",
+            "text": "Morning · 30–45 min at the top. Drive 25–45 min to the lower station. Budget 25–60 min for the ticketed train and queue. Trace the coast from the summit.",
+            "slug": ""
+          },
+          {
+            "name": "The Habitat Penang Hill",
+            "text": "Midday · 90–120 min. Walk 10–20 min from the upper station. Follow the paid nature trail to the canopy walk when open. Postpone in storms.",
+            "slug": ""
+          }
+        ]
+      },
+      {
+        "name": "From the field to the jetties",
+        "lead": "2–3 hours · For photographers. Walk east along the north shore, then south along Weld Quay. No booking for exterior views. Allow 10–20 min by car back to the centre.",
+        "stops": [
+          {
+            "name": "Esplanade",
+            "text": "Early morning · 20–30 min. Walk 10–20 min from the centre. Start on the free seafront near City Hall.",
+            "slug": "esplanade"
+          },
+          {
+            "name": "Fort Cornwallis",
+            "text": "Morning · 15–25 min. Walk 5–10 min to see the outer walls for free. Check tickets and add time for entry.",
+            "slug": "fort-cornwallis"
+          },
+          {
+            "name": "Queen Victoria Memorial Clock Tower",
+            "text": "Morning · 10–15 min. Walk south 3–6 min. Photograph it free from the pavement, clear of the roundabout.",
+            "slug": "queen-victoria-memorial-clock-tower"
+          },
+          {
+            "name": "Clan Jetties",
+            "text": "Late morning · 25–40 min. Walk 20–30 min past the ferry terminal. Follow posted visiting hours on the free public walkways. Ask before photographing homes.",
+            "slug": "clan-jetties"
+          }
+        ]
+      },
+      {
+        "name": "Museums with children",
+        "lead": "4–5 hours · Work north to south. Check last entry and buy one ticket at a time. Skip the middle stop if the children tire. Allow 10–20 min by car back.",
+        "stops": [
+          {
+            "name": "Penang 3D Trick Art Museum",
+            "text": "Morning · 45–60 min. Drive 10–20 min to Penang Street. Buy admission and take turns posing for optical illusions.",
+            "slug": "penang-3d-trick-art-museum"
+          },
+          {
+            "name": "Pinang Peranakan Mansion",
+            "text": "Late morning · 45–60 min. Walk 5–12 min to Church Street. Separate ticket. Ask children to spot repeating tile patterns.",
+            "slug": "pinang-peranakan-mansion"
+          },
+          {
+            "name": "Wonderfood Museum",
+            "text": "After lunch · 45–60 min. Walk 5–10 min to Beach Street. Buy a ticket and hunt for a model of your lunch.",
+            "slug": "wonderfood-museum"
+          }
+        ]
+      },
+      {
+        "name": "Rural Balik Pulau",
+        "lead": "5–7 hours · For local produce and quiet scenery. Arrange a return driver before leaving. The three public stops need no booking. Budget 50–80 min back from the coast to George Town.",
+        "stops": [
+          {
+            "name": "Balik Pulau Public Market",
+            "text": "Morning · 45–60 min. Drive 45–75 min over the hills. Free entry. Look for local fruit and pay for breakfast at a stall.",
+            "slug": ""
+          },
+          {
+            "name": "Balik Pulau Roundabout",
+            "text": "Late morning · 15–25 min. Drive 5–10 min into the old town. View the historic fountain free from the pavement.",
+            "slug": ""
+          },
+          {
+            "name": "Pantai Malindo",
+            "text": "After lunch · 30–45 min. Drive 15–25 min through farmland to Kuala Sungai Burung. Enjoy the free shoreline and keep off private fields.",
+            "slug": ""
+          }
+        ]
+      }
+    ],
+    "tips": "Before you go",
+    "note": "Start before the heat. Check forecasts and entry times the night before. Save offline copies of your passport, any required visa, insurance and tickets. Carry small notes for stalls, a card, a type G adapter and offline maps. Cover shoulders and knees at worship sites. Emergency number 999.",
+    "faq": "Common questions",
+    "questions": [
+      [
+        "Only two hours?",
+        "Start with Khoo Kongsi and Armenian Street. Add Cheah Kongsi if time allows."
+      ],
+      [
+        "Can I go without a car?",
+        "Walk in town. For the hill, book a ride to the lower station, not the summit."
+      ],
+      [
+        "What if it pours?",
+        "Stay inside a museum until the rain eases. Postpone the jetties and canopy walk."
+      ],
+      [
+        "Can I stay for sunset at Malindo?",
+        "Yes, in clear weather. Add several hours and confirm a pickup point before dark."
+      ]
+    ]
+  },
+  "zh": {
+    "title": "乔治市与槟岛旅行地图",
+    "h1": "从乔治市出发的五条路线",
+    "description": "用五条路线安排乔治市和槟岛自由行。比较宗祠街巷、山林、滨海、亲子博物馆和浮罗山背的停留时间、接驳和返程，再选适合的一天。",
+    "intro": "在联合国教科文组织世界遗产核心区只有两小时，就在宗祠木雕和滨海散步之间选一条。雨天带孩子逛博物馆。山林和西南乡野都在遗产区外，各留一天更从容。",
+    "caption": "乔治市出发示意图 · 上北下南，各区比例不同。按颜色选线。交通时间从市中心估算，总时长含休息。",
+    "routes": [
+      {
+        "name": "宗祠街巷",
+        "lead": "2–3 小时 · 喜欢建筑就从邱公司所在的 Cannon Square 起步，再沿本头公巷向东。买票前先核对两处宗祠的开放安排。遇仪式就从街上比较门面。",
+        "stops": [
+          {
+            "name": "龙山堂邱公司",
+            "text": "上午 · 40–55 分钟。从老城中心步行约 5–15 分钟至 Cannon Square，购票后留意檐下木雕。",
+            "slug": "khoo-kongsi"
+          },
+          {
+            "name": "本头公巷",
+            "text": "近午 · 25–35 分钟。步行 3–5 分钟到Lebuh Cannon 路口，公共街道免费，拍骑楼时给店门留出通道。",
+            "slug": "armenian-street"
+          },
+          {
+            "name": "世德堂谢公司",
+            "text": "午餐前 · 30–45 分钟。向东步行 5–10 分钟，先在门口确认入场票，再进院看立面。",
+            "slug": "cheah-kongsi"
+          }
+        ]
+      },
+      {
+        "name": "从花园到树冠",
+        "lead": "6–8 小时 · 适合想观察不同林层的人。出发前分别查升旗山缆车运行和 The Habitat 门票。花园后坐车去亚依淡，返程留 60–100 分钟下山再坐车回城。",
+        "stops": [
+          {
+            "name": "槟城植物园",
+            "text": "清晨 · 45–60 分钟。坐车 20–35 分钟，走免费主园道，沿途比较叶片形状。",
+            "slug": "penang-botanic-gardens"
+          },
+          {
+            "name": "升旗山",
+            "text": "上午 · 山顶停留 30–45 分钟。坐车 25–45 分钟到下站，另留 25–60 分钟购票、排队和搭缆车。到顶后找出老城海岸线。",
+            "slug": ""
+          },
+          {
+            "name": "升旗山 The Habitat 雨林园",
+            "text": "中午 · 90–120 分钟。从上站走 10–20 分钟到入口。另购票走自然步道，树冠栈道开放时再上桥，雷雨时改期。",
+            "slug": ""
+          }
+        ]
+      },
+      {
+        "name": "从海墘草场到宗族桥",
+        "lead": "2–3 小时 · 适合拍照。沿北岸向东再转入海墘街南下，外观路线无需预约。回市中心预留 10–20 分钟车程。",
+        "stops": [
+          {
+            "name": "旧关仔角",
+            "text": "清晨 · 20–30 分钟。市中心步行 10–20 分钟，在市政厅旁免费海滨步道起步。",
+            "slug": "esplanade"
+          },
+          {
+            "name": "康华丽堡",
+            "text": "上午 · 15–25 分钟。走 5–10 分钟免费观赏外墙。如入堡，另查门票并加时。",
+            "slug": "fort-cornwallis"
+          },
+          {
+            "name": "维多利亚女王纪念钟楼",
+            "text": "上午 · 10–15 分钟。向南走 3–6 分钟，在人行道免费拍钟楼，别走进环岛。",
+            "slug": "queen-victoria-memorial-clock-tower"
+          },
+          {
+            "name": "姓氏桥",
+            "text": "近午 · 25–40 分钟。经过渡轮码头步行 20–30 分钟，按各桥告示进入免费公共通道，拍住宅前先征得同意。",
+            "slug": "clan-jetties"
+          }
+        ]
+      },
+      {
+        "name": "亲子博物馆",
+        "lead": "4–5 小时 · 由北向南。先查最晚入馆时间，玩完一馆再买下一张票。孩子累了就跳过中间一站。回程坐车留 10–20 分钟。",
+        "stops": [
+          {
+            "name": "槟城 3D 互动博物馆",
+            "text": "上午 · 45–60 分钟。坐车 10–20 分钟到 Lebuh Penang，购票入内，轮流拍错视照片。",
+            "slug": "penang-3d-trick-art-museum"
+          },
+          {
+            "name": "槟城侨生博物馆",
+            "text": "近午 · 45–60 分钟。步行 5–12 分钟到教堂街。单独购票，让孩子找地砖上的重复图案。",
+            "slug": "pinang-peranakan-mansion"
+          },
+          {
+            "name": "食物狂想馆",
+            "text": "午饭后 · 45–60 分钟。步行 5–10 分钟到土库街（Lebuh Pantai）。购票后找找午餐吃过的菜肴模型。",
+            "slug": "wonderfood-museum"
+          }
+        ]
+      },
+      {
+        "name": "浮罗山背乡野",
+        "lead": "5–7 小时 · 适合爱逛市集和看田野的人。三个公共点位都不用预约，出发前先约好返程车，从海边回乔治市留 50–80 分钟。",
+        "stops": [
+          {
+            "name": "浮罗山背公共巴刹",
+            "text": "早上 · 45–60 分钟。翻山坐车 45–75 分钟。免费进市场，看看当季水果，在摊位自费吃早餐。",
+            "slug": ""
+          },
+          {
+            "name": "浮罗山背古喷泉",
+            "text": "近午 · 15–25 分钟。坐车 5–10 分钟到老镇，从人行道免费欣赏环岛中的旧喷泉。",
+            "slug": ""
+          },
+          {
+            "name": "马林多海滩",
+            "text": "午后 · 30–45 分钟。坐车 15–25 分钟经过农田到 Kuala Sungai Burung，免费沿岸看海，勿擅入田地。",
+            "slug": ""
+          }
+        ]
+      }
+    ],
+    "tips": "出发前",
+    "note": "早出门避开暑热，前晚查天气和开放安排。离线备份护照、所需签证、保险、票据和地图。带小额现金逛市场，另备银行卡和英标 G 型转换插头。进宗教场所遮肩过膝。紧急求助拨 999。",
+    "faq": "常见问题",
+    "questions": [
+      [
+        "只有两小时怎么走？",
+        "先逛邱公司和本头公巷，时间够再去谢公司。"
+      ],
+      [
+        "不自驾能玩吗？",
+        "城内可以步行。去升旗山时把叫车终点设在缆车下站。"
+      ],
+      [
+        "暴雨时如何调整？",
+        "先留在馆内等雨势减弱，木桥和树冠步道另择时间。"
+      ],
+      [
+        "能在马林多看日落吗？",
+        "晴天可以。上午逛完市场要多留几小时，天黑前确认接车位置。"
+      ]
+    ]
+  }
+}
